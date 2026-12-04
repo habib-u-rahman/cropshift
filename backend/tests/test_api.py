@@ -20,14 +20,15 @@ def test_health():
     assert body["service"] == "cropshift-backend"
 
 
-def test_crops_returns_14_crops():
+def test_crops_returns_at_least_22_crops():
     resp = client.get("/crops")
     assert resp.status_code == 200
     body = resp.json()
-    assert body["count"] == 14
-    assert len(body["crops"]) == 14
+    assert body["count"] >= 22
+    assert len(body["crops"]) == body["count"]
     ids = {c["id"] for c in body["crops"]}
     assert "wheat" in ids and "chickpea" in ids and "sugarcane" in ids
+    assert "barley" in ids and "groundnut" in ids and "cassava" in ids and "tef" in ids
 
 
 def test_soil_returns_manual_input_needed_when_all_null(monkeypatch):
