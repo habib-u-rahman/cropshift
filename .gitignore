@@ -33,6 +33,7 @@ frontend/.vercel/
 .vscode/
 .idea/
 .claude/
+.claudesettings.local.json
 .DS_Store
 Thumbs.db
 
