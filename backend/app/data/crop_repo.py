@@ -112,7 +112,32 @@ def crops_for_season(season: str) -> list[dict]:
     return [c for c in load_crops() if c["season"] == season or c["season"] == "either"]
 
 
-def crops_fitting_climate(climatology: dict[int, dict] | None) -> set[str] | None:
+def sowing_start_for(
+    crop: dict, season1_start: tuple[int, int] | None = None, season2_start: tuple[int, int] | None = None
+) -> tuple[int, int]:
+    """(month, day) a crop is sown on, for climate-scoring purposes.
+
+    Default (season1_start=None): the crop's own fixed SOWING_START, the
+    original Pakistan-calendar-anchored behaviour.
+
+    When season1_start/season2_start are given (app.science.rotation_engine's
+    use_detected_seasons path), a crop is instead sown at the START of
+    whichever detected site season its `season` tag maps to: "rabi" crops
+    use season2_start, everything else ("kharif" or "either") uses
+    season1_start. This is what lets the same kharif/rabi crop grouping
+    work at any site: the crop keeps its warm-season/cool-season character,
+    but the literal calendar date it's evaluated against becomes the
+    site's own detected season window instead of Punjab's."""
+    if season1_start is None:
+        return SOWING_START[crop["id"]]
+    return season2_start if crop["season"] == "rabi" else season1_start
+
+
+def crops_fitting_climate(
+    climatology: dict[int, dict] | None,
+    season1_start: tuple[int, int] | None = None,
+    season2_start: tuple[int, int] | None = None,
+) -> set[str] | None:
     """Crop ids whose ECOCROP absolute temperature range plausibly fits this
     site's recent climate, evaluated over each crop's own growing-season
     window (its SOWING_START date, for crop["duration_days"] days -- the
@@ -137,7 +162,7 @@ def crops_fitting_climate(climatology: dict[int, dict] | None) -> set[str] | Non
 
     fitting: set[str] = set()
     for crop in load_crops():
-        start_month, start_day = SOWING_START[crop["id"]]
+        start_month, start_day = sowing_start_for(crop, season1_start, season2_start)
         window = extract_window(climatology, start_month, start_day, crop["duration_days"])
         tmax_vals = [t for t in window["tmax"] if t is not None]
         tmin_vals = [t for t in window["tmin"] if t is not None]

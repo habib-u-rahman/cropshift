@@ -14,11 +14,18 @@ from __future__ import annotations
 
 from itertools import product
 
-from app.data.crop_repo import INCOME_PROXY, SOWING_START, crops_by_id, crops_fitting_climate, crops_for_season
+from app.data.crop_repo import (
+    INCOME_PROXY,
+    crops_by_id,
+    crops_fitting_climate,
+    crops_for_season,
+    sowing_start_for,
+)
 from app.science.climatology import apply_stress_scenario, extract_window
 from app.science.crop_water import crop_seasonal_water_need
 from app.science.et0 import et0_hargreaves
 from app.science.heat_stress import count_heat_stress_days
+from app.science.season_detection import detect_seasons
 from app.science.soil_suitability import crop_soil_suitability
 
 SLOTS = ["Y1_kharif", "Y1_rabi", "Y2_kharif", "Y2_rabi"]
@@ -48,13 +55,44 @@ MAX_FALLOW_SLOTS = 1
 LAND_USE_BASELINE_WEIGHT = 0.2
 
 
-def _crop_water_and_heat(crop: dict, climatology: dict[int, dict] | None, lat: float) -> dict:
+def _water_fit_from_deficit(deficit: float, etc_total: float, water_regime: str = "supplementary") -> float:
+    """water_fit (0-100) from a crop's seasonal water deficit, shaped by
+    whether that deficit is actually irrigated.
+
+    - "irrigated": the deficit is water the farmer is assumed to supply --
+      an irrigation-water-demand COST, not a crop-failure risk, so it only
+      mildly discounts the score and the score is floored well above zero.
+    - "rainfed": no irrigation at all -- the SAME deficit is a direct
+      crop-failure risk, penalised more steeply than the default and
+      reaching 0 before the deficit even equals full crop water demand
+      (a rainfed crop typically fails well before that point).
+    - "supplementary" (default): some irrigation is typically available to
+      cover part of the gap, but a large deficit still meaningfully hurts.
+      This is the app's original formula, unchanged, so it stays the
+      default for every existing caller that doesn't pass water_regime."""
+    if etc_total <= 0:
+        return 100.0
+    deficit_frac = min(max(deficit, 0.0) / etc_total, 1.0)
+    if water_regime == "irrigated":
+        return round(max(55.0, 100.0 - 45.0 * deficit_frac), 1)
+    if water_regime == "rainfed":
+        return round(max(0.0, 100.0 - 130.0 * deficit_frac), 1)
+    return round(100.0 * (1 - deficit_frac), 1)
+
+
+def _crop_water_and_heat(
+    crop: dict,
+    climatology: dict[int, dict] | None,
+    lat: float,
+    sowing_override: tuple[int, int] | None = None,
+    water_regime: str = "supplementary",
+) -> dict:
     """Per-crop water_fit and heat_risk sub-scores (0-100), independent of
     soil and of the specific rotation it appears in."""
     if climatology is None:
         return {"water_fit": 50.0, "heat_risk": 50.0, "neutral_defaults": True}
 
-    start_month, start_day = SOWING_START[crop["id"]]
+    start_month, start_day = sowing_override if sowing_override is not None else sowing_start_for(crop)
     window = extract_window(climatology, start_month, start_day, crop["duration_days"])
 
     tmax = window["tmax"]
@@ -74,7 +112,7 @@ def _crop_water_and_heat(crop: dict, climatology: dict[int, dict] | None, lat: f
     water = crop_seasonal_water_need(crop["kc_stages"], et0_daily, precip)
     etc_total = water["etc_total_mm"]
     deficit = max(water["water_deficit_mm"], 0.0)
-    water_fit = 100.0 if etc_total <= 0 else max(0.0, 100.0 * (1 - min(deficit / etc_total, 1.0)))
+    water_fit = _water_fit_from_deficit(deficit, etc_total, water_regime)
 
     tmax_for_heat = [t if t is not None else 0.0 for t in tmax]
     heat = count_heat_stress_days(tmax_for_heat, crop["kc_stages"], crop["heat_sensitive_stage"], crop["critical_temp_c"])
@@ -90,10 +128,18 @@ def _crop_water_and_heat(crop: dict, climatology: dict[int, dict] | None, lat: f
     }
 
 
-def _build_crop_metric_cache(climatology: dict[int, dict] | None, soil_layers: list[dict] | None, lat: float) -> dict:
+def _build_crop_metric_cache(
+    climatology: dict[int, dict] | None,
+    soil_layers: list[dict] | None,
+    lat: float,
+    season1_start: tuple[int, int] | None = None,
+    season2_start: tuple[int, int] | None = None,
+    water_regime: str = "supplementary",
+) -> dict:
     cache = {}
     for crop in crops_by_id().values():
-        wh = _crop_water_and_heat(crop, climatology, lat)
+        sowing_override = sowing_start_for(crop, season1_start, season2_start) if season1_start is not None else None
+        wh = _crop_water_and_heat(crop, climatology, lat, sowing_override, water_regime)
         suitability = crop_soil_suitability(crop, soil_layers)
         cache[crop["id"]] = {
             "water_fit": wh["water_fit"],
@@ -331,6 +377,34 @@ def _is_dominated(a: dict, b: dict) -> bool:
     return all_ge and any_gt
 
 
+def _resolve_season_starts(
+    climatology: dict[int, dict] | None, lat: float, lon: float | None
+) -> tuple[tuple[int, int] | None, tuple[int, int] | None]:
+    """(season1_start, season2_start) as (month, 1) tuples, resolved from
+    this site's own climatology via app.science.season_detection, for use
+    as sowing-date overrides (see app.data.crop_repo.sowing_start_for).
+    Returns (None, None) if there's no climatology to detect seasons from.
+
+    season1 is always the detected main/kharif-type season. season2 is the
+    detected rabi/second/cool season if one exists, else a generic
+    calendar-opposite fallback (6 months after season1's start) so a
+    second slot is still usable even for a near-unimodal site."""
+    if climatology is None:
+        return None, None
+    detected = detect_seasons(climatology, lat, lon)
+    if not detected:
+        return None, None
+    season1 = detected[0]
+    season2 = next((s for s in detected[1:] if s["name"] in ("rabi", "second_season", "cool_season")), None)
+    season1_start = (season1["start_month"], 1)
+    if season2:
+        season2_start = (season2["start_month"], 1)
+    else:
+        opposite_month = ((season1["start_month"] - 1 + 6) % 12) + 1
+        season2_start = (opposite_month, 1)
+    return season1_start, season2_start
+
+
 def pareto_optimal_set(scored: list[dict]) -> list[dict]:
     pool = sorted(scored, key=lambda r: r["base_score_0_100"], reverse=True)[:PARETO_CANDIDATE_CAP]
     front = []
@@ -348,16 +422,39 @@ def score_all_rotations(
     lat: float,
     top_n: int = 10,
     restrict_to_climate_fit: bool = False,
+    lon: float | None = None,
+    use_detected_seasons: bool = False,
+    water_regime: str = "supplementary",
 ) -> dict:
     """`restrict_to_climate_fit=True` additionally drops any candidate crop
     whose ECOCROP absolute temperature range doesn't plausibly fit this
     site's recent climate (see app.data.crop_repo.crops_fitting_climate)
     before generating/scoring rotations -- e.g. a frost-killed tropical
     crop won't appear as a candidate for a site with a real winter.
-    Defaults to False (the original, unrestricted behaviour) so existing
-    callers are unaffected."""
-    cache = _build_crop_metric_cache(climatology, soil_layers, lat)
-    allowed_crop_ids = crops_fitting_climate(climatology) if restrict_to_climate_fit else None
+
+    `use_detected_seasons=True` evaluates every crop against this site's
+    OWN detected season windows (app.science.season_detection) instead of
+    the fixed Pakistan-calendar SOWING_START dates -- this is what makes
+    the optimiser work correctly for a southern-hemisphere site (rain
+    Oct-Apr, crossing the year boundary) or any site far from South Asia.
+    `lon` is only used (and only needed) for this -- it feeds the South
+    Asian monsoon check inside season detection. Requires climatology; has
+    no effect if climatology is None.
+
+    `water_regime` ("supplementary" default / "irrigated" / "rainfed")
+    shapes how a crop's water deficit affects its water_fit score -- see
+    _water_fit_from_deficit.
+
+    All three default to the pre-existing behaviour (unrestricted
+    candidates, fixed Pakistan sowing dates, the original water_fit
+    formula), so existing callers are unaffected."""
+    season1_start, season2_start = (
+        _resolve_season_starts(climatology, lat, lon) if use_detected_seasons else (None, None)
+    )
+    cache = _build_crop_metric_cache(climatology, soil_layers, lat, season1_start, season2_start, water_regime)
+    allowed_crop_ids = (
+        crops_fitting_climate(climatology, season1_start, season2_start) if restrict_to_climate_fit else None
+    )
     candidates = _generate_candidate_slot_assignments(allowed_crop_ids)
 
     scored = [_score_candidate(slots, cache, priorities, current_crops) for slots in candidates]
@@ -366,11 +463,14 @@ def score_all_rotations(
     top = scored[:top_n]
     pareto = pareto_optimal_set(scored)
 
-    return {
+    result = {
         "candidates_evaluated": len(candidates),
         "top": top,
         "pareto_optimal": pareto,
     }
+    if use_detected_seasons:
+        result["seasons_used"] = {"season1_start": season1_start, "season2_start": season2_start}
+    return result
 
 
 def stress_test_rotations(
@@ -383,6 +483,9 @@ def stress_test_rotations(
     rainfall_change_pct: float,
     top_n: int = 10,
     restrict_to_climate_fit: bool = False,
+    lon: float | None = None,
+    use_detected_seasons: bool = False,
+    water_regime: str = "supplementary",
 ) -> dict:
     """Re-scores the farmer's current top-N rotations under a shifted
     climate (+delta_temp_c, rainfall scaled by rainfall_change_pct) and
@@ -390,9 +493,20 @@ def stress_test_rotations(
     `restrict_to_climate_fit` -- see score_all_rotations; candidates are
     filtered against the BASELINE (current) climate, not the stressed one,
     since the question is "which of today's realistic rotations holds up",
-    not "which rotations would newly become possible after climate shifts"."""
-    baseline_cache = _build_crop_metric_cache(climatology, soil_layers, lat)
-    allowed_crop_ids = crops_fitting_climate(climatology) if restrict_to_climate_fit else None
+    not "which rotations would newly become possible after climate shifts".
+    `lon`/`use_detected_seasons`/`water_regime` -- see score_all_rotations;
+    season windows are likewise resolved from the BASELINE climatology
+    (a short-term +temp/-rain shift doesn't move WHEN the rains fall) and
+    reused for the stressed evaluation."""
+    season1_start, season2_start = (
+        _resolve_season_starts(climatology, lat, lon) if use_detected_seasons else (None, None)
+    )
+    baseline_cache = _build_crop_metric_cache(
+        climatology, soil_layers, lat, season1_start, season2_start, water_regime
+    )
+    allowed_crop_ids = (
+        crops_fitting_climate(climatology, season1_start, season2_start) if restrict_to_climate_fit else None
+    )
     candidates = _generate_candidate_slot_assignments(allowed_crop_ids)
 
     baseline_scored = [_score_candidate(slots, baseline_cache, priorities, current_crops) for slots in candidates]
@@ -402,7 +516,9 @@ def stress_test_rotations(
     stressed_climatology = (
         apply_stress_scenario(climatology, delta_temp_c, rainfall_change_pct) if climatology is not None else None
     )
-    stressed_cache = _build_crop_metric_cache(stressed_climatology, soil_layers, lat)
+    stressed_cache = _build_crop_metric_cache(
+        stressed_climatology, soil_layers, lat, season1_start, season2_start, water_regime
+    )
 
     results = []
     for baseline in top_candidates:
