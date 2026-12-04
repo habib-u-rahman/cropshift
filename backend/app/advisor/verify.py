@@ -22,26 +22,12 @@ from __future__ import annotations
 
 import re
 
-from app.data.crop_repo import crops_by_id
+from app.data.crop_repo import crops_by_id, load_crop_names
 
-# Urdu display names for the 14 crops in crops.json, used so Urdu-language
-# text can be checked against the same allow-list as English text.
-CROP_NAME_UR = {
-    "wheat": "گندم",
-    "rice": "چاول",
-    "maize": "مکئی",
-    "cotton": "کپاس",
-    "sugarcane": "گنا",
-    "chickpea": "چنا",
-    "lentil": "مسور",
-    "mungbean": "مونگ",
-    "sorghum": "جوار",
-    "pearl_millet": "باجرا",
-    "mustard": "سرسوں",
-    "potato": "آلو",
-    "berseem_clover": "برسیم",
-    "soybean": "سویابین",
-}
+# Languages the AI agronomist and its verifier support. Crop names in all 6
+# come from app/data/crop_names.json (not hardcoded here), so adding a crop
+# or a language only requires updating that one glossary file.
+SUPPORTED_LANGUAGES = ("en", "ur", "es", "fr", "ar", "sw")
 
 # Arabic-Indic (U+0660-0669) and Extended Arabic-Indic / Urdu (U+06F0-06F9)
 # digits -> ASCII, so number-checking works on Urdu-script text.
@@ -64,9 +50,19 @@ _FAO56_LABEL_RE = re.compile(r"(?i)\bFAO-?56\b")
 STRUCTURAL_NUMBERS = {1.0, 2.0, 3.0, 4.0, 100.0}
 
 GUARANTEE_PATTERNS = [
+    # English
     r"guarantee", r"guaranteed", r"promise[sd]?", r"\bwill definitely\b",
     r"certainly increase", r"assured profit", r"100% yield", r"risk[- ]free",
+    # Urdu
     r"ضمانت", r"یقینی\s*منافع", r"یقینی\s*طور\s*پر\s*(زیادہ|منافع)", r"ضرور\s*منافع",
+    # Spanish
+    r"garantiz\w*", r"promete\w*", r"(ganancia|beneficio)s?\s+asegurado", r"sin\s+riesgo",
+    # French
+    r"garanti[est]*", r"promett?\w*", r"(profit|b[ée]n[ée]fice)\s+assur[ée]", r"sans\s+risque",
+    # Arabic
+    r"ضمان", r"يضمن", r"مضمون", r"بدون\s*مخاطر", r"ربح\s*مؤكد",
+    # Swahili
+    r"inahakikisha", r"itahakikisha", r"ahadi\s+ya\s+faida", r"bila\s+hatari",
 ]
 
 # Negation markers checked in a window around a guarantee-word match --
@@ -75,13 +71,28 @@ GUARANTEE_PATTERNS = [
 # so a guarantee word is only flagged if NEITHER direction shows a negation
 # nearby. This lets the required "not a guarantee of yield/income"
 # disclaimer through without weakening the check against actual promises.
-_NEGATION_RE = re.compile(r"(?i)\b(not|no|isn't|aren't|cannot|can't|won't|without)\b|نہیں|نہ")
+# Covers all 6 supported languages' common negation markers.
+_NEGATION_RE = re.compile(
+    r"(?i)\b(not|no|isn't|aren't|cannot|can't|won't|without)\b"
+    r"|نہیں|نہ"  # Urdu
+    r"|\bno\b|\bsin\b"  # Spanish
+    r"|\bne\b|\bpas\b|\bsans\b"  # French
+    r"|لا\b|ليس|بدون"  # Arabic
+    r"|\bhakuna\b|\bsiyo\b|\bsio\b|\bbila\b"  # Swahili
+)
 _GUARANTEE_CONTEXT_WINDOW = 40
 
 EXTENSION_OFFICER_PATTERNS = [
-    r"extension officer",
-    r"توسیعی\s*اہلکار",
-    r"زرعی\s*ماہر",
+    r"extension officer",  # English
+    r"توسیعی\s*اہلکار",  # Urdu
+    r"زرعی\s*ماہر",  # Urdu
+    r"agente\s*de\s*extensi[óo]n",  # Spanish
+    r"extensionista\s*agr[íi]cola",  # Spanish
+    r"agent\s*de\s*vulgarisation",  # French
+    r"conseiller\s*agricole",  # French
+    r"موظف\s*الإرشاد\s*الزراعي",  # Arabic
+    r"مرشد\s*زراعي",  # Arabic
+    r"afisa\s*ugani",  # Swahili
 ]
 
 # source label -> regex patterns that would appear in generated text if the
@@ -160,10 +171,26 @@ def _allowed_crop_ids(facts: dict) -> set[str]:
 def _check_crop_names(text: str, facts: dict) -> list[str]:
     allowed_ids = _allowed_crop_ids(facts)
     all_crops = crops_by_id()
+    all_names = load_crop_names()
     lowered = text.lower()
     issues = []
     for cid, crop in all_crops.items():
-        mentioned = crop["name"].lower() in lowered or CROP_NAME_UR.get(cid, " ") in text
+        # .lower() is a no-op on Arabic/Urdu script, so this single check is
+        # safe to apply uniformly across all 6 languages' translated names --
+        # unlike the old per-language dict lookups, a crop with no glossary
+        # entry for a given language simply isn't checked for that language,
+        # rather than silently matching every text (see git history for the
+        # bug this replaced: a missing-translation default of " " matched
+        # any text containing a space).
+        translated_names = all_names.get(cid, {})
+        # Names shorter than 3 characters are skipped: Urdu "جو" (barley) is
+        # also the ordinary word for "that/which", so matching it as a bare
+        # substring flags nearly every Urdu sentence as mentioning barley.
+        # Below this length a crop name can't be reliably distinguished from
+        # common short words in any of the 6 languages, so it's excluded
+        # from this check (the crop can still be caught via its name in a
+        # different language, if that one is specific enough).
+        mentioned = any(name and len(name.strip()) >= 3 and name.lower() in lowered for name in translated_names.values())
         if mentioned and cid not in allowed_ids:
             issues.append(f"mentions crop '{crop['name']}' which is not in this rotation or the farmer's current crops")
     return issues

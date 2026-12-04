@@ -10,11 +10,22 @@ from __future__ import annotations
 
 import json
 
-LANGUAGE_NAMES = {"en": "English", "ur": "Urdu (written in Urdu/Nastaliq script, not Roman Urdu)"}
+LANGUAGE_NAMES = {
+    "en": "English",
+    "ur": "Urdu (written in Urdu/Nastaliq script, not Roman Urdu)",
+    "es": "Spanish",
+    "fr": "French",
+    "ar": "Arabic (written in Arabic script)",
+    "sw": "Swahili",
+}
 
 EXTENSION_OFFICER_LINE = {
     "en": 'Include, verbatim, the phrase "local extension officer" at least once, as part of recommending the farmer confirm this plan with one before acting on it.',
     "ur": 'اردو حصے میں کم از کم ایک بار عبارت "مقامی زرعی توسیعی اہلکار" لازمی شامل کریں، اور فیصلہ کرنے سے پہلے اس سے تصدیق کرنے کی سفارش کریں۔',
+    "es": 'Incluye, de forma literal, la frase "agente de extensión agrícola" al menos una vez, como parte de la recomendación de que el agricultor confirme este plan con uno antes de actuar.',
+    "fr": 'Incluez, textuellement, l\'expression "agent de vulgarisation agricole" au moins une fois, en recommandant à l\'agriculteur de confirmer ce plan avec un tel agent avant d\'agir.',
+    "ar": 'اذكر حرفيًا عبارة "موظف الإرشاد الزراعي" مرة واحدة على الأقل، كجزء من التوصية بأن يؤكد المزارع هذه الخطة معه قبل التنفيذ.',
+    "sw": 'Jumuisha, kwa maneno hayo hasa, kirai "afisa ugani" angalau mara moja, kama sehemu ya kumshauri mkulima athibitishe mpango huu na afisa huyo kabla ya kuchukua hatua.',
 }
 
 SYSTEM_RULES = """You are an agronomy assistant helping a smallholder farmer understand a \
