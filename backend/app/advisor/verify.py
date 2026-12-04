@@ -56,7 +56,7 @@ GUARANTEE_PATTERNS = [
     # Urdu
     r"ضمانت", r"یقینی\s*منافع", r"یقینی\s*طور\s*پر\s*(زیادہ|منافع)", r"ضرور\s*منافع",
     # Spanish
-    r"garantiz\w*", r"promete\w*", r"(ganancia|beneficio)s?\s+asegurado", r"sin\s+riesgo",
+    r"garantiz\w*", r"garant[ií]as?\b", r"promete\w*", r"(ganancia|beneficio)s?\s+asegurado", r"sin\s+riesgo",
     # French
     r"garanti[est]*", r"promett?\w*", r"(profit|b[ée]n[ée]fice)\s+assur[ée]", r"sans\s+risque",
     # Arabic
