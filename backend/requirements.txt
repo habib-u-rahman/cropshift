@@ -11,3 +11,4 @@ tenacity==9.0.0
 groq==0.15.0
 langgraph==1.2.22
 reportlab==5.1.0
+matplotlib==3.11.2

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "faisalabad_pk",
+    "name": "Faisalabad",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "local_language": "Punjabi (Urdu official)",
+    "candidate_crops": ["wheat", "cotton"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Pakistan country profile; Siebert et al. 2013 Global Map of Irrigation Areas (GMIA v5) shows >90% irrigated cropland in central Punjab canal commands.",
+    "candidates": [
+      {"lat": 31.30, "lon": 73.15, "label": "SE canal-command cropland block"},
+      {"lat": 31.55, "lon": 72.95, "label": "NW canal-command cropland block"},
+      {"lat": 31.25, "lon": 72.85, "label": "W cropland block"}
+    ]
+  },
+  {
+    "id": "hyderabad_sindh_pk",
+    "name": "Hyderabad (Sindh)",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "local_language": "Sindhi (Urdu official)",
+    "candidate_crops": ["wheat", "rice"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Pakistan country profile; Indus Basin canal irrigation (Sindh) -- GMIA v5.",
+    "candidates": [
+      {"lat": 25.25, "lon": 68.45, "label": "SE Indus floodplain cropland"},
+      {"lat": 25.50, "lon": 68.30, "label": "N canal-command cropland"},
+      {"lat": 25.15, "lon": 68.55, "label": "S cropland block"}
+    ]
+  },
+  {
+    "id": "chakwal_pk",
+    "name": "Chakwal (rainfed)",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "local_language": "Punjabi (Pothohari dialect)",
+    "candidate_crops": ["wheat"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Pakistan irrigation map -- Potohar/Barani tract shown as unirrigated; literature on Barani (rainfed) wheat agriculture of the Potohar Plateau.",
+    "candidates": [
+      {"lat": 32.85, "lon": 72.75, "label": "S Potohar plateau cropland"},
+      {"lat": 33.05, "lon": 72.95, "label": "NE plateau cropland"},
+      {"lat": 32.95, "lon": 72.65, "label": "W plateau cropland"}
+    ]
+  },
+  {
+    "id": "ludhiana_in",
+    "name": "Ludhiana",
+    "country": "India",
+    "region": "South Asia",
+    "local_language": "Punjabi",
+    "candidate_crops": ["rice", "wheat"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT India country profile; Indian Punjab rice-wheat belt is near-fully tubewell + canal irrigated (Central Ground Water Board reports).",
+    "candidates": [
+      {"lat": 30.80, "lon": 75.95, "label": "SE cropland block"},
+      {"lat": 31.00, "lon": 75.70, "label": "NW cropland block"},
+      {"lat": 30.75, "lon": 75.75, "label": "S cropland block"}
+    ]
+  },
+  {
+    "id": "bogura_bd",
+    "name": "Bogura (Bogra)",
+    "country": "Bangladesh",
+    "region": "South Asia",
+    "local_language": "Bengali",
+    "candidate_crops": ["rice"],
+    "water_regime": "supplementary",
+    "water_regime_source": "FAO AQUASTAT Bangladesh country profile / BADC: monsoon aman rice is rainfed, dry-season boro rice is shallow-tubewell irrigated -- mixed rainfed+irrigated regime.",
+    "candidates": [
+      {"lat": 24.75, "lon": 89.45, "label": "SE floodplain cropland"},
+      {"lat": 24.95, "lon": 89.25, "label": "NW floodplain cropland"},
+      {"lat": 24.70, "lon": 89.30, "label": "SW floodplain cropland"}
+    ]
+  },
+  {
+    "id": "kano_ng",
+    "name": "Kano",
+    "country": "Nigeria",
+    "region": "Sub-Saharan Africa",
+    "local_language": "Hausa",
+    "candidate_crops": ["sorghum", "pearl_millet"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Nigeria country profile -- Sudan savanna cropland around Kano is predominantly rainfed sorghum/millet/groundnut outside the small Kano River Irrigation Project command area.",
+    "candidates": [
+      {"lat": 11.85, "lon": 8.70, "label": "S savanna cropland (outside irrigation scheme)"},
+      {"lat": 12.20, "lon": 8.45, "label": "NW savanna cropland"},
+      {"lat": 11.70, "lon": 8.90, "label": "SE savanna cropland"}
+    ]
+  },
+  {
+    "id": "kitale_ke",
+    "name": "Kitale",
+    "country": "Kenya",
+    "region": "Sub-Saharan Africa",
+    "local_language": "Swahili (English official); Luhya locally",
+    "candidate_crops": ["maize"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Kenya country profile -- Trans-Nzoia high-potential maize zone relies on bimodal rainfall, minimal irrigation.",
+    "candidates": [
+      {"lat": 0.95, "lon": 34.95, "label": "S maize cropland"},
+      {"lat": 1.10, "lon": 35.15, "label": "NE maize cropland"},
+      {"lat": 0.85, "lon": 35.05, "label": "SE maize cropland"}
+    ]
+  },
+  {
+    "id": "lilongwe_mw",
+    "name": "Lilongwe",
+    "country": "Malawi",
+    "region": "Sub-Saharan Africa",
+    "local_language": "Chichewa (English official)",
+    "candidate_crops": ["maize"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Malawi country profile -- smallholder maize is overwhelmingly rainfed single-season cropping.",
+    "candidates": [
+      {"lat": -13.85, "lon": 33.65, "label": "SW maize cropland"},
+      {"lat": -14.05, "lon": 33.85, "label": "S maize cropland"},
+      {"lat": -13.70, "lon": 33.90, "label": "NE maize cropland"}
+    ]
+  },
+  {
+    "id": "debre_zeit_et",
+    "name": "Debre Zeit (Bishoftu)",
+    "country": "Ethiopia",
+    "region": "Sub-Saharan Africa",
+    "local_language": "Amharic (Oromo also widely spoken, Oromia region)",
+    "candidate_crops": ["wheat"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Ethiopia country profile -- central highland mixed cereal (wheat/teff) cropping is predominantly rainfed meher-season agriculture; nearest crops.json analog crop is wheat (teff is not modeled).",
+    "candidates": [
+      {"lat": 8.65, "lon": 39.05, "label": "SE highland cropland"},
+      {"lat": 8.85, "lon": 38.90, "label": "N highland cropland"},
+      {"lat": 8.60, "lon": 38.80, "label": "SW highland cropland"}
+    ]
+  },
+  {
+    "id": "nile_delta_tanta_eg",
+    "name": "Nile Delta near Tanta",
+    "country": "Egypt",
+    "region": "MENA",
+    "local_language": "Arabic (Egyptian Arabic)",
+    "candidate_crops": ["wheat", "rice"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Egypt country profile -- virtually 100% of Nile Delta cropland is perennially irrigated via the Nile canal/drain network.",
+    "candidates": [
+      {"lat": 30.85, "lon": 31.15, "label": "SE delta cropland block"},
+      {"lat": 30.70, "lon": 30.90, "label": "SW delta cropland block"},
+      {"lat": 30.95, "lon": 30.85, "label": "NW delta cropland block"}
+    ]
+  },
+  {
+    "id": "settat_ma",
+    "name": "Settat",
+    "country": "Morocco",
+    "region": "MENA",
+    "local_language": "Arabic (Moroccan Darija); Tamazight",
+    "candidate_crops": ["wheat"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Morocco country profile -- the Chaouia plain around Settat is classic bour (rainfed) wheat/barley cropping.",
+    "candidates": [
+      {"lat": 32.90, "lon": -7.50, "label": "SE Chaouia plain cropland"},
+      {"lat": 33.15, "lon": -7.70, "label": "N Chaouia plain cropland"},
+      {"lat": 32.80, "lon": -7.80, "label": "SW Chaouia plain cropland"}
+    ]
+  },
+  {
+    "id": "fergana_valley_uz",
+    "name": "Fergana Valley",
+    "country": "Uzbekistan",
+    "region": "Central Asia",
+    "local_language": "Uzbek",
+    "candidate_crops": ["cotton", "wheat"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Uzbekistan country profile; GMIA v5 -- the Fergana Valley is a near-fully canal-irrigated cotton/wheat belt fed by the Syr Darya system.",
+    "candidates": [
+      {"lat": 40.45, "lon": 71.60, "label": "W valley irrigated cropland"},
+      {"lat": 40.30, "lon": 71.95, "label": "SE valley irrigated cropland"},
+      {"lat": 40.55, "lon": 71.80, "label": "N valley irrigated cropland"}
+    ]
+  },
+  {
+    "id": "shijiazhuang_cn",
+    "name": "Shijiazhuang (North China Plain)",
+    "country": "China",
+    "region": "East/SE Asia",
+    "local_language": "Mandarin Chinese (Hebei dialect)",
+    "candidate_crops": ["wheat", "maize"],
+    "water_regime": "supplementary",
+    "water_regime_source": "FAO AQUASTAT China country profile; Kendy et al. groundwater-irrigation literature on the North China Plain -- winter wheat is heavily groundwater-irrigated, summer maize is partly rainfed (mixed regime).",
+    "candidates": [
+      {"lat": 37.95, "lon": 114.65, "label": "SE plain cropland"},
+      {"lat": 38.15, "lon": 114.40, "label": "N plain cropland"},
+      {"lat": 37.85, "lon": 114.30, "label": "SW plain cropland"}
+    ]
+  },
+  {
+    "id": "khon_kaen_th",
+    "name": "Khon Kaen",
+    "country": "Thailand",
+    "region": "East/SE Asia",
+    "local_language": "Thai (Isan/Lao dialect locally)",
+    "candidate_crops": ["rice"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Thailand country profile -- Northeast (Isaan) plateau rice is predominantly rainfed, unlike the irrigated Central Plain.",
+    "candidates": [
+      {"lat": 16.35, "lon": 102.95, "label": "SE plateau cropland"},
+      {"lat": 16.55, "lon": 102.70, "label": "NW plateau cropland"},
+      {"lat": 16.30, "lon": 102.75, "label": "SW plateau cropland"}
+    ]
+  },
+  {
+    "id": "can_tho_vn",
+    "name": "Can Tho (Mekong Delta)",
+    "country": "Vietnam",
+    "region": "East/SE Asia",
+    "local_language": "Vietnamese",
+    "candidate_crops": ["rice"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Vietnam country profile -- Mekong Delta triple-crop rice is controlled-irrigation agriculture via an extensive canal/sluice network.",
+    "candidates": [
+      {"lat": 10.10, "lon": 105.65, "label": "W delta rice cropland"},
+      {"lat": 9.95, "lon": 105.80, "label": "SE delta rice cropland"},
+      {"lat": 10.15, "lon": 105.85, "label": "NE delta rice cropland"}
+    ]
+  },
+  {
+    "id": "ames_ia_us",
+    "name": "Ames, Iowa",
+    "country": "United States",
+    "region": "North America",
+    "local_language": "English",
+    "candidate_crops": ["maize", "soybean"],
+    "water_regime": "rainfed",
+    "water_regime_source": "USDA NASS / FAO AQUASTAT USA country profile -- US Corn Belt maize-soybean rotation is predominantly rainfed, negligible irrigated area in Iowa.",
+    "candidates": [
+      {"lat": 42.05, "lon": -93.55, "label": "E cropland block"},
+      {"lat": 41.95, "lon": -93.70, "label": "SW cropland block"},
+      {"lat": 42.10, "lon": -93.75, "label": "NW cropland block"}
+    ]
+  },
+  {
+    "id": "salina_ks_us",
+    "name": "Salina, Kansas",
+    "country": "United States",
+    "region": "North America",
+    "local_language": "English",
+    "candidate_crops": ["wheat"],
+    "water_regime": "rainfed",
+    "water_regime_source": "USDA NASS / FAO AQUASTAT USA country profile -- central Kansas dryland winter wheat; irrigation limited to scattered Ogallala-fed pivots, not representative of the regional cropping system.",
+    "candidates": [
+      {"lat": 38.90, "lon": -97.50, "label": "NE dryland wheat cropland"},
+      {"lat": 38.75, "lon": -97.70, "label": "SW dryland wheat cropland"},
+      {"lat": 38.95, "lon": -97.75, "label": "NW dryland wheat cropland"}
+    ]
+  },
+  {
+    "id": "ciudad_obregon_mx",
+    "name": "Ciudad Obregón, Sonora",
+    "country": "Mexico",
+    "region": "North America",
+    "local_language": "Spanish",
+    "candidate_crops": ["wheat"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Mexico country profile; CONAGUA irrigation district 041 (Río Yaqui) -- reservoir-fed canal irrigation, the historic CIMMYT wheat breeding site.",
+    "candidates": [
+      {"lat": 27.35, "lon": -109.85, "label": "S Yaqui Valley irrigated cropland"},
+      {"lat": 27.55, "lon": -110.05, "label": "N Yaqui Valley irrigated cropland"},
+      {"lat": 27.30, "lon": -110.10, "label": "SW Yaqui Valley irrigated cropland"}
+    ]
+  },
+  {
+    "id": "sorriso_mt_br",
+    "name": "Sorriso, Mato Grosso",
+    "country": "Brazil",
+    "region": "South America",
+    "local_language": "Portuguese",
+    "candidate_crops": ["soybean", "maize"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Brazil country profile / Embrapa -- Cerrado soybean-maize (safrinha) double-cropping is rainfed, timed to the wet season.",
+    "candidates": [
+      {"lat": -12.65, "lon": -55.60, "label": "SE Cerrado cropland block"},
+      {"lat": -12.40, "lon": -55.85, "label": "NW Cerrado cropland block"},
+      {"lat": -12.70, "lon": -55.90, "label": "SW Cerrado cropland block"}
+    ]
+  },
+  {
+    "id": "pergamino_ar",
+    "name": "Pergamino, Buenos Aires",
+    "country": "Argentina",
+    "region": "South America",
+    "local_language": "Spanish",
+    "candidate_crops": ["soybean", "maize"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Argentina country profile -- Pampas soybean/maize cropping is rainfed; irrigation negligible in this zone.",
+    "candidates": [
+      {"lat": -33.95, "lon": -60.70, "label": "SW Pampas cropland"},
+      {"lat": -33.80, "lon": -60.45, "label": "NE Pampas cropland"},
+      {"lat": -34.00, "lon": -60.40, "label": "SE Pampas cropland"}
+    ]
+  },
+  {
+    "id": "valladolid_es",
+    "name": "Valladolid",
+    "country": "Spain",
+    "region": "Europe/Oceania",
+    "local_language": "Spanish (Castilian)",
+    "candidate_crops": ["wheat"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Spain country profile -- Castilla y León dryland cereal (\"secano\") belt is predominantly rainfed wheat/barley.",
+    "candidates": [
+      {"lat": 41.75, "lon": -4.60, "label": "NE dryland cropland"},
+      {"lat": 41.55, "lon": -4.85, "label": "SW dryland cropland"},
+      {"lat": 41.80, "lon": -4.90, "label": "NW dryland cropland"}
+    ]
+  },
+  {
+    "id": "poltava_ua",
+    "name": "Poltava",
+    "country": "Ukraine",
+    "region": "Europe/Oceania",
+    "local_language": "Ukrainian",
+    "candidate_crops": ["wheat", "maize"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Ukraine country profile -- chernozem-belt wheat/maize/sunflower cropping around Poltava is rainfed.",
+    "candidates": [
+      {"lat": 49.50, "lon": 34.70, "label": "SE chernozem cropland"},
+      {"lat": 49.70, "lon": 34.40, "label": "NW chernozem cropland"},
+      {"lat": 49.45, "lon": 34.35, "label": "SW chernozem cropland"}
+    ]
+  },
+  {
+    "id": "wagga_wagga_au",
+    "name": "Wagga Wagga, NSW",
+    "country": "Australia",
+    "region": "Europe/Oceania",
+    "local_language": "English",
+    "candidate_crops": ["wheat"],
+    "water_regime": "rainfed",
+    "water_regime_source": "FAO AQUASTAT Australia country profile / ABARES -- the Riverina wheat-sheep zone around Wagga Wagga is dryland rainfed cropping.",
+    "candidates": [
+      {"lat": -35.00, "lon": 147.20, "label": "NE Riverina cropland"},
+      {"lat": -35.25, "lon": 147.50, "label": "SE Riverina cropland"},
+      {"lat": -35.30, "lon": 147.15, "label": "SW Riverina cropland"}
+    ]
+  },
+  {
+    "id": "multan_pk",
+    "name": "Multan",
+    "country": "Pakistan",
+    "region": "South Asia",
+    "local_language": "Punjabi (Seraiki dialect)",
+    "candidate_crops": ["wheat", "cotton"],
+    "water_regime": "irrigated",
+    "water_regime_source": "FAO AQUASTAT Pakistan country profile; GMIA v5 -- Multan canal-command cropland (cotton/wheat belt) in the Indus Basin Irrigation System.",
+    "candidates": [
+      {"lat": 30.05, "lon": 71.65, "label": "SE canal-command cropland"},
+      {"lat": 30.25, "lon": 71.35, "label": "W canal-command cropland"},
+      {"lat": 30.30, "lon": 71.70, "label": "N canal-command cropland"}
+    ]
+  }
+]

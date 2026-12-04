@@ -14,7 +14,7 @@ venv/
 # Cache
 backend/cache/*
 !backend/cache/.gitkeep
-results/study/cache/
+backend/results/study/cache/
 
 # Test / build artifacts
 .pytest_cache/
@@ -39,3 +39,4 @@ Thumbs.db
 
 # Logs
 *.log
+!backend/results/study/progress.log

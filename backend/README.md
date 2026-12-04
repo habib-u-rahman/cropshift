@@ -125,6 +125,39 @@ backend/
   requirements.txt / requirements-dev.txt
 ```
 
+## Reproducing the research study
+
+`backend/study/` holds standalone scripts for the three research questions,
+run from `backend/` with `python -m study.<script>` (so both `app` and
+`study` are importable). All outputs and permanent caches live under
+`backend/results/study/`, independent of the main app's own 7-day-TTL
+cache in `backend/cache/`.
+
+- **RQ1** -- `python -m study.run_sites`: climate shift (2001-2012 vs
+  2013-latest full year), MODIS cropping intensity, and a NASA POWER vs
+  ERA5-Land cross-check across the 24 sites in `study/sites.json`.
+  Resumable -- every slow upstream fetch (MODIS NDVI, NASA POWER, Open-Meteo
+  ERA5-Land, the Koppen-Geiger grid, the world-outline GeoJSON) is cached
+  permanently under `results/study/cache/`, so killing and re-running the
+  script only retries missing/failed fetches. Progress is logged to
+  `results/study/progress.log`; results land in `rq1_sites.csv`,
+  `rq1_raw_results.json`, `rq1_crosscheck.csv`, and
+  `fig_rq1_heatmap.png` / `fig_rq1_world.png`. Settings (date ranges,
+  thresholds, Mann-Whitney/Mann-Kendall/Benjamini-Hochberg alphas) live in
+  `study/config.py`.
+- **RQ2** -- `python -m study.run_rotations` (not yet implemented):
+  rotation-optimiser rankings vs SPAM 2020 / literature cropping systems,
+  including the stress test (`STRESS_SCENARIOS` in `study/config.py`) and
+  an ablation over `RESTRICT_TO_CLIMATE_FIT` / `USE_DETECTED_SEASONS`.
+- **RQ3** -- `python -m study.run_advisor` (not yet implemented): plain LLM
+  vs single-pass RAG vs the verifier-guarded agent, evaluated across all 6
+  supported languages.
+- `python -m study.make_summary` (not yet implemented) builds the combined
+  tables/figures/`results/study/summary.md` from the RQ1-RQ3 outputs.
+
+`results/study/cache/` is git-ignored (regenerable); the RQ1 results
+themselves (CSV/JSON/PNG/log) are committed.
+
 ## Known live-data caveats (verified 2026-11-14)
 
 - **NASA POWER** (`power.larc.nasa.gov`): all 8 requested daily parameters
