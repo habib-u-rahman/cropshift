@@ -14,7 +14,7 @@ from __future__ import annotations
 
 from itertools import product
 
-from app.data.crop_repo import INCOME_PROXY, SOWING_START, crops_by_id, crops_for_season
+from app.data.crop_repo import INCOME_PROXY, SOWING_START, crops_by_id, crops_fitting_climate, crops_for_season
 from app.science.climatology import apply_stress_scenario, extract_window
 from app.science.crop_water import crop_seasonal_water_need
 from app.science.et0 import et0_hargreaves
@@ -110,13 +110,21 @@ def _build_crop_metric_cache(climatology: dict[int, dict] | None, soil_layers: l
     return cache
 
 
-def _generate_candidate_slot_assignments() -> list[dict]:
+def _generate_candidate_slot_assignments(allowed_crop_ids: set[str] | None = None) -> list[dict]:
     """Every valid combination of crop-ids (or None for fallow) across the 4
     slots. Sugarcane (duration ~1 year) is treated as occupying exactly 2
     consecutive slots as one block; it is excluded from single-slot
-    assignment to avoid agronomically meaningless half-placements."""
+    assignment to avoid agronomically meaningless half-placements.
+
+    `allowed_crop_ids`, if given, additionally restricts candidates to this
+    set (e.g. the output of app.data.crop_repo.crops_fitting_climate) --
+    None (the default) means no restriction, i.e. every season-tagged crop
+    is eligible, which is this function's original behaviour."""
     kharif_ids = [c["id"] for c in crops_for_season("kharif") if c["id"] != "sugarcane"]
     rabi_ids = [c["id"] for c in crops_for_season("rabi") if c["id"] != "sugarcane"]
+    if allowed_crop_ids is not None:
+        kharif_ids = [c for c in kharif_ids if c in allowed_crop_ids]
+        rabi_ids = [c for c in rabi_ids if c in allowed_crop_ids]
     kharif_opts = kharif_ids + [None]
     rabi_opts = rabi_ids + [None]
 
@@ -124,16 +132,18 @@ def _generate_candidate_slot_assignments() -> list[dict]:
     for yk1, yr1, yk2, yr2 in product(kharif_opts, rabi_opts, kharif_opts, rabi_opts):
         candidates.append({"Y1_kharif": yk1, "Y1_rabi": yr1, "Y2_kharif": yk2, "Y2_rabi": yr2})
 
-    # Sugarcane blocks: occupies 2 consecutive slots together.
-    slot_pairs = [("Y1_kharif", "Y1_rabi"), ("Y1_rabi", "Y2_kharif"), ("Y2_kharif", "Y2_rabi")]
-    for pair in slot_pairs:
-        remaining = [s for s in SLOTS if s not in pair]
-        # remaining[0] season options, remaining[1] season options (sugarcane excluded again)
-        opts0 = (kharif_ids if SLOT_SEASON[remaining[0]] == "kharif" else rabi_ids) + [None]
-        opts1 = (kharif_ids if SLOT_SEASON[remaining[1]] == "kharif" else rabi_ids) + [None]
-        for v0, v1 in product(opts0, opts1):
-            cand = {pair[0]: "sugarcane", pair[1]: "sugarcane", remaining[0]: v0, remaining[1]: v1}
-            candidates.append(cand)
+    # Sugarcane blocks: occupies 2 consecutive slots together. Skipped
+    # entirely if sugarcane itself didn't pass the climate-fit filter.
+    if allowed_crop_ids is None or "sugarcane" in allowed_crop_ids:
+        slot_pairs = [("Y1_kharif", "Y1_rabi"), ("Y1_rabi", "Y2_kharif"), ("Y2_kharif", "Y2_rabi")]
+        for pair in slot_pairs:
+            remaining = [s for s in SLOTS if s not in pair]
+            # remaining[0] season options, remaining[1] season options (sugarcane excluded again)
+            opts0 = (kharif_ids if SLOT_SEASON[remaining[0]] == "kharif" else rabi_ids) + [None]
+            opts1 = (kharif_ids if SLOT_SEASON[remaining[1]] == "kharif" else rabi_ids) + [None]
+            for v0, v1 in product(opts0, opts1):
+                cand = {pair[0]: "sugarcane", pair[1]: "sugarcane", remaining[0]: v0, remaining[1]: v1}
+                candidates.append(cand)
 
     # At most MAX_FALLOW_SLOTS season may be left fallow. A real Punjab
     # farmer rotation leaves little land idle across 2 years; without this
@@ -337,9 +347,18 @@ def score_all_rotations(
     current_crops: list[str],
     lat: float,
     top_n: int = 10,
+    restrict_to_climate_fit: bool = False,
 ) -> dict:
+    """`restrict_to_climate_fit=True` additionally drops any candidate crop
+    whose ECOCROP absolute temperature range doesn't plausibly fit this
+    site's recent climate (see app.data.crop_repo.crops_fitting_climate)
+    before generating/scoring rotations -- e.g. a frost-killed tropical
+    crop won't appear as a candidate for a site with a real winter.
+    Defaults to False (the original, unrestricted behaviour) so existing
+    callers are unaffected."""
     cache = _build_crop_metric_cache(climatology, soil_layers, lat)
-    candidates = _generate_candidate_slot_assignments()
+    allowed_crop_ids = crops_fitting_climate(climatology) if restrict_to_climate_fit else None
+    candidates = _generate_candidate_slot_assignments(allowed_crop_ids)
 
     scored = [_score_candidate(slots, cache, priorities, current_crops) for slots in candidates]
     scored.sort(key=lambda r: r["priority_weighted_score_0_100"], reverse=True)
@@ -363,12 +382,18 @@ def stress_test_rotations(
     delta_temp_c: float,
     rainfall_change_pct: float,
     top_n: int = 10,
+    restrict_to_climate_fit: bool = False,
 ) -> dict:
     """Re-scores the farmer's current top-N rotations under a shifted
     climate (+delta_temp_c, rainfall scaled by rainfall_change_pct) and
-    reports a resilience score: 100 = no degradation, 0 = total collapse."""
+    reports a resilience score: 100 = no degradation, 0 = total collapse.
+    `restrict_to_climate_fit` -- see score_all_rotations; candidates are
+    filtered against the BASELINE (current) climate, not the stressed one,
+    since the question is "which of today's realistic rotations holds up",
+    not "which rotations would newly become possible after climate shifts"."""
     baseline_cache = _build_crop_metric_cache(climatology, soil_layers, lat)
-    candidates = _generate_candidate_slot_assignments()
+    allowed_crop_ids = crops_fitting_climate(climatology) if restrict_to_climate_fit else None
+    candidates = _generate_candidate_slot_assignments(allowed_crop_ids)
 
     baseline_scored = [_score_candidate(slots, baseline_cache, priorities, current_crops) for slots in candidates]
     baseline_scored.sort(key=lambda r: r["priority_weighted_score_0_100"], reverse=True)
