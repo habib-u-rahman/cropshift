@@ -20,11 +20,17 @@
     "texture_preference": ["loam", "clay_loam", "silt_loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 1.2,
+    "temp_optimal_c": {"min": 10, "max": 24},
+    "temp_absolute_c": {"min": -6, "max": 32},
+    "rainfall_seasonal_mm": {"optimal_min": 400, "optimal_max": 600, "absolute_min": 250, "absolute_max": 900},
     "sources": {
       "kc_stages": {"text": "FAO Irrigation and Drainage Paper 56, Table 12 (wheat)", "verify": false},
       "critical_temp_c": {"text": "Farooq et al. 2011, J. Agronomy & Crop Science 'Heat Stress in Wheat' — >30-32C during anthesis/grain-filling cuts yield", "verify": true},
       "ph_min": {"text": "FAO Land and Water Division crop requirements (wheat), general agronomic range", "verify": false},
-      "duration_days": {"text": "FAO-56 Table 11 (wheat, approx. total growing period 120-150 days for winter wheat)", "verify": true}
+      "duration_days": {"text": "FAO-56 Table 11 (wheat, approx. total growing period 120-150 days for winter wheat)", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, wheat optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, wheat absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance (Brouwer & Heibloem 1986) and the general ECOCROP rainfall range for wheat; not a literal table lookup", "verify": true}
     }
   },
   {
@@ -48,10 +54,16 @@
     "texture_preference": ["clay", "clay_loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 0.5,
+    "temp_optimal_c": {"min": 20, "max": 35},
+    "temp_absolute_c": {"min": 12, "max": 40},
+    "rainfall_seasonal_mm": {"optimal_min": 700, "optimal_max": 1200, "absolute_min": 450, "absolute_max": 2000},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (rice, paddy)", "verify": false},
       "critical_temp_c": {"text": "Jagadish et al. 2007, J. Experimental Botany — rice spikelet sterility rises sharply >35C at anthesis", "verify": true},
-      "rooting_depth_m": {"text": "FAO-56 Table 22 (rice rooting depth, shallow due to standing water culture)", "verify": true}
+      "rooting_depth_m": {"text": "FAO-56 Table 22 (rice rooting depth, shallow due to standing water culture)", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, rice (paddy) optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, rice (paddy) absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement for transplanted/flooded paddy, estimated from FAO irrigation guidance; the absolute range reflects that paddy is normally flood-irrigated rather than purely rainfed", "verify": true}
     }
   },
   {
@@ -75,9 +87,15 @@
     "texture_preference": ["loam", "sandy_loam", "clay_loam"],
     "residue_contribution": "high",
     "rooting_depth_m": 1.5,
+    "temp_optimal_c": {"min": 18, "max": 32},
+    "temp_absolute_c": {"min": 8, "max": 40},
+    "rainfall_seasonal_mm": {"optimal_min": 450, "optimal_max": 600, "absolute_min": 300, "absolute_max": 900},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (maize, grain)", "verify": false},
-      "critical_temp_c": {"text": "Lobell et al. 2011/Hatfield & Prueger 2015 — maize pollen viability drops sharply above ~35C at silking", "verify": true}
+      "critical_temp_c": {"text": "Lobell et al. 2011/Hatfield & Prueger 2015 — maize pollen viability drops sharply above ~35C at silking", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, maize optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, maize absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for maize", "verify": true}
     }
   },
   {
@@ -101,9 +119,15 @@
     "texture_preference": ["loam", "clay_loam", "sandy_loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 1.5,
+    "temp_optimal_c": {"min": 20, "max": 32},
+    "temp_absolute_c": {"min": 12, "max": 43},
+    "rainfall_seasonal_mm": {"optimal_min": 500, "optimal_max": 1000, "absolute_min": 350, "absolute_max": 1300},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (cotton)", "verify": false},
-      "critical_temp_c": {"text": "Reddy et al. 1992 and Rehman et al. 2018 — cotton boll retention declines above ~35-38C during flowering/boll set", "verify": true}
+      "critical_temp_c": {"text": "Reddy et al. 1992 and Rehman et al. 2018 — cotton boll retention declines above ~35-38C during flowering/boll set", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, cotton optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, cotton absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for cotton", "verify": true}
     }
   },
   {
@@ -127,9 +151,15 @@
     "texture_preference": ["loam", "clay_loam"],
     "residue_contribution": "high",
     "rooting_depth_m": 1.8,
+    "temp_optimal_c": {"min": 20, "max": 32},
+    "temp_absolute_c": {"min": 5, "max": 42},
+    "rainfall_seasonal_mm": {"optimal_min": 1200, "optimal_max": 1800, "absolute_min": 600, "absolute_max": 2500},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (sugarcane, full year crop)", "verify": true},
-      "duration_days": {"text": "Typical annual-cycle sugarcane crop duration, Punjab practice; varies 10-18 months by variety", "verify": true}
+      "duration_days": {"text": "Typical annual-cycle sugarcane crop duration, Punjab practice; varies 10-18 months by variety", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, sugarcane optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, sugarcane absolute temperature range (FAO, n.d.); growth effectively stops near/below freezing rather than the crop surviving true frost", "verify": true},
+      "rainfall_seasonal_mm": {"text": "Assumed: full-year water requirement estimated from FAO irrigation guidance for sugarcane; much real-world sugarcane is irrigated well above rainfed minimums", "verify": true}
     }
   },
   {
@@ -153,10 +183,16 @@
     "texture_preference": ["loam", "sandy_loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 1.0,
+    "temp_optimal_c": {"min": 15, "max": 25},
+    "temp_absolute_c": {"min": 0, "max": 32},
+    "rainfall_seasonal_mm": {"optimal_min": 300, "optimal_max": 450, "absolute_min": 200, "absolute_max": 650},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (chickpea/legumes group)", "verify": false},
       "critical_temp_c": {"text": "Devasirvatham et al. 2012, Functional Plant Biology — chickpea flower/pod abortion rises above ~30-35C", "verify": true},
-      "n_fixing": {"text": "Standard legume (Fabaceae) rhizobial N-fixation", "verify": false}
+      "n_fixing": {"text": "Standard legume (Fabaceae) rhizobial N-fixation", "verify": false},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, chickpea optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, chickpea absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for chickpea", "verify": true}
     }
   },
   {
@@ -180,9 +216,15 @@
     "texture_preference": ["loam", "sandy_loam", "clay_loam"],
     "residue_contribution": "low",
     "rooting_depth_m": 0.8,
+    "temp_optimal_c": {"min": 10, "max": 24},
+    "temp_absolute_c": {"min": -4, "max": 30},
+    "rainfall_seasonal_mm": {"optimal_min": 250, "optimal_max": 400, "absolute_min": 150, "absolute_max": 550},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (lentil/legumes group)", "verify": true},
-      "critical_temp_c": {"text": "Erskine et al. 1994 / Delahunty et al. 2015 — lentil heat stress at flowering above ~30C", "verify": true}
+      "critical_temp_c": {"text": "Erskine et al. 1994 / Delahunty et al. 2015 — lentil heat stress at flowering above ~30C", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, lentil optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, lentil absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for lentil", "verify": true}
     }
   },
   {
@@ -206,9 +248,15 @@
     "texture_preference": ["loam", "sandy_loam"],
     "residue_contribution": "low",
     "rooting_depth_m": 0.6,
+    "temp_optimal_c": {"min": 25, "max": 35},
+    "temp_absolute_c": {"min": 15, "max": 42},
+    "rainfall_seasonal_mm": {"optimal_min": 250, "optimal_max": 400, "absolute_min": 150, "absolute_max": 600},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (mungbean/legumes, short-duration pulse group)", "verify": true},
-      "duration_days": {"text": "Typical short-duration mungbean cultivar cycle, South Asian agronomy extension guides", "verify": true}
+      "duration_days": {"text": "Typical short-duration mungbean cultivar cycle, South Asian agronomy extension guides", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, mungbean (green gram) optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, mungbean (green gram) absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for mungbean", "verify": true}
     }
   },
   {
@@ -232,10 +280,16 @@
     "texture_preference": ["loam", "clay_loam", "sandy_loam"],
     "residue_contribution": "high",
     "rooting_depth_m": 1.3,
+    "temp_optimal_c": {"min": 25, "max": 35},
+    "temp_absolute_c": {"min": 10, "max": 44},
+    "rainfall_seasonal_mm": {"optimal_min": 350, "optimal_max": 500, "absolute_min": 200, "absolute_max": 800},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (sorghum)", "verify": false},
       "critical_temp_c": {"text": "Prasad et al. 2008, Agric. & Forest Meteorology — sorghum pollen viability declines above ~ 40C; generally more heat tolerant than maize", "verify": true},
-      "texture_preference": {"text": "Sorghum is widely noted as broadly texture-tolerant and drought-tolerant; range given is indicative", "verify": true}
+      "texture_preference": {"text": "Sorghum is widely noted as broadly texture-tolerant and drought-tolerant; range given is indicative", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, sorghum optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, sorghum absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for sorghum, which is notably drought-tolerant relative to maize", "verify": true}
     }
   },
   {
@@ -259,9 +313,15 @@
     "texture_preference": ["sandy_loam", "loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 1.2,
+    "temp_optimal_c": {"min": 25, "max": 35},
+    "temp_absolute_c": {"min": 12, "max": 46},
+    "rainfall_seasonal_mm": {"optimal_min": 250, "optimal_max": 400, "absolute_min": 150, "absolute_max": 600},
     "sources": {
       "kc_stages": {"text": "FAO crop water needs references for millet (pearl millet grouped with sorghum/millet Kc pattern)", "verify": true},
-      "critical_temp_c": {"text": "Djanaguiraman et al. 2018, Plant Cell & Environment — pearl millet among the most heat-tolerant cereals, pollen viability maintained to ~42C", "verify": true}
+      "critical_temp_c": {"text": "Djanaguiraman et al. 2018, Plant Cell & Environment — pearl millet among the most heat-tolerant cereals, pollen viability maintained to ~42C", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, pearl millet optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, pearl millet absolute temperature range (FAO, n.d.); pearl millet is among the most heat-tolerant cultivated cereals", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for pearl millet, a highly drought-tolerant cereal", "verify": true}
     }
   },
   {
@@ -285,9 +345,15 @@
     "texture_preference": ["loam", "sandy_loam", "clay_loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 1.0,
+    "temp_optimal_c": {"min": 10, "max": 22},
+    "temp_absolute_c": {"min": -4, "max": 30},
+    "rainfall_seasonal_mm": {"optimal_min": 300, "optimal_max": 450, "absolute_min": 200, "absolute_max": 550},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (rapeseed/canola/mustard group)", "verify": false},
-      "critical_temp_c": {"text": "Morrison & Stewart 2002, Agronomy Journal — canola/mustard flowering heat sensitivity above ~29-30C", "verify": true}
+      "critical_temp_c": {"text": "Morrison & Stewart 2002, Agronomy Journal — canola/mustard flowering heat sensitivity above ~29-30C", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, rapeseed/mustard optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, rapeseed/mustard absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for rapeseed/mustard", "verify": true}
     }
   },
   {
@@ -311,10 +377,16 @@
     "texture_preference": ["sandy_loam", "loam"],
     "residue_contribution": "low",
     "rooting_depth_m": 0.5,
+    "temp_optimal_c": {"min": 15, "max": 24},
+    "temp_absolute_c": {"min": 0, "max": 30},
+    "rainfall_seasonal_mm": {"optimal_min": 400, "optimal_max": 600, "absolute_min": 300, "absolute_max": 800},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (potato)", "verify": false},
       "critical_temp_c": {"text": "Hancock et al. 2014, Plant Science — potato tuberization suppressed above soil/canopy temps ~ 25-29C", "verify": true},
-      "ph_min": {"text": "Potato prefers slightly acidic soils, standard agronomic guidance (also reduces scab incidence)", "verify": false}
+      "ph_min": {"text": "Potato prefers slightly acidic soils, standard agronomic guidance (also reduces scab incidence)", "verify": false},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, potato optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, potato absolute temperature range (FAO, n.d.); foliage is frost-sensitive while tubers underground tolerate brief light frost", "verify": true},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for potato", "verify": true}
     }
   },
   {
@@ -338,10 +410,16 @@
     "texture_preference": ["loam", "clay_loam", "silt_loam"],
     "residue_contribution": "high",
     "rooting_depth_m": 0.9,
+    "temp_optimal_c": {"min": 10, "max": 25},
+    "temp_absolute_c": {"min": 0, "max": 32},
+    "rainfall_seasonal_mm": {"optimal_min": 500, "optimal_max": 800, "absolute_min": 300, "absolute_max": 1000},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (clover/forage legumes, multi-cut)", "verify": true},
       "n_fixing": {"text": "Berseem is a classic Fabaceae green-manure/fodder N-fixer used widely in South Asian rotations", "verify": false},
-      "residue_contribution": {"text": "Multi-cut clover plowed-in biomass is widely cited as a strong soil organic matter / green manure contributor", "verify": true}
+      "residue_contribution": {"text": "Multi-cut clover plowed-in biomass is widely cited as a strong soil organic matter / green manure contributor", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, berseem/Egyptian clover optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, berseem/Egyptian clover absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement for multi-cut irrigated fodder, estimated from FAO irrigation guidance; much real-world berseem is irrigated well above rainfed minimums", "verify": true}
     }
   },
   {
@@ -365,9 +443,310 @@
     "texture_preference": ["loam", "clay_loam", "silt_loam"],
     "residue_contribution": "medium",
     "rooting_depth_m": 1.3,
+    "temp_optimal_c": {"min": 20, "max": 30},
+    "temp_absolute_c": {"min": 10, "max": 38},
+    "rainfall_seasonal_mm": {"optimal_min": 450, "optimal_max": 700, "absolute_min": 300, "absolute_max": 900},
     "sources": {
       "kc_stages": {"text": "FAO-56 Table 12 (soybean)", "verify": false},
-      "critical_temp_c": {"text": "Salem et al. 2007 / Djanaguiraman et al. 2013 — soybean pollen viability and pod set decline above ~35C", "verify": true}
+      "critical_temp_c": {"text": "Salem et al. 2007 / Djanaguiraman et al. 2013 — soybean pollen viability and pod set decline above ~35C", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, soybean optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, soybean absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for soybean", "verify": true}
+    }
+  },
+  {
+    "id": "barley",
+    "name": "Barley",
+    "family": "Poaceae",
+    "n_fixing": false,
+    "season": "rabi",
+    "sowing_window": "Nov 1 - Nov 30",
+    "duration_days": 140,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 15, "kc": 0.3},
+      {"stage": "development", "length_days": 25, "kc": 0.7},
+      {"stage": "mid", "length_days": 60, "kc": 1.15},
+      {"stage": "late", "length_days": 40, "kc": 0.25}
+    ],
+    "critical_temp_c": 30,
+    "heat_sensitive_stage": "anthesis/grain-filling",
+    "ph_min": 6.0,
+    "ph_max": 7.5,
+    "texture_preference": ["loam", "clay_loam", "silt_loam"],
+    "residue_contribution": "medium",
+    "rooting_depth_m": 1.1,
+    "temp_optimal_c": {"min": 10, "max": 22},
+    "temp_absolute_c": {"min": -10, "max": 30},
+    "rainfall_seasonal_mm": {"optimal_min": 350, "optimal_max": 500, "absolute_min": 200, "absolute_max": 650},
+    "sources": {
+      "kc_stages": {"text": "FAO-56 Table 12 (barley)", "verify": false},
+      "critical_temp_c": {"text": "Assumed: barley grain-fill heat sensitivity estimated as broadly similar to wheat's documented ~30-32C anthesis/grain-filling threshold (Farooq et al. 2011); barley-specific confirmation not verified here", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, barley optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, barley absolute temperature range (FAO, n.d.); barley is the most cold-tolerant major cereal, winter types surviving well below freezing at the vegetative stage", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for barley", "verify": true}
+    }
+  },
+  {
+    "id": "groundnut",
+    "name": "Groundnut (peanut)",
+    "family": "Fabaceae",
+    "n_fixing": true,
+    "season": "kharif",
+    "sowing_window": "May 15 - Jun 15",
+    "duration_days": 120,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 25, "kc": 0.4},
+      {"stage": "development", "length_days": 35, "kc": 0.7},
+      {"stage": "mid", "length_days": 45, "kc": 1.05},
+      {"stage": "late", "length_days": 15, "kc": 0.6}
+    ],
+    "critical_temp_c": 35,
+    "heat_sensitive_stage": "flowering/pod set",
+    "ph_min": 5.5,
+    "ph_max": 7.0,
+    "texture_preference": ["sandy_loam", "loam"],
+    "residue_contribution": "medium",
+    "rooting_depth_m": 1.0,
+    "temp_optimal_c": {"min": 22, "max": 32},
+    "temp_absolute_c": {"min": 15, "max": 40},
+    "rainfall_seasonal_mm": {"optimal_min": 500, "optimal_max": 700, "absolute_min": 350, "absolute_max": 900},
+    "sources": {
+      "kc_stages": {"text": "FAO-56 Table 12 (groundnut/peanut)", "verify": false},
+      "critical_temp_c": {"text": "Prasad et al. 1999, Global Change Biology — groundnut flower/pollen viability and pod set decline above ~33-35C", "verify": true},
+      "ph_min": {"text": "Groundnut favours well-drained, slightly acidic sandy soils for pegging/pod development, standard agronomic guidance", "verify": false},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, groundnut optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, groundnut absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for groundnut", "verify": true}
+    }
+  },
+  {
+    "id": "cowpea",
+    "name": "Cowpea (black-eyed pea)",
+    "family": "Fabaceae",
+    "n_fixing": true,
+    "season": "kharif",
+    "sowing_window": "Jun 15 - Jul 10",
+    "duration_days": 70,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 15, "kc": 0.4},
+      {"stage": "development", "length_days": 20, "kc": 0.7},
+      {"stage": "mid", "length_days": 20, "kc": 1.05},
+      {"stage": "late", "length_days": 15, "kc": 0.5}
+    ],
+    "critical_temp_c": 40,
+    "heat_sensitive_stage": "flowering/pod set",
+    "ph_min": 5.5,
+    "ph_max": 7.5,
+    "texture_preference": ["sandy_loam", "loam"],
+    "residue_contribution": "low",
+    "rooting_depth_m": 0.8,
+    "temp_optimal_c": {"min": 25, "max": 35},
+    "temp_absolute_c": {"min": 15, "max": 42},
+    "rainfall_seasonal_mm": {"optimal_min": 300, "optimal_max": 450, "absolute_min": 200, "absolute_max": 600},
+    "sources": {
+      "kc_stages": {"text": "Assumed: FAO-56 does not separately tabulate cowpea; Kc pattern estimated from the short-duration pulse/legume group (mungbean-like), per FAO-56 Table 12", "verify": true},
+      "critical_temp_c": {"text": "Hall 2004, Crop Science / Ehlers & Hall 1998 — cowpea is among the most heat-tolerant grain legumes, with reproductive function maintained close to 40C", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, cowpea optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, cowpea absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for cowpea, a notably drought-tolerant legume", "verify": true}
+    }
+  },
+  {
+    "id": "common_bean",
+    "name": "Common bean (dry/snap bean)",
+    "family": "Fabaceae",
+    "n_fixing": true,
+    "season": "kharif",
+    "sowing_window": "Jul 1 - Jul 20",
+    "duration_days": 90,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 20, "kc": 0.4},
+      {"stage": "development", "length_days": 25, "kc": 0.7},
+      {"stage": "mid", "length_days": 30, "kc": 1.1},
+      {"stage": "late", "length_days": 15, "kc": 0.35}
+    ],
+    "critical_temp_c": 30,
+    "heat_sensitive_stage": "flowering/pod set",
+    "ph_min": 6.0,
+    "ph_max": 7.5,
+    "texture_preference": ["loam", "sandy_loam"],
+    "residue_contribution": "medium",
+    "rooting_depth_m": 0.7,
+    "temp_optimal_c": {"min": 15, "max": 27},
+    "temp_absolute_c": {"min": 8, "max": 35},
+    "rainfall_seasonal_mm": {"optimal_min": 350, "optimal_max": 500, "absolute_min": 250, "absolute_max": 700},
+    "sources": {
+      "kc_stages": {"text": "FAO-56 Table 12 (bean, green)", "verify": false},
+      "critical_temp_c": {"text": "Gross & Kigel 1994, Field Crops Research — common bean pod/seed set fails above ~30-32C, notably more heat-sensitive than cowpea or mungbean", "verify": true},
+      "sowing_window": {"text": "Assumed: representative single sowing window chosen for this app's fixed-calendar rotation slots; common bean is grown in both warm-season and cooler highland windows depending on region", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, common bean (Phaseolus vulgaris) optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, common bean absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for common bean", "verify": true}
+    }
+  },
+  {
+    "id": "sunflower",
+    "name": "Sunflower",
+    "family": "Asteraceae",
+    "n_fixing": false,
+    "season": "either",
+    "sowing_window": "Feb 1 - Feb 28 (spring) or Aug 1 - Aug 20 (autumn)",
+    "duration_days": 100,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 20, "kc": 0.35},
+      {"stage": "development", "length_days": 35, "kc": 0.75},
+      {"stage": "mid", "length_days": 35, "kc": 1.1},
+      {"stage": "late", "length_days": 10, "kc": 0.35}
+    ],
+    "critical_temp_c": 38,
+    "heat_sensitive_stage": "flowering/anthesis",
+    "ph_min": 6.0,
+    "ph_max": 7.5,
+    "texture_preference": ["loam", "clay_loam", "sandy_loam"],
+    "residue_contribution": "high",
+    "rooting_depth_m": 1.8,
+    "temp_optimal_c": {"min": 18, "max": 28},
+    "temp_absolute_c": {"min": 8, "max": 38},
+    "rainfall_seasonal_mm": {"optimal_min": 350, "optimal_max": 500, "absolute_min": 250, "absolute_max": 700},
+    "sources": {
+      "kc_stages": {"text": "FAO-56 Table 12 (sunflower)", "verify": false},
+      "critical_temp_c": {"text": "Rondanini et al. 2003, Field Crops Research — sunflower seed set/oil content decline above ~35-38C around anthesis", "verify": true},
+      "rooting_depth_m": {"text": "Sunflower's deep taproot is well documented in FAO and agronomy literature as a drought-tolerance trait", "verify": false},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, sunflower optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, sunflower absolute temperature range (FAO, n.d.)", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for sunflower, a moderately drought-tolerant oilseed", "verify": true}
+    }
+  },
+  {
+    "id": "cassava",
+    "name": "Cassava",
+    "family": "Euphorbiaceae",
+    "n_fixing": false,
+    "season": "kharif",
+    "sowing_window": "May 1 - May 31",
+    "duration_days": 180,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 30, "kc": 0.3},
+      {"stage": "development", "length_days": 60, "kc": 0.5},
+      {"stage": "mid", "length_days": 60, "kc": 1.0},
+      {"stage": "late", "length_days": 30, "kc": 0.5}
+    ],
+    "critical_temp_c": 40,
+    "heat_sensitive_stage": "tuber initiation/bulking",
+    "ph_min": 5.5,
+    "ph_max": 7.5,
+    "texture_preference": ["sandy_loam", "loam"],
+    "residue_contribution": "low",
+    "rooting_depth_m": 1.0,
+    "temp_optimal_c": {"min": 25, "max": 32},
+    "temp_absolute_c": {"min": 15, "max": 38},
+    "rainfall_seasonal_mm": {"optimal_min": 500, "optimal_max": 750, "absolute_min": 300, "absolute_max": 1200},
+    "sources": {
+      "duration_days": {"text": "Assumed: real-world cassava is normally harvested 8-12 months after planting; duration_days is deliberately shortened here to fit this app's fixed 2-year/4-season rotation-slot model, so cassava's score in this app describes only a partial field cycle, not a full harvest cycle", "verify": true},
+      "kc_stages": {"text": "Assumed: FAO-56 does not tabulate cassava; Kc pattern estimated from general FAO root/tuber crop water-use guidance, scaled to the shortened duration_days used here", "verify": true},
+      "critical_temp_c": {"text": "El-Sharkawy 2004, Photosynthetica — cassava is highly heat-tolerant among tropical staples; frost (not heat) is its main temperature constraint", "verify": true},
+      "ph_min": {"text": "Cassava is widely noted as tolerant of poor, acidic soils, standard agronomic guidance", "verify": false},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, cassava optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, cassava absolute temperature range (FAO, n.d.); cassava is frost-killed, which is its binding low-temperature limit rather than heat", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement scaled down from FAO guidance for cassava's full ~10-12 month cycle to match the shortened duration_days used in this app", "verify": true}
+    }
+  },
+  {
+    "id": "sweet_potato",
+    "name": "Sweet potato",
+    "family": "Convolvulaceae",
+    "n_fixing": false,
+    "season": "kharif",
+    "sowing_window": "Jun 1 - Jun 20",
+    "duration_days": 110,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 20, "kc": 0.5},
+      {"stage": "development", "length_days": 30, "kc": 0.85},
+      {"stage": "mid", "length_days": 40, "kc": 1.15},
+      {"stage": "late", "length_days": 20, "kc": 0.65}
+    ],
+    "critical_temp_c": 35,
+    "heat_sensitive_stage": "tuber initiation/bulking",
+    "ph_min": 5.5,
+    "ph_max": 6.8,
+    "texture_preference": ["sandy_loam", "loam"],
+    "residue_contribution": "low",
+    "rooting_depth_m": 0.4,
+    "temp_optimal_c": {"min": 20, "max": 30},
+    "temp_absolute_c": {"min": 12, "max": 35},
+    "rainfall_seasonal_mm": {"optimal_min": 400, "optimal_max": 600, "absolute_min": 300, "absolute_max": 800},
+    "sources": {
+      "kc_stages": {"text": "FAO-56 Table 12 (sweet potato)", "verify": false},
+      "critical_temp_c": {"text": "Assumed: sweet potato storage-root bulking heat sensitivity estimated as broadly similar in pattern to potato's documented tuberization decline, scaled to sweet potato's higher general heat tolerance; not independently verified", "verify": true},
+      "ph_min": {"text": "Sweet potato prefers slightly acidic, well-drained soils, standard agronomic guidance", "verify": false},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, sweet potato optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, sweet potato absolute temperature range (FAO, n.d.); frost-sensitive foliage is the binding low-temperature limit", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for sweet potato", "verify": true}
+    }
+  },
+  {
+    "id": "tef",
+    "name": "Tef",
+    "family": "Poaceae",
+    "n_fixing": false,
+    "season": "kharif",
+    "sowing_window": "Jul 1 - Jul 20",
+    "duration_days": 100,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 15, "kc": 0.3},
+      {"stage": "development", "length_days": 25, "kc": 0.65},
+      {"stage": "mid", "length_days": 35, "kc": 1.0},
+      {"stage": "late", "length_days": 25, "kc": 0.4}
+    ],
+    "critical_temp_c": 32,
+    "heat_sensitive_stage": "flowering/anthesis",
+    "ph_min": 5.0,
+    "ph_max": 7.0,
+    "texture_preference": ["loam", "clay_loam", "silt_loam"],
+    "residue_contribution": "medium",
+    "rooting_depth_m": 0.6,
+    "temp_optimal_c": {"min": 10, "max": 27},
+    "temp_absolute_c": {"min": 3, "max": 32},
+    "rainfall_seasonal_mm": {"optimal_min": 450, "optimal_max": 700, "absolute_min": 300, "absolute_max": 1000},
+    "sources": {
+      "kc_stages": {"text": "Assumed: FAO-56 does not tabulate tef; Kc pattern estimated from the general small-grain cereal group, not a tef-specific source", "verify": true},
+      "critical_temp_c": {"text": "Assumed: estimated from general descriptions of tef as a cool highland-adapted cereal (Ketema 1997, Tef: Ethiopia's Lovegrass, IPGRI) with moderate heat sensitivity at flowering; not independently verified against a controlled heat-stress study", "verify": true},
+      "ph_min": {"text": "Tef is widely reported as tolerant of a wide soil pH range, including waterlogged/poorly drained soils, standard descriptions of Ethiopian tef cultivation", "verify": true},
+      "temp_optimal_c": {"text": "Assumed: tef is grown across a range of Ethiopian highland elevations (roughly 1800-2100 m) with correspondingly cool conditions; ECOCROP does not list tef, so this range is estimated from general cultivation descriptions rather than a database lookup", "verify": true},
+      "temp_absolute_c": {"text": "Assumed: estimated from general cultivation descriptions of tef as a highland cereal more cold-tolerant than typical lowland tropical cereals; ECOCROP does not list tef", "verify": true},
+      "rainfall_seasonal_mm": {"text": "Assumed: estimated from typical Ethiopian kiremt (main rainy season) rainfall totals during which tef is sown; not a literal table lookup", "verify": true}
+    }
+  },
+  {
+    "id": "faba_bean",
+    "name": "Faba bean (broad bean)",
+    "family": "Fabaceae",
+    "n_fixing": true,
+    "season": "rabi",
+    "sowing_window": "Oct 20 - Nov 15",
+    "duration_days": 130,
+    "kc_stages": [
+      {"stage": "initial", "length_days": 20, "kc": 0.4},
+      {"stage": "development", "length_days": 30, "kc": 0.7},
+      {"stage": "mid", "length_days": 55, "kc": 1.15},
+      {"stage": "late", "length_days": 25, "kc": 0.3}
+    ],
+    "critical_temp_c": 28,
+    "heat_sensitive_stage": "flowering/pod set",
+    "ph_min": 6.0,
+    "ph_max": 7.5,
+    "texture_preference": ["loam", "clay_loam"],
+    "residue_contribution": "medium",
+    "rooting_depth_m": 1.0,
+    "temp_optimal_c": {"min": 10, "max": 22},
+    "temp_absolute_c": {"min": -3, "max": 28},
+    "rainfall_seasonal_mm": {"optimal_min": 350, "optimal_max": 550, "absolute_min": 250, "absolute_max": 700},
+    "sources": {
+      "kc_stages": {"text": "Assumed: FAO-56 does not separately tabulate faba bean; Kc pattern estimated from the dry/pulse legume group (similar to chickpea/lentil), per FAO-56 Table 12", "verify": true},
+      "critical_temp_c": {"text": "Bishop et al. 2016, Global Change Biology — faba bean flower abortion and pod-set failure rise sharply above ~27-28C, among the more heat-sensitive cool-season legumes", "verify": true},
+      "temp_optimal_c": {"text": "FAO ECOCROP database, faba/broad bean optimal temperature range (FAO, n.d.)", "verify": false},
+      "temp_absolute_c": {"text": "FAO ECOCROP database, faba/broad bean absolute temperature range (FAO, n.d.); more frost-tolerant at the vegetative stage than at flowering", "verify": false},
+      "rainfall_seasonal_mm": {"text": "Assumed: seasonal water requirement estimated from FAO crop water-requirement guidance and the general ECOCROP rainfall range for faba bean", "verify": true}
     }
   }
 ]

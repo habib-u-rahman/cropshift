@@ -7,6 +7,7 @@ from functools import lru_cache
 from pathlib import Path
 
 CROPS_JSON_PATH = Path(__file__).resolve().parent / "crops.json"
+CROP_NAMES_JSON_PATH = Path(__file__).resolve().parent / "crop_names.json"
 
 # Primary sowing start (month, day) used by the rotation engine to align a
 # crop's day-of-year climatology window. Taken from each crop's
@@ -29,6 +30,15 @@ SOWING_START = {
     "potato": (10, 15),
     "berseem_clover": (10, 15),
     "soybean": (6, 1),
+    "barley": (11, 1),
+    "groundnut": (5, 15),
+    "cowpea": (6, 15),
+    "common_bean": (7, 1),
+    "sunflower": (2, 1),
+    "cassava": (5, 1),
+    "sweet_potato": (6, 1),
+    "tef": (7, 1),
+    "faba_bean": (10, 20),
 }
 
 # Rough relative income proxy (0-100), NOT real market price/yield data --
@@ -50,6 +60,15 @@ INCOME_PROXY = {
     "potato": 75,
     "berseem_clover": 30,
     "soybean": 60,
+    "barley": 45,
+    "groundnut": 70,
+    "cowpea": 45,
+    "common_bean": 60,
+    "sunflower": 65,
+    "cassava": 50,
+    "sweet_potato": 60,
+    "tef": 55,
+    "faba_bean": 55,
 }
 
 TEXTURE_GROUPS = {
@@ -70,7 +89,64 @@ def crops_by_id() -> dict:
     return {c["id"]: c for c in load_crops()}
 
 
+@lru_cache
+def load_crop_names() -> dict:
+    """{"crop_id": {"en": ..., "ur": ..., "es": ..., "fr": ..., "ar": ..., "sw": ...}}
+    -- used by the AI agronomist's verifier (app.advisor.verify) to recognise
+    a crop by name in any of the 6 supported languages, and by the prompt
+    layer to render crop names in the farmer's chosen language."""
+    with open(CROP_NAMES_JSON_PATH, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def crop_name_in(crop_id: str, language: str) -> str:
+    """The display name for a crop in the given language, falling back to
+    English if the language or crop isn't in the glossary."""
+    names = load_crop_names().get(crop_id, {})
+    return names.get(language) or names.get("en") or crops_by_id().get(crop_id, {}).get("name", crop_id)
+
+
 def crops_for_season(season: str) -> list[dict]:
     """season = 'kharif' or 'rabi'. Returns crops whose `season` field matches
     or is 'either'."""
     return [c for c in load_crops() if c["season"] == season or c["season"] == "either"]
+
+
+def crops_fitting_climate(climatology: dict[int, dict] | None) -> set[str] | None:
+    """Crop ids whose ECOCROP absolute temperature range plausibly fits this
+    site's recent climate, evaluated over each crop's own growing-season
+    window (its SOWING_START date, for crop["duration_days"] days -- the
+    same window app.science.rotation_engine already scores it against).
+    Returns None ("no filtering, use the full crop list") when climatology
+    is unavailable.
+
+    Only TEMPERATURE is used as a hard pass/fail here -- if a crop's window
+    is reliably too cold or too hot for it, no amount of irrigation changes
+    that. Rainfall is deliberately NOT a hard filter: many real-world
+    cropping systems this app models (Punjab wheat/cotton, Nile Delta
+    crops, irrigated sugarcane/berseem) rely on irrigation far above local
+    rainfall, so a rainfall cutoff here would wrongly exclude them. Rainfall
+    fit is instead captured by the existing water_fit/water_deficit scoring
+    in app.science.rotation_engine, which penalises -- but doesn't
+    eliminate -- a crop that needs heavy irrigation at this site.
+    """
+    if climatology is None:
+        return None
+
+    from app.science.climatology import extract_window  # local import: avoids a module import cycle
+
+    fitting: set[str] = set()
+    for crop in load_crops():
+        start_month, start_day = SOWING_START[crop["id"]]
+        window = extract_window(climatology, start_month, start_day, crop["duration_days"])
+        tmax_vals = [t for t in window["tmax"] if t is not None]
+        tmin_vals = [t for t in window["tmin"] if t is not None]
+        if not tmax_vals or not tmin_vals:
+            fitting.add(crop["id"])  # no data to judge against -- don't exclude
+            continue
+        window_tmax_mean = sum(tmax_vals) / len(tmax_vals)
+        window_tmin_mean = sum(tmin_vals) / len(tmin_vals)
+        abs_range = crop["temp_absolute_c"]
+        if window_tmin_mean >= abs_range["min"] and window_tmax_mean <= abs_range["max"]:
+            fitting.add(crop["id"])
+    return fitting
