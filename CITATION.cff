@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "CropShift"
+version: 0.2.0
+date-released: 2026-12-04
+authors:
+  - name: "Habib and contributors"
+license: MIT
+repository-code: "https://github.com/habib-u-rahman/cropshift"

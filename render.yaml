@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: cropshift-backend
+    runtime: python
+    # No `repo:` field here -- Render infers it from whichever GitHub repo
+    # you connect this Blueprint to (New + -> Blueprint -> pick your repo).
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    plan: free
+    region: oregon
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.13.3"
+      - key: GROQ_API_KEY
+        sync: false
+      # Comma-separated list of extra allowed CORS origins, e.g. your
+      # deployed Vercel URL(s): "https://your-app.vercel.app,https://your-custom-domain.com"
+      - key: EXTRA_CORS_ORIGINS
+        value: ""
+      - key: S2S_DEBUG
+        value: "false"
+    disk:
+      name: cropshift-cache
+      # Native runtime (no Docker WORKDIR): Render checks the repo out to
+      # /opt/render/project/src, and rootDir only changes the build/start
+      # command's working directory -- the absolute path to this app's
+      # cache dir (BACKEND_DIR/cache, see app/core/config.py) is therefore
+      # /opt/render/project/src/backend/cache.
+      mountPath: /opt/render/project/src/backend/cache
+      sizeGB: 1
