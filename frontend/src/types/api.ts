@@ -310,7 +310,7 @@ export const DEFAULT_PRIORITIES: Priorities = {
 // AI Agronomist advisor (/advisor/explain, /advisor/chat)
 // ---------------------------------------------------------------------------
 
-export type AdvisorLanguage = "en" | "ur";
+export type AdvisorLanguage = "en" | "ur" | "es" | "fr" | "ar" | "sw";
 
 /** "top_0" | "pareto_0" | ... -- index into FarmAnalyzeResponse.rotations.top
  * or .pareto_optimal, exactly as the backend resolves it. */

@@ -2,12 +2,22 @@
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import en, { type Dictionary } from "./en";
+import ar from "./ar";
+import es from "./es";
+import fr from "./fr";
+import sw from "./sw";
 import ur from "./ur";
 
-export type Locale = "en" | "ur";
+export type Locale = "en" | "ur" | "es" | "fr" | "ar" | "sw";
 
-const DICTIONARIES: Record<Locale, Dictionary> = { en, ur };
+const DICTIONARIES: Record<Locale, Dictionary> = { en, ur, es, fr, ar, sw };
+const RTL_LOCALES: ReadonlySet<Locale> = new Set(["ur", "ar"]);
+const VALID_LOCALES: ReadonlySet<string> = new Set(Object.keys(DICTIONARIES));
 const STORAGE_KEY = "cropshift:locale";
+
+function dirFor(locale: Locale): "ltr" | "rtl" {
+  return RTL_LOCALES.has(locale) ? "rtl" : "ltr";
+}
 
 type Section = keyof Dictionary;
 
@@ -15,7 +25,6 @@ interface I18nContextValue {
   locale: Locale;
   dir: "ltr" | "rtl";
   setLocale: (locale: Locale) => void;
-  toggleLocale: () => void;
   /** t("section.key", { placeholder: value }) */
   t: (path: string, vars?: Record<string, string | number>) => string;
 }
@@ -53,12 +62,12 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
     // needs to set state here since SSR has no access to it.
     const stored = window.localStorage.getItem(STORAGE_KEY);
     // eslint-disable-next-line react-hooks/set-state-in-effect
-    if (stored === "en" || stored === "ur") setLocaleState(stored);
+    if (stored && VALID_LOCALES.has(stored)) setLocaleState(stored as Locale);
   }, []);
 
   useEffect(() => {
     document.documentElement.lang = locale;
-    document.documentElement.dir = locale === "ur" ? "rtl" : "ltr";
+    document.documentElement.dir = dirFor(locale);
   }, [locale]);
 
   const setLocale = useCallback((next: Locale) => {
@@ -66,18 +75,14 @@ export function I18nProvider({ children }: { children: React.ReactNode }) {
     window.localStorage.setItem(STORAGE_KEY, next);
   }, []);
 
-  const toggleLocale = useCallback(() => {
-    setLocale(locale === "en" ? "ur" : "en");
-  }, [locale, setLocale]);
-
   const t = useCallback(
     (path: string, vars?: Record<string, string | number>) => interpolate(resolve(DICTIONARIES[locale], path), vars),
     [locale]
   );
 
   const value = useMemo<I18nContextValue>(
-    () => ({ locale, dir: locale === "ur" ? "rtl" : "ltr", setLocale, toggleLocale, t }),
-    [locale, setLocale, toggleLocale, t]
+    () => ({ locale, dir: dirFor(locale), setLocale, t }),
+    [locale, setLocale, t]
   );
 
   return <I18nContext.Provider value={value}>{children}</I18nContext.Provider>;
