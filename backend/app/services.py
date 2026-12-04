@@ -13,6 +13,7 @@ from app.data.crop_repo import load_crops
 from app.science.climate import DEFAULT_SEASONS, analyze_climate_shift
 from app.science.climatology import build_doy_climatology
 from app.science.rotation_engine import score_all_rotations, stress_test_rotations
+from app.science.season_detection import detect_seasons
 
 def _season_config_to_dict(season_config) -> dict:
     if season_config is None:
@@ -40,6 +41,8 @@ async def get_climate_shift(lat: float, lon: float, start_year: int | None = Non
         "kharif": {"name": "kharif", **seasons["kharif"]},
         "rabi": {"name": "rabi", **seasons["rabi"]},
     }
+    recent_climatology = build_doy_climatology(power["series"], recent_start_year=start_year)
+    analysis["detected_seasons"] = detect_seasons(recent_climatology, lat, lon)
     analysis["source"] = source_meta("nasa_power", "ok", None, power.get("cache_hit", False))
     analysis["_power_series"] = power["series"]  # internal use by rotation scoring, stripped before response
     analysis["error"] = False

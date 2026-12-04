@@ -49,6 +49,15 @@ class SeasonWindow(BaseModel):
     name: str
     start_month: int = Field(..., ge=1, le=12)
     end_month: int = Field(..., ge=1, le=12)
+    kind: Optional[str] = Field(
+        None,
+        description=(
+            "'kharif'/'rabi' for a South Asian monsoon site, or the generic "
+            "'main_season'/'second_season'/'cool_season' elsewhere. Only set "
+            "on seasons returned by detect_seasons(); absent on the fixed "
+            "SeasonConfig defaults below."
+        ),
+    )
 
 
 class SeasonConfig(BaseModel):
@@ -115,6 +124,18 @@ class ClimateShiftResponse(BaseModel):
     )
     trends: list[TrendResult] = Field(default_factory=list)
     seasons_used: SeasonConfig = SeasonConfig()
+    detected_seasons: list[SeasonWindow] = Field(
+        default_factory=list,
+        description=(
+            "Growing-season windows detected from this site's own climatology "
+            "(app.science.season_detection.detect_seasons) -- independent of "
+            "seasons_used, which is the fixed kharif=May-Oct/rabi=Nov-Apr "
+            "default (or caller-supplied override) used for the hot-days/"
+            "rainfall-by-season stats above. Labelled kharif/rabi for a South "
+            "Asian monsoon site, main_season/second_season/cool_season "
+            "elsewhere."
+        ),
+    )
     source: SourceMeta
 
 
@@ -328,7 +349,7 @@ class ErrorResponse(BaseModel):
 # /advisor/explain and /advisor/chat -- AI Agronomist
 # ---------------------------------------------------------------------------
 
-AdvisorLanguage = Literal["en", "ur"]
+AdvisorLanguage = Literal["en", "ur", "es", "fr", "ar", "sw"]
 
 
 class AdvisorExplainRequest(BaseModel):
