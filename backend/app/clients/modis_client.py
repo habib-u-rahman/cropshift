@@ -110,6 +110,18 @@ async def fetch_ndvi_timeseries(lat: float, lon: float, start_date: str, end_dat
     chunks = _chunk_date_range(start_date, end_date)
     semaphore = asyncio.Semaphore(MAX_CONCURRENT_CHUNKS)
 
+    # A 24-site, multi-year study fires ~20-60 chunks per site; ORNL's rate
+    # limiting responds to a burst of chunks hitting it around the same time
+    # with a run of correlated 503s, not independent random failures -- the
+    # per-request retry in app.core.http (a handful of attempts, <=4s backoff)
+    # isn't long enough to ride that out, so without a chunk-level retry a
+    # whole contiguous multi-year span of a site's series can silently come
+    # back empty (verified live: this happened at Ames, Iowa -- 2015-2021
+    # dropped entirely). Retry the WHOLE chunk (both bands, so they can't
+    # desync) a few times with real backoff before giving up on it.
+    CHUNK_RETRY_ATTEMPTS = 4
+    CHUNK_RETRY_BACKOFF_SECONDS = [5, 15, 30]
+
     async def fetch_chunk(chunk_start: str, chunk_end: str):
         start_modis = _to_modis_date(chunk_start)
         end_modis = _to_modis_date(chunk_end)
@@ -120,18 +132,25 @@ async def fetch_ndvi_timeseries(lat: float, lon: float, start_date: str, end_dat
             # sequentially roughly doubles the wait for no reason. The
             # semaphore above caps how many CHUNKS (pairs of these) run at
             # once across the whole fetch.
-            try:
-                return await asyncio.gather(
-                    _fetch_band(lat, lon, NDVI_BAND, start_modis, end_modis),
-                    _fetch_band(lat, lon, QUALITY_BAND, start_modis, end_modis),
-                )
-            except UpstreamError:
-                # A single chunk failing (e.g. one transient 503) shouldn't
-                # zero out a multi-year fetch spanning ~20 chunks -- skip
-                # just this window and keep the rest.
-                return None
+            last_error = None
+            for attempt in range(CHUNK_RETRY_ATTEMPTS):
+                try:
+                    return await asyncio.gather(
+                        _fetch_band(lat, lon, NDVI_BAND, start_modis, end_modis),
+                        _fetch_band(lat, lon, QUALITY_BAND, start_modis, end_modis),
+                    )
+                except UpstreamError as exc:
+                    last_error = exc
+                    if attempt < CHUNK_RETRY_ATTEMPTS - 1:
+                        await asyncio.sleep(CHUNK_RETRY_BACKOFF_SECONDS[attempt])
+            # Still failing after CHUNK_RETRY_ATTEMPTS whole-chunk retries --
+            # a single window failing shouldn't zero out the rest of a
+            # multi-year fetch, but it must be reported, not silently dropped.
+            return {"failed_window": (chunk_start, chunk_end), "error": str(last_error)}
 
-    chunk_results = [r for r in await asyncio.gather(*(fetch_chunk(s, e) for s, e in chunks)) if r is not None]
+    raw_chunk_results = await asyncio.gather(*(fetch_chunk(s, e) for s, e in chunks))
+    chunk_results = [r for r in raw_chunk_results if isinstance(r, list) or isinstance(r, tuple)]
+    failed_windows = [r["failed_window"] for r in raw_chunk_results if isinstance(r, dict)]
     if not chunk_results:
         return {"ok": False, "error": "every chunk in this date range failed", "cache_hit": False}
 
@@ -155,6 +174,10 @@ async def fetch_ndvi_timeseries(lat: float, lon: float, start_date: str, end_dat
 
     points = sorted(points_by_date.values(), key=lambda p: p["calendar_date"])
 
-    result = {"ok": True, "points": points, "cache_hit": False}
-    cache_set(key, result)
+    result = {"ok": True, "points": points, "cache_hit": False, "failed_windows": failed_windows}
+    # Don't permanently cache a result with gaps -- a later retry (this
+    # process or a resumed one) should get another chance at the missing
+    # window instead of being stuck with today's outage forever.
+    if not failed_windows:
+        cache_set(key, result)
     return result

@@ -18,15 +18,14 @@ from app.science.et0 import et0_penman_monteith
 from app.science.trend_stats import mann_kendall_test, sens_slope
 from study.config import (
     HEAT_FIXED_THRESHOLD_C,
-    NDVI_PEAK_MIN_DISTANCE_COMPOSITES,
-    NDVI_PEAK_PROMINENCE,
+    NDVI_PEAK_MIN_DISTANCE_DAYS,
+    NDVI_PEAK_PROMINENCE_FRACTION,
+    NDVI_PEAK_PROMINENCE_MIN_ABS,
     PERIOD1_END,
     PERIOD1_START,
     PERIOD2_START,
     STUDY_VARIABLES,
 )
-
-MIN_DISTANCE_DAYS = NDVI_PEAK_MIN_DISTANCE_COMPOSITES * 16  # composite spacing is 16 days
 
 
 def _doy(date: dt.date) -> int:
@@ -72,6 +71,28 @@ def _doy_to_month_day(doy: int) -> tuple[int, int]:
     return d.month, d.day
 
 
+def climatological_trough_doy(ndvi_points: list[dict]) -> int | None:
+    """Day-of-year (1-365) of this site's lowest point in the smoothed
+    multi-year NDVI climatology -- i.e. the middle of its fallow/inter-season
+    gap. Used by crop_intensity.compute_peaks_per_year as the "cropping
+    year" boundary instead of the calendar Jan 1 cut: a single-season site
+    whose one annual peak happens to fall in late December one cycle and
+    early January the next (common for any crop sown around the winter
+    solstice, e.g. Mediterranean rainfed wheat) gets that peak assigned to
+    two DIFFERENT calendar years with a year of nothing in between -- a
+    false "0 peaks" year -- purely because Jan 1 is a bad place to cut this
+    particular site's cycle. Anchoring the cut at the trough instead (where
+    NDVI is lowest and least likely to have a peak land near the boundary)
+    removes that artifact without needing per-site hand-tuning. Returns
+    None if there isn't enough data to build a climatology."""
+    clim = _build_ndvi_doy_climatology(ndvi_points)
+    smooth_input = _interpolate_circular(clim)
+    if smooth_input is None:
+        return None
+    smoothed = _smooth_circular(smooth_input, window=9)
+    return int(np.argmin(smoothed)) + 1  # argmin is 0-indexed doy-1
+
+
 def detect_seasons(ndvi_points: list[dict], candidate_crop_ids: list[str]) -> list[dict]:
     """Returns up to len(candidate_crop_ids) season windows, ordered by peak
     NDVI descending (primary season first), each mapped to one candidate
@@ -103,7 +124,13 @@ def detect_seasons(ndvi_points: list[dict], candidate_crop_ids: list[str]) -> li
     smoothed = _smooth_circular(smooth_input, window=9)
     tiled = np.concatenate([smoothed, smoothed])
 
-    peak_idx, props = find_peaks(tiled, prominence=NDVI_PEAK_PROMINENCE, distance=MIN_DISTANCE_DAYS)
+    # Same adaptive-prominence rule as crop_intensity.compute_peaks_per_year
+    # (see study/config.py), scaled to this site's own climatological
+    # amplitude instead of a fixed absolute NDVI value.
+    amplitude = float(np.nanpercentile(smoothed, 95) - np.nanpercentile(smoothed, 5))
+    prominence = max(NDVI_PEAK_PROMINENCE_MIN_ABS, NDVI_PEAK_PROMINENCE_FRACTION * amplitude)
+
+    peak_idx, props = find_peaks(tiled, prominence=prominence, distance=NDVI_PEAK_MIN_DISTANCE_DAYS)
     primary = [(int(p), float(props["prominences"][i])) for i, p in enumerate(peak_idx) if 365 <= p < 730]
     if not primary:
         return fallback
@@ -339,3 +366,113 @@ def analyze_season(season_year_series: dict[int, dict], latest_full_year_val: in
         }
 
     return result
+
+
+# ---------------------------------------------------------------------------
+# ERA5-Land cross-check (RQ1 correction #4): the same per-season-year
+# bucketing and Mann-Kendall/Sen's-slope trend used above for POWER, applied
+# to the Open-Meteo ERA5-Land archive, so every BH-significant POWER trend
+# can be checked against an independent reanalysis for the SAME variable
+# over the SAME season window. Only tmax/tmin/rainfall are fetched from
+# Open-Meteo's archive (study/era5.py), so heat-day counts can be derived
+# the same way POWER's are, but soil moisture (gwetroot), ET0, and aridity
+# index have no ERA5-Land equivalent fetched here and are not confirmable.
+# ---------------------------------------------------------------------------
+
+ERA5_CONFIRMABLE_VARS = [
+    "mean_tmax_c",
+    "mean_tmin_c",
+    "heat_days_crop_threshold",
+    "heat_days_gt35c",
+    "seasonal_rainfall_mm",
+]
+
+
+def compute_season_year_series_era5(era5_series: dict, season: dict) -> dict[int, dict]:
+    """era5_series: {"tmax": {iso_date: v}, "tmin": {...}, "precip": {...}}
+    (from study.era5.fetch_era5_daily). Mirrors compute_season_year_series's
+    bucketing/completeness rules exactly, so the two are directly comparable."""
+
+    crop = crops_by_id().get(season["crop_id"])
+    critical_temp_c = crop["critical_temp_c"] if crop else HEAT_FIXED_THRESHOLD_C
+
+    buckets: dict[int, dict] = defaultdict(
+        lambda: {"tmax": [], "tmin": [], "precip_sum": 0.0, "heat_days_crop": 0, "heat_days_35": 0, "n_days": 0}
+    )
+
+    for iso, tmax in era5_series["tmax"].items():
+        date = dt.date.fromisoformat(iso)
+        if not _in_season(date, season["start_doy"], season["end_doy"]):
+            continue
+        sy = _season_year(date, season["start_doy"], season["end_doy"])
+        b = buckets[sy]
+        b["n_days"] += 1
+
+        tmin = era5_series["tmin"].get(iso)
+        precip = era5_series["precip"].get(iso)
+
+        if tmax is not None:
+            b["tmax"].append(tmax)
+            if tmax > critical_temp_c:
+                b["heat_days_crop"] += 1
+            if tmax > HEAT_FIXED_THRESHOLD_C:
+                b["heat_days_35"] += 1
+        if tmin is not None:
+            b["tmin"].append(tmin)
+        if precip is not None:
+            b["precip_sum"] += precip
+
+    season_length_days = (season["end_doy"] - season["start_doy"]) % 365 + 1
+    min_days = int(0.9 * season_length_days)
+    return {sy: b for sy, b in buckets.items() if b["n_days"] >= min_days}
+
+
+def analyze_era5_season(era5_season_year_series: dict[int, dict], latest_full_year_val: int) -> dict:
+    """Same shape as analyze_season's per-variable dict, but trend-only
+    (no P1-vs-P2 Mann-Whitney comparison -- ERA5's role here is purely as
+    an independent check on the POWER full-series Mann-Kendall trend)."""
+
+    result = {}
+    for var in ERA5_CONFIRMABLE_VARS:
+        field = FIELD_FOR_VARIABLE[var]
+        full_vals = _period_values(era5_season_year_series, field, PERIOD1_START, latest_full_year_val)
+        years_sorted = sorted(full_vals)
+        values_sorted = [full_vals[y] for y in years_sorted]
+
+        if len(values_sorted) >= 4:
+            mk = mann_kendall_test(values_sorted)
+            slope_per_year = sens_slope(values_sorted, years_sorted)
+            slope_per_decade = round(slope_per_year * 10, 5) if slope_per_year is not None else None
+        else:
+            mk = {"trend": "no trend", "p_value": None}
+            slope_per_decade = None
+
+        result[var] = {
+            "mk_trend": mk["trend"],
+            "mk_p_raw": mk["p_value"],
+            "sen_slope_per_decade": slope_per_decade,
+            "n_years": len(values_sorted),
+        }
+    return result
+
+
+def classify_era5_confirmation(power_sen_slope: float | None, era5_stats: dict | None, era5_alpha: float = 0.05) -> str:
+    """Classifies one POWER BH-significant trend against its ERA5 counterpart:
+      "confirmed"               -- same sign AND ERA5 Mann-Kendall p < era5_alpha
+      "same_sign_not_significant" -- same sign, ERA5 p >= era5_alpha (or ERA5 has no trend/no slope)
+      "contradicted"            -- opposite sign
+      "not_confirmable"         -- variable has no ERA5 equivalent, or too few ERA5 years
+    """
+    if era5_stats is None or power_sen_slope is None:
+        return "not_confirmable"
+    era5_slope = era5_stats.get("sen_slope_per_decade")
+    era5_p = era5_stats.get("mk_p_raw")
+    if era5_slope is None:
+        return "not_confirmable"
+
+    same_sign = (power_sen_slope > 0) == (era5_slope > 0) if (power_sen_slope != 0 and era5_slope != 0) else power_sen_slope == era5_slope == 0
+    if not same_sign:
+        return "contradicted"
+    if era5_p is not None and era5_p < era5_alpha:
+        return "confirmed"
+    return "same_sign_not_significant"

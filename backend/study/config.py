@@ -52,18 +52,52 @@ MAX_CANDIDATES_PER_SITE = 5
 # MODIS cropping intensity (step 3)
 # ---------------------------------------------------------------------------
 NDVI_FULL_SERIES_START_YEAR = 2001
-# Minimum prominence (in NDVI units) for a 16-day-composite annual cycle peak
-# to count as a distinct cropping season, after smoothing. Chosen to reject
-# noise-level wiggles while keeping genuine double-cropping peaks.
-NDVI_PEAK_PROMINENCE = 0.08
-NDVI_PEAK_MIN_DISTANCE_COMPOSITES = 5  # >= ~80 days apart
+# Peak-finding prominence is ADAPTIVE, not a fixed absolute NDVI value: a
+# fixed 0.08 systematically over-counted high-amplitude sites (e.g.
+# Shijiazhuang's wheat/maize double-crop came back at ~2.6 peaks/year, not
+# ~2) and under-counted low-amplitude ones (e.g. Fergana's cotton/wheat
+# double-crop fell to ~1.9). prominence = max(NDVI_PEAK_PROMINENCE_MIN_ABS,
+# NDVI_PEAK_PROMINENCE_FRACTION * each site's own 5th-95th-percentile NDVI
+# amplitude) scales the threshold to the site instead. Values were tuned
+# empirically against the 7 known double-cropped sites (Faisalabad,
+# Hyderabad, Ludhiana, Nile Delta, Fergana, Shijiazhuang, Sorriso), which
+# should show ~2 peaks/year, giving a population mean of 1.98 at these
+# settings vs. 0.65-2.74 (badly over/under) at the old fixed value.
+NDVI_PEAK_PROMINENCE_FRACTION = 0.15
+NDVI_PEAK_PROMINENCE_MIN_ABS = 0.05
+# Minimum days between two distinct cropping-season peaks. 90 days rejects
+# within-season wiggles (a rainfall-driven dip-and-recover, or a winter
+# wheat's small autumn-establishment bump ahead of its big spring peak)
+# while still resolving real double-cropping systems, whose two peaks are
+# normally 5-7 months apart. Replaces the old `composites * 16-day spacing`
+# framing (5 composites ~= 80 days) with a direct day count, since it's
+# applied to the 16-day composite climatology (climate_stats.py) AND to a
+# daily-interpolated full series (crop_intensity.py).
+NDVI_PEAK_MIN_DISTANCE_DAYS = 90
 
 # ---------------------------------------------------------------------------
 # Statistics (step 2)
 # ---------------------------------------------------------------------------
-MANN_WHITNEY_ALPHA = 0.10
-MANN_KENDALL_ALPHA = 0.10  # matches app.science.trend_stats' own convention
-BH_ALPHA = 0.10
+# RQ1 correction #5: report significance at BOTH alphas -- 0.05 is primary
+# (what "significant" means everywhere a single flag is needed, e.g. the
+# figures), 0.10 is a sensitivity check reported alongside it. BH-adjusted
+# p-values themselves don't depend on alpha, so this only changes which
+# *_significant_a05/_a10 boolean columns get set, not the correction itself.
+BH_ALPHA_PRIMARY = 0.05
+BH_ALPHA_SENSITIVITY = 0.10
+# Backward-compat alias: some call sites only need "the" alpha (e.g. to
+# pick a single boolean for a figure); use the primary one.
+MANN_WHITNEY_ALPHA = BH_ALPHA_PRIMARY
+MANN_KENDALL_ALPHA = BH_ALPHA_PRIMARY
+BH_ALPHA = BH_ALPHA_PRIMARY
+
+# ERA5-Land trend-confirmation alpha (RQ1 correction #4): the threshold an
+# ERA5 Mann-Kendall p-value must clear for a BH-significant POWER trend to
+# count as "confirmed" rather than merely "same sign". Kept at the primary
+# BH alpha for consistency, but ERA5's own p-value here is raw (un-adjusted)
+# since it's a single independent check per already-flagged POWER trend,
+# not a multiple-comparisons family of its own.
+ERA5_CONFIRMATION_ALPHA = BH_ALPHA_PRIMARY
 
 HEAT_FIXED_THRESHOLD_C = 35.0
 PM_DEFAULT_ELEVATION_M = 200.0  # fallback if Open-Meteo elevation lookup fails

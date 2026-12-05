@@ -1,0 +1,526 @@
+{
+  "n_sites_with_calendar": 24,
+  "n_sites_season_count_matches": 16,
+  "overall_mean_agreement_pct": 57.6,
+  "sites": [
+    {
+      "site_id": "faisalabad_pk",
+      "site_name": "Faisalabad",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 2,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "rabi",
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 2,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "cotton",
+          "season_name": "kharif",
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": 8,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "hyderabad_sindh_pk",
+      "site_name": "Hyderabad (Sindh)",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "rabi",
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 9,
+          "within_1_month": false
+        },
+        {
+          "crop_id": "rice",
+          "season_name": "kharif",
+          "calendar_mid_month": 9,
+          "ndvi_peak_month": null,
+          "within_1_month": false,
+          "note": "NDVI did not detect a distinct season for this crop"
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "chakwal_pk",
+      "site_name": "Chakwal (rainfed)",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "barani_rabi",
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 3,
+          "within_1_month": false
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "ludhiana_in",
+      "site_name": "Ludhiana",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 2,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "rice",
+          "season_name": "kharif",
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": 8,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "wheat",
+          "season_name": "rabi",
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 1,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "bogura_bd",
+      "site_name": "Bogura (Bogra)",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "rice",
+          "season_name": "aman",
+          "calendar_mid_month": 9,
+          "ndvi_peak_month": 3,
+          "within_1_month": false
+        },
+        {
+          "crop_id": "rice",
+          "season_name": "boro",
+          "calendar_mid_month": 3,
+          "ndvi_peak_month": 3,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 50.0
+    },
+    {
+      "site_id": "kano_ng",
+      "site_name": "Kano",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "sorghum",
+          "season_name": null,
+          "calendar_mid_month": 9,
+          "ndvi_peak_month": 8,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "pearl_millet",
+          "season_name": null,
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": null,
+          "within_1_month": false,
+          "note": "NDVI did not detect a distinct season for this crop"
+        }
+      ],
+      "agreement_pct": 50.0
+    },
+    {
+      "site_id": "kitale_ke",
+      "site_name": "Kitale",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "maize",
+          "season_name": "long_rains",
+          "calendar_mid_month": 6,
+          "ndvi_peak_month": 6,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "lilongwe_mw",
+      "site_name": "Lilongwe",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "maize",
+          "season_name": null,
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": 3,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "debre_zeit_et",
+      "site_name": "Debre Zeit (Bishoftu)",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "meher",
+          "calendar_mid_month": 9,
+          "ndvi_peak_month": 9,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "nile_delta_tanta_eg",
+      "site_name": "Nile Delta near Tanta",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 2,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": null,
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": 1,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "rice",
+          "season_name": null,
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": 7,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "settat_ma",
+      "site_name": "Settat",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "bour",
+          "calendar_mid_month": 3,
+          "ndvi_peak_month": 3,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "fergana_valley_uz",
+      "site_name": "Fergana Valley",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "cotton",
+          "season_name": null,
+          "calendar_mid_month": 7,
+          "ndvi_peak_month": 8,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "wheat",
+          "season_name": null,
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": null,
+          "within_1_month": false,
+          "note": "NDVI did not detect a distinct season for this crop"
+        }
+      ],
+      "agreement_pct": 50.0
+    },
+    {
+      "site_id": "shijiazhuang_cn",
+      "site_name": "Shijiazhuang (North China Plain)",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 2,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": null,
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": 7,
+          "within_1_month": false
+        },
+        {
+          "crop_id": "maize",
+          "season_name": null,
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": 4,
+          "within_1_month": false
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "khon_kaen_th",
+      "site_name": "Khon Kaen",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "rice",
+          "season_name": null,
+          "calendar_mid_month": 9,
+          "ndvi_peak_month": 9,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "can_tho_vn",
+      "site_name": "Can Tho (Mekong Delta)",
+      "n_calendar_seasons": 3,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "rice",
+          "season_name": "winter-spring",
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 1,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "rice",
+          "season_name": "summer-autumn",
+          "calendar_mid_month": 6,
+          "ndvi_peak_month": 1,
+          "within_1_month": false
+        },
+        {
+          "crop_id": "rice",
+          "season_name": "autumn-winter",
+          "calendar_mid_month": 10,
+          "ndvi_peak_month": 1,
+          "within_1_month": false
+        }
+      ],
+      "agreement_pct": 33.3
+    },
+    {
+      "site_id": "ames_ia_us",
+      "site_name": "Ames, Iowa",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "maize",
+          "season_name": null,
+          "calendar_mid_month": 7,
+          "ndvi_peak_month": 7,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "soybean",
+          "season_name": null,
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": null,
+          "within_1_month": false,
+          "note": "NDVI did not detect a distinct season for this crop"
+        }
+      ],
+      "agreement_pct": 50.0
+    },
+    {
+      "site_id": "salina_ks_us",
+      "site_name": "Salina, Kansas",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "winter_wheat",
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": 8,
+          "within_1_month": false
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "ciudad_obregon_mx",
+      "site_name": "Ciudad Obreg\u00f3n, Sonora",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": null,
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": 9,
+          "within_1_month": false
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "sorriso_mt_br",
+      "site_name": "Sorriso, Mato Grosso",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "soybean",
+          "season_name": null,
+          "calendar_mid_month": 12,
+          "ndvi_peak_month": 4,
+          "within_1_month": false
+        },
+        {
+          "crop_id": "maize",
+          "season_name": "safrinha",
+          "calendar_mid_month": 5,
+          "ndvi_peak_month": null,
+          "within_1_month": false,
+          "note": "NDVI did not detect a distinct season for this crop"
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "pergamino_ar",
+      "site_name": "Pergamino, Buenos Aires",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 2,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "soybean",
+          "season_name": null,
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 2,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "maize",
+          "season_name": null,
+          "calendar_mid_month": 12,
+          "ndvi_peak_month": 7,
+          "within_1_month": false
+        }
+      ],
+      "agreement_pct": 50.0
+    },
+    {
+      "site_id": "valladolid_es",
+      "site_name": "Valladolid",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "secano",
+          "calendar_mid_month": 3,
+          "ndvi_peak_month": 4,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "poltava_ua",
+      "site_name": "Poltava",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 1,
+      "count_matches": false,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "winter_wheat",
+          "calendar_mid_month": 2,
+          "ndvi_peak_month": 6,
+          "within_1_month": false
+        },
+        {
+          "crop_id": "maize",
+          "season_name": null,
+          "calendar_mid_month": 7,
+          "ndvi_peak_month": null,
+          "within_1_month": false,
+          "note": "NDVI did not detect a distinct season for this crop"
+        }
+      ],
+      "agreement_pct": 0.0
+    },
+    {
+      "site_id": "wagga_wagga_au",
+      "site_name": "Wagga Wagga, NSW",
+      "n_calendar_seasons": 1,
+      "n_ndvi_seasons": 1,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": null,
+          "calendar_mid_month": 9,
+          "ndvi_peak_month": 8,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    },
+    {
+      "site_id": "multan_pk",
+      "site_name": "Multan",
+      "n_calendar_seasons": 2,
+      "n_ndvi_seasons": 2,
+      "count_matches": true,
+      "season_matches": [
+        {
+          "crop_id": "wheat",
+          "season_name": "rabi",
+          "calendar_mid_month": 1,
+          "ndvi_peak_month": 2,
+          "within_1_month": true
+        },
+        {
+          "crop_id": "cotton",
+          "season_name": "kharif",
+          "calendar_mid_month": 8,
+          "ndvi_peak_month": 9,
+          "within_1_month": true
+        }
+      ],
+      "agreement_pct": 100.0
+    }
+  ]
+}

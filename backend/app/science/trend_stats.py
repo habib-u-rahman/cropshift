@@ -71,3 +71,40 @@ def sens_slope(values: list[float], time_index: list[float] | None = None) -> fl
     if not slopes:
         return None
     return round(float(np.median(slopes)), 5)
+
+
+def pettitt_test(values: list[float]) -> dict:
+    """Pettitt (1979) non-parametric change-point test: is there a single
+    step-change (not a gradual trend) somewhere in the series, and where?
+
+    Used to tell a genuine gradual climate trend apart from an artifact of a
+    sensor/reanalysis-version discontinuity (a sudden jump at one point in
+    time, which Mann-Kendall's monotonic-trend test cannot distinguish from
+    a real trend but Pettitt's test is specifically built to detect).
+
+    Returns {"k_statistic": int, "change_year_index": int (0-based position
+    of the most likely break, i.e. values[change_year_index] is the first
+    value after the break), "p_value": float, "significant_at_0.05": bool}.
+    """
+    x = np.asarray(values, dtype=float)
+    n = len(x)
+    if n < 4:
+        return {"k_statistic": None, "change_year_index": None, "p_value": None, "significant_at_0.05": False}
+
+    # U_t = sum_{i<=t} sum_{j>t} sign(x_i - x_j), computed via cumulative sum
+    # of per-step sign totals rather than the naive O(n^2) double loop twice.
+    sign_matrix = np.sign(x[:, None] - x[None, :])  # sign_matrix[i, j] = sign(x_i - x_j)
+    u = np.cumsum(sign_matrix.sum(axis=1))[:-1]  # U_t for t = 1..n-1 (0-indexed 0..n-2)
+
+    k_stat = int(np.max(np.abs(u)))
+    change_idx = int(np.argmax(np.abs(u))) + 1  # values[change_idx] onward = "after" the break
+
+    p_value = 2 * math.exp((-6 * k_stat**2) / (n**3 + n**2))
+    p_value = min(1.0, p_value)
+
+    return {
+        "k_statistic": k_stat,
+        "change_year_index": change_idx,
+        "p_value": round(float(p_value), 4),
+        "significant_at_0.05": bool(p_value < 0.05),
+    }

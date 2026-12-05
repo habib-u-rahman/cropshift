@@ -36,7 +36,7 @@ async def _fetch_candidate_ndvi(lat: float, lon: float) -> dict:
         return cached
 
     result = await fetch_ndvi_timeseries(lat, lon, start_date, end_date)
-    if result.get("ok"):
+    if result.get("ok") and not result.get("failed_windows"):
         jsoncache.save(NAMESPACE, key, result)
     return result
 

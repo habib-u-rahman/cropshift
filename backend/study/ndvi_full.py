@@ -23,6 +23,10 @@ async def fetch_full_ndvi(lat: float, lon: float) -> dict:
         return cached
 
     result = await fetch_ndvi_timeseries(lat, lon, start_date, end_date)
-    if result.get("ok"):
+    # Never permanently cache a result with failed_windows -- a resumed run
+    # should get another chance at the gap instead of being stuck with it
+    # (see app.clients.modis_client for the ORNL rate-limit root cause this
+    # guards against).
+    if result.get("ok") and not result.get("failed_windows"):
         jsoncache.save(NAMESPACE, key, result)
     return result

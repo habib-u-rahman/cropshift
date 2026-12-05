@@ -69,15 +69,18 @@ def _scaled_sizes(abs_values: list[float], min_size: float = 40, max_size: float
 
 
 def plot_world_map(rows: list[dict], out_path: str) -> None:
-    """rows: list of {"region", "lat", "lon", "tmax_delta", "rainfall_delta"}."""
+    """rows: list of {"region", "lat", "lon", "tmax_delta", "rainfall_delta",
+    "tmax_era5_confirmed", "rainfall_era5_confirmed"}. A black center dot
+    marks a site whose trend for that panel's variable is ERA5-confirmed
+    (BH-significant in POWER, same sign AND significant in ERA5-Land)."""
 
     fig, axes = plt.subplots(2, 1, figsize=(13, 13), dpi=FIGURE_DPI)
     panels = [
-        ("tmax_delta", "Main-season mean Tmax change, P2 (2013-latest) minus P1 (2001-2012) [°C]", axes[0]),
-        ("rainfall_delta", "Main-season rainfall change, P2 minus P1 [mm/season]", axes[1]),
+        ("tmax_delta", "tmax_era5_confirmed", "Main-season mean Tmax change, P2 (2013-latest) minus P1 (2001-2012) [°C]", axes[0]),
+        ("rainfall_delta", "rainfall_era5_confirmed", "Main-season rainfall change, P2 minus P1 [mm/season]", axes[1]),
     ]
 
-    for field, title, ax in panels:
+    for field, confirmed_field, title, ax in panels:
         _draw_land(ax)
         valid = [r for r in rows if r.get(field) is not None]
         sizes = _scaled_sizes([abs(r[field]) for r in valid])
@@ -93,6 +96,8 @@ def plot_world_map(rows: list[dict], out_path: str) -> None:
                 zorder=3,
                 alpha=0.9,
             )
+            if r.get(confirmed_field):
+                ax.scatter(r["lon"], r["lat"], s=max(10, size * 0.08), color="black", zorder=4)
         missing = [r for r in rows if r.get(field) is None]
         for r in missing:
             ax.scatter(r["lon"], r["lat"], s=30, color="none", edgecolor="#999999", linewidth=0.8, marker="x", zorder=3)
@@ -111,6 +116,7 @@ def plot_world_map(rows: list[dict], out_path: str) -> None:
     sign_handles = [
         Line2D([0], [0], marker="o", color="w", markerfacecolor="#cccccc", markeredgecolor="#b2182b", markeredgewidth=2, markersize=9, label="increase"),
         Line2D([0], [0], marker="o", color="w", markerfacecolor="#cccccc", markeredgecolor="#2166ac", markeredgewidth=2, markersize=9, label="decrease"),
+        Line2D([0], [0], marker="o", color="black", markersize=5, linewidth=0, label="ERA5-confirmed"),
         Line2D([0], [0], marker="x", color="#999999", markersize=8, linewidth=0, label="missing / not computed"),
     ]
     fig.legend(
@@ -121,15 +127,24 @@ def plot_world_map(rows: list[dict], out_path: str) -> None:
         frameon=False,
         bbox_to_anchor=(0.5, -0.02),
     )
-    fig.suptitle("CropShift RQ1 -- site climate change signal (fill = region, edge = sign, size = |magnitude|)", fontsize=13)
+    fig.suptitle("CropShift RQ1 -- site climate change signal (fill = region, edge = sign, size = |magnitude|, black dot = ERA5-confirmed)", fontsize=13)
     fig.tight_layout(rect=(0, 0.04, 1, 0.97))
     fig.savefig(out_path, dpi=FIGURE_DPI, bbox_inches="tight")
     plt.close(fig)
 
 
-def plot_heatmap(site_labels: list[str], variable_labels: list[str], slope_matrix: np.ndarray, significant_matrix: np.ndarray, out_path: str) -> None:
+def plot_heatmap(
+    site_labels: list[str],
+    variable_labels: list[str],
+    slope_matrix: np.ndarray,
+    significant_matrix: np.ndarray,
+    out_path: str,
+    confirmed_matrix: np.ndarray | None = None,
+) -> None:
     """slope_matrix, significant_matrix: shape (n_sites, n_vars). Cells with
-    significant_matrix == False get a hatch overlay (not BH-significant)."""
+    significant_matrix == False get a hatch overlay (not BH-significant at
+    alpha=0.05). confirmed_matrix (same shape, optional): a black dot marks
+    a cell whose trend is also ERA5-confirmed."""
 
     n_sites, n_vars = slope_matrix.shape
     fig, ax = plt.subplots(figsize=(max(8, n_vars * 1.3), max(8, n_sites * 0.35)), dpi=FIGURE_DPI)
@@ -146,12 +161,17 @@ def plot_heatmap(site_labels: list[str], variable_labels: list[str], slope_matri
                 ax.add_patch(mpatches.Rectangle((j - 0.5, i - 0.5), 1, 1, facecolor="#dddddd", edgecolor="#bbbbbb"))
             elif not significant_matrix[i, j]:
                 ax.add_patch(mpatches.Rectangle((j - 0.5, i - 0.5), 1, 1, facecolor="none", edgecolor="#555555", hatch="///", linewidth=0.3))
+            if confirmed_matrix is not None and confirmed_matrix[i, j]:
+                ax.scatter([j], [i], s=18, color="black", zorder=5)
 
     ax.set_xticks(range(n_vars))
     ax.set_xticklabels(variable_labels, rotation=45, ha="right", fontsize=8)
     ax.set_yticks(range(n_sites))
     ax.set_yticklabels(site_labels, fontsize=8)
-    ax.set_title("CropShift RQ1 -- Sen's slope per decade (full series Mann-Kendall), hatched = not significant after BH (α=0.10)", fontsize=10)
+    title = "CropShift RQ1 -- Sen's slope per decade (full series Mann-Kendall), hatched = not significant after BH (alpha=0.05)"
+    if confirmed_matrix is not None:
+        title += ", black dot = ERA5-confirmed"
+    ax.set_title(title, fontsize=10)
 
     cbar = fig.colorbar(im, ax=ax, shrink=0.6)
     cbar.set_label("Sen's slope per decade")
