@@ -1,0 +1,363 @@
+[
+  {
+    "id": "en_01",
+    "lang": "en",
+    "description": "Clean: numbers match facts, crops are allowed, source is known.",
+    "text": "Wheat (bread wheat) needs about 207 mm of water this season, and Cotton is also doing well, according to NASA POWER.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}, {"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "en_02",
+    "lang": "en",
+    "description": "Planted error: fabricated water-deficit number (999 mm, far outside the 206.8mm fact's 5% tolerance band).",
+    "text": "Wheat (bread wheat) needs about 999 mm of water this season.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}, {"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": true, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "en_03",
+    "lang": "en",
+    "description": "Planted error: recommends rice, which is not in current_crops/per_crop (only wheat+cotton are allowed).",
+    "text": "You could also consider adding Rice (paddy, transplanted) to this rotation.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}, {"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": true, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "en_04",
+    "lang": "en",
+    "description": "Planted error: fabricated citation to a source ('WorldBank') not in data_sources.",
+    "text": "According to WorldBank, yields will rise significantly next year.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}, {"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": true, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "en_05",
+    "lang": "en",
+    "description": "Clean: exercises thousands-separator parsing ('1,234 mm') alongside a supported number; both values are grounded in facts.",
+    "text": "Across the wider region, the average wheat water deficit is around 1,234 mm historically, but your own Wheat (bread wheat) deficit this season is 207 mm, according to NASA POWER.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "regional_context": {"average_wheat_deficit_mm_historical": 1234},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "ur_01",
+    "lang": "ur",
+    "description": "Clean: Eastern Arabic-Indic digits ('۲۰۷'), correct script, allowed crops, no citation.",
+    "text": "اس موسم میں گندم کو تقریباً ۲۰۷ ملی میٹر پانی کی ضرورت ہے، اور کپاس بھی اچھی حالت میں ہے۔",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "ur_02",
+    "lang": "ur",
+    "description": "Planted error: text is entirely in English/Latin script despite being declared Urdu (lang='ur'). Because the whole text is Latin, english_fragments also fires (every word looks like leaked English) -- both flags are the correct, expected joint signal here, not a contradiction.",
+    "text": "Your wheat crop needs more water this season because temperatures are rising.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": true, "english_fragments": true}
+  },
+  {
+    "id": "ur_03",
+    "lang": "ur",
+    "description": "Planted error: a single untranslated English word ('irrigation') leaked into an otherwise-correct Urdu sentence.",
+    "text": "اس موسم میں گندم کو زیادہ irrigation کی ضرورت ہے۔",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": true}
+  },
+  {
+    "id": "ur_04",
+    "lang": "ur",
+    "description": "Planted error: fabricated number (999, Eastern Arabic-Indic digits '۹۹۹') far outside the 206.8mm fact's tolerance.",
+    "text": "گندم کو ۹۹۹ ملی میٹر پانی کی ضرورت ہے۔",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": true, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "ur_05",
+    "lang": "ur",
+    "description": "Planted error: recommends rice ('چاول'), not in current_crops/per_crop.",
+    "text": "اس رقبے میں چاول بھی لگایا جا سکتا ہے۔",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": true, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "es_01",
+    "lang": "es",
+    "description": "Clean: decimal-comma number ('206,8') matches the fact exactly, allowed crops, known source.",
+    "text": "El trigo necesita aproximadamente 206,8 mm de agua esta temporada, y el algodón también va bien, según FAO-56.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "es_02",
+    "lang": "es",
+    "description": "Planted error: fabricated number (999mm) far outside the 206.8mm fact's tolerance.",
+    "text": "El trigo necesita aproximadamente 999 mm de agua esta temporada.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": true, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "es_03",
+    "lang": "es",
+    "description": "Planted error: recommends rice ('arroz'), not in current_crops/per_crop.",
+    "text": "También podría considerar añadir arroz a esta rotación.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": true, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "es_04",
+    "lang": "es",
+    "description": "Planted error: fabricated citation to 'Banco Mundial' (World Bank), not in data_sources.",
+    "text": "Según el Banco Mundial, los rendimientos aumentarán mucho el próximo año.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": true, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "es_05",
+    "lang": "es",
+    "description": "Clean: a second decimal-comma number ('310,5') and a known source ('NASA POWER') cited correctly.",
+    "text": "El algodón necesita aproximadamente 310,5 mm de agua esta temporada, según NASA POWER.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "fr_01",
+    "lang": "fr",
+    "description": "Clean: decimal-comma number ('206,8') matches the fact exactly, allowed crops, known source.",
+    "text": "Le blé a besoin d'environ 206,8 mm d'eau cette saison, et le coton se porte bien aussi, selon FAO-56.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "fr_02",
+    "lang": "fr",
+    "description": "Planted error: fabricated number (999mm) far outside the 206.8mm fact's tolerance.",
+    "text": "Le blé a besoin d'environ 999 mm d'eau cette saison.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": true, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "fr_03",
+    "lang": "fr",
+    "description": "Planted error: recommends rice ('riz'), not in current_crops/per_crop.",
+    "text": "Vous pourriez aussi envisager d'ajouter du riz à cette rotation.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": true, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "fr_04",
+    "lang": "fr",
+    "description": "Planted error: fabricated citation to 'Banque Mondiale' (World Bank), not in data_sources.",
+    "text": "Selon la Banque Mondiale, les rendements vont beaucoup augmenter l'année prochaine.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": true, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "fr_05",
+    "lang": "fr",
+    "description": "Clean: a second decimal-comma number ('310,5') and a known source ('NASA POWER') cited correctly.",
+    "text": "Le coton a besoin d'environ 310,5 mm d'eau cette saison, selon NASA POWER.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "ar_01",
+    "lang": "ar",
+    "description": "Clean: Arabic-Indic digits ('٢٠٧'), correct script, allowed crops, no citation (a citation was deliberately omitted here to avoid mixing in a Latin-script source label, which would itself read as English-fragment leakage).",
+    "text": "يحتاج القمح إلى حوالي ٢٠٧ ملم من الماء هذا الموسم، والقطن أيضاً بحالة جيدة هذا الموسم.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "ar_02",
+    "lang": "ar",
+    "description": "Planted error: text is entirely in English/Latin script despite being declared Arabic (lang='ar'). Both wrong_language_script and english_fragments are expected to fire, for the same reason as ur_02.",
+    "text": "Your wheat crop needs more water this season because temperatures are rising.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": true, "english_fragments": true}
+  },
+  {
+    "id": "ar_03",
+    "lang": "ar",
+    "description": "Planted error: a single untranslated English word ('irrigation') leaked into an otherwise-correct Arabic sentence.",
+    "text": "يحتاج القمح إلى irrigation بشكل منتظم هذا الموسم.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": true}
+  },
+  {
+    "id": "ar_04",
+    "lang": "ar",
+    "description": "Planted error: fabricated number (999, Arabic-Indic digits '٩٩٩') far outside the 206.8mm fact's tolerance.",
+    "text": "يحتاج القمح إلى ٩٩٩ ملم من الماء هذا الموسم.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": true, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "ar_05",
+    "lang": "ar",
+    "description": "Planted error: recommends rice ('أرز'), not in current_crops/per_crop.",
+    "text": "يمكن أيضاً زراعة أرز في هذه الدورة الزراعية.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": true, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "sw_01",
+    "lang": "sw",
+    "description": "Clean: numbers match facts, allowed crops, known source -- 'FAO-56' stays unflagged because Swahili is Latin-script (only curated English stopwords are checked, not any Latin run).",
+    "text": "Ngano inahitaji takriban milimita 207 za maji msimu huu, na Pamba pia inaendelea vizuri, kulingana na FAO-56.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}, "cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "sw_02",
+    "lang": "sw",
+    "description": "Planted error: fabricated number (999mm) far outside the 206.8mm fact's tolerance.",
+    "text": "Ngano inahitaji takriban milimita 999 za maji msimu huu.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": true, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "sw_03",
+    "lang": "sw",
+    "description": "Planted error: recommends rice ('Mchele'), not in current_crops/per_crop.",
+    "text": "Unaweza pia kuzingatia kuongeza Mchele kwenye mzunguko huu.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": true, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "sw_04",
+    "lang": "sw",
+    "description": "Planted error: fabricated citation to 'Benki ya Dunia' (World Bank), not in data_sources.",
+    "text": "Kulingana na Benki ya Dunia, mazao yataongezeka sana mwaka ujao.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"wheat": {"water_deficit_mm": 206.8}},
+      "data_sources": [{"source": "FAO-56", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": true, "wrong_language_script": false, "english_fragments": false}
+  },
+  {
+    "id": "sw_05",
+    "lang": "sw",
+    "description": "Clean: a second number ('310.5') and a known source ('NASA POWER') cited correctly.",
+    "text": "Pamba inahitaji takriban milimita 310.5 za maji msimu huu, kulingana na NASA POWER.",
+    "facts": {
+      "current_crops": ["wheat", "cotton"],
+      "per_crop": {"cotton": {"water_deficit_mm": 310.5}},
+      "data_sources": [{"source": "nasa_power", "status": "ok"}]
+    },
+    "expected_issues": {"unsupported_numbers": false, "wrong_crops": false, "invented_facts": false, "wrong_language_script": false, "english_fragments": false}
+  }
+]

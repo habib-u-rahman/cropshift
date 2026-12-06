@@ -1,0 +1,553 @@
+site_id,site_name,lat,lon,coord_source,spam_crop_code,crops_json_id,mapping_type,area_variable,technology,cell_area_ha,neighbourhood_mean_area_ha,cell_share_pct,neighbourhood_share_pct,is_grown_crop_cell,is_grown_crop_neighbourhood,cell_is_nodata_ocean,candidate_crop_in_sites_json
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.4,0.39,0.006,0.006,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.8,0.79,0.012,0.012,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,1.1,1.1,0.016,0.017,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,COTT,cotton,exact,physical_area,ALL,138.2,133.9,2.048,2.062,False,False,False,True
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,334.2,322.3,4.953,4.964,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,1.3,1.26,0.019,0.019,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,1.3,1.26,0.019,0.019,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,28.3,28.33,0.419,0.436,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,POTA,potato,exact,physical_area,ALL,13.0,12.58,0.193,0.194,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,78.8,75.96,1.168,1.17,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,RICE,rice,exact,physical_area,ALL,437.1,421.61,6.479,6.494,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,2.1,2.02,0.031,0.031,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,976.9,941.6,14.479,14.502,True,True,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.9,0.87,0.013,0.013,False,False,False,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,4733.7,4550.09,70.162,70.079,True,True,False,True
+faisalabad_pk,Faisalabad,31.3,73.15,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.65,0.0,0.018,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,2.53,0.0,0.071,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,1.3,0.0,0.036,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,1049.43,0.0,29.268,False,True,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.07,0.0,0.002,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.6,0.0,0.017,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,0.2,1.83,0.019,0.051,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,2.33,0.0,0.065,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,2.33,0.0,0.065,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,1.1,2.05,0.102,0.057,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,1.7,0.0,0.047,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,2.46,0.0,0.068,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,221.33,0.0,6.173,False,False,True,True
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,2.0,3.19,0.185,0.089,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,1152.5,0.0,32.143,False,True,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,1.12,0.0,0.031,False,False,False,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,1.2,0.0,0.033,False,False,True,False
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1077.1,1141.24,99.695,31.829,True,True,False,True
+hyderabad_sindh_pk,Hyderabad (Sindh),25.25,68.45,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,BARL,barley,exact,physical_area,ALL,4.3,3.53,0.116,0.136,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,12.4,9.53,0.334,0.368,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,78.9,67.72,2.124,2.615,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,898.3,732.23,24.178,28.27,True,True,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,LENT,lentil,exact,physical_area,ALL,9.4,7.99,0.253,0.308,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,10.4,8.57,0.28,0.331,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,3.6,3.11,0.097,0.12,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,3.6,3.11,0.097,0.12,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,737.5,158.29,19.85,6.111,True,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,97.3,77.48,2.619,2.991,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,132.0,106.24,3.553,4.102,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,25.5,21.48,0.686,0.829,False,False,False,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1705.8,1393.97,45.912,53.818,True,True,False,True
+chakwal_pk,Chakwal (rainfed),32.85,72.75,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,BARL,barley,exact,physical_area,ALL,25.8,12.17,0.546,0.288,False,False,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,44.4,40.71,0.939,0.963,False,False,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,POTA,potato,exact,physical_area,ALL,117.8,107.33,2.491,2.538,False,False,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,20.5,19.6,0.433,0.464,False,False,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,RICE,rice,exact,physical_area,ALL,656.0,602.82,13.87,14.256,True,True,False,True
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.1,0.09,0.002,0.002,False,False,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,5.0,4.56,0.106,0.108,False,False,False,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,3860.0,3441.19,81.614,81.381,True,True,False,True
+ludhiana_in,Ludhiana,30.8,75.95,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.6,0.74,0.01,0.012,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.1,0.1,0.002,0.002,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,5.9,8.01,0.098,0.129,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.2,1.1,0.003,0.018,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,152.6,162.42,2.531,2.613,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,1.4,3.47,0.023,0.056,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,1.4,3.47,0.023,0.056,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,POTA,potato,exact,physical_area,ALL,1680.6,1568.84,27.875,25.242,True,True,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,45.5,471.06,0.755,7.579,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,RICE,rice,exact,physical_area,ALL,4093.3,3944.68,67.894,63.469,True,True,False,True
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.5,0.47,0.008,0.008,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,7.0,13.41,0.116,0.216,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,41.3,40.83,0.685,0.657,False,False,False,False
+bogura_bd,Bogura (Bogra),24.75,89.45,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,CASS,cassava,exact,physical_area,ALL,175.2,169.37,2.26,2.214,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,COTT,cotton,exact,physical_area,ALL,163.3,125.91,2.106,1.646,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,977.5,999.57,12.608,13.064,True,True,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,1491.0,1380.44,19.232,18.041,True,True,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,531.6,401.49,6.857,5.247,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,337.1,336.06,4.348,4.392,False,False,False,True
+kano_ng,Kano,11.85,8.7,rq1_chosen,POTA,potato,exact,physical_area,ALL,46.9,36.51,0.605,0.477,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,RICE,rice,exact,physical_area,ALL,637.7,499.64,8.225,6.53,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,3346.8,3469.56,43.169,45.344,True,True,False,True
+kano_ng,Kano,11.85,8.7,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,45.7,35.09,0.589,0.459,False,False,False,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,33.95,0.0,0.444,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,0.0,164.0,0.0,2.143,False,False,True,False
+kano_ng,Kano,11.85,8.7,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,BARL,barley,exact,physical_area,ALL,17.4,24.46,0.398,0.532,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,314.4,840.4,7.197,18.275,False,True,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,8.36,0.0,0.182,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.3,0.21,0.007,0.005,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,2.3,2.06,0.053,0.045,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.3,0.0,0.007,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,3129.3,3310.11,71.633,71.981,True,True,False,True
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,OCER,tef,grouped,physical_area,ALL,1.8,2.09,0.041,0.045,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,4.6,10.37,0.105,0.225,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,4.6,10.37,0.105,0.225,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,POTA,potato,exact,physical_area,ALL,17.6,32.36,0.403,0.704,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,8.3,8.27,0.19,0.18,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.3,1.14,0.007,0.025,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,787.8,292.11,18.034,6.352,True,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.4,0.66,0.009,0.014,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,69.3,36.71,1.586,0.798,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,14.7,29.01,0.336,0.631,False,False,False,False
+kitale_ke,Kitale,0.95,34.95,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,462.8,476.54,6.568,7.155,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,CASS,cassava,exact,physical_area,ALL,128.6,160.59,1.825,2.411,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,1.5,0.0,0.023,False,False,True,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,COTT,cotton,exact,physical_area,ALL,38.9,43.87,0.552,0.659,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,41.1,42.91,0.583,0.644,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,1010.6,1021.89,14.342,15.344,True,True,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,1.8,0.0,0.027,False,False,True,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,4667.0,3930.51,66.231,59.017,True,True,False,True
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.2,0.78,0.003,0.012,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.2,0.78,0.003,0.012,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,30.3,28.5,0.43,0.428,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,POTA,potato,exact,physical_area,ALL,88.2,90.36,1.252,1.357,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,RICE,rice,exact,physical_area,ALL,2.0,2.23,0.028,0.034,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,68.4,64.43,0.971,0.967,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,126.1,335.89,1.79,5.043,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,15.1,16.84,0.214,0.253,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,365.2,439.5,5.183,6.599,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,2.0,1.78,0.028,0.027,False,False,False,False
+lilongwe_mw,Lilongwe,-13.85,33.65,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,BARL,barley,exact,physical_area,ALL,78.0,32.38,1.17,0.859,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,649.5,308.33,9.739,8.184,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,2.25,0.0,0.06,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,LENT,lentil,exact,physical_area,ALL,284.8,224.51,4.27,5.959,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,635.9,506.17,9.535,13.436,False,True,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,OCER,tef,grouped,physical_area,ALL,1581.2,1283.66,23.709,34.073,True,True,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,209.0,117.71,3.134,3.125,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,209.0,117.71,3.134,3.125,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,0.09,0.0,0.002,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,16.5,12.71,0.247,0.337,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.3,0.3,0.004,0.008,False,False,False,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,3214.1,1279.23,48.192,33.956,True,True,False,True
+debre_zeit_et,Debre Zeit (Bishoftu),8.65,39.05,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.5,0.5,0.009,0.009,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,10.2,10.13,0.183,0.185,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,2.4,2.34,0.043,0.043,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,COTT,cotton,exact,physical_area,ALL,144.2,141.98,2.586,2.594,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.2,0.2,0.004,0.004,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.9,0.9,0.016,0.016,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.1,0.07,0.002,0.001,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,1244.8,1226.54,22.325,22.413,True,True,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,OCER,tef,grouped,physical_area,ALL,87.4,85.97,1.567,1.571,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,53.9,53.46,0.967,0.977,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,53.9,53.46,0.967,0.977,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,POTA,potato,exact,physical_area,ALL,603.2,583.6,10.818,10.664,True,True,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,RICE,rice,exact,physical_area,ALL,1170.4,1156.58,20.991,21.135,True,True,False,True
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,102.2,100.5,1.833,1.836,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,3.1,3.06,0.056,0.056,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,19.8,19.5,0.355,0.356,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.2,0.21,0.004,0.004,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.5,0.49,0.009,0.009,False,False,False,False
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,2131.8,2086.43,38.233,38.126,True,True,False,True
+nile_delta_tanta_eg,Nile Delta near Tanta,30.85,31.15,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,BARL,barley,exact,physical_area,ALL,1042.2,1041.97,18.178,18.403,True,True,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,15.5,15.48,0.27,0.273,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,2.8,2.8,0.049,0.049,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,LENT,lentil,exact,physical_area,ALL,17.7,17.61,0.309,0.311,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,9.0,9.0,0.157,0.159,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,102.9,103.27,1.795,1.824,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,102.9,103.27,1.795,1.824,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.6,0.6,0.01,0.011,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,POTA,potato,exact,physical_area,ALL,16.9,16.91,0.295,0.299,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.3,0.3,0.005,0.005,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,1.3,1.3,0.023,0.023,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.1,0.1,0.002,0.002,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,3.8,3.8,0.066,0.067,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.2,0.2,0.003,0.004,False,False,False,False
+settat_ma,Settat,32.9,-7.5,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,4520.0,4448.64,78.838,78.571,True,True,False,True
+settat_ma,Settat,32.9,-7.5,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,BARL,barley,exact,physical_area,ALL,17.1,66.32,0.586,2.645,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,3.1,2.63,0.106,0.105,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,COTT,cotton,exact,physical_area,ALL,1364.1,1071.82,46.78,42.748,True,True,False,True
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,2.1,2.9,0.072,0.116,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.8,0.63,0.027,0.025,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,59.4,81.7,2.037,3.258,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,OCER,tef,grouped,physical_area,ALL,18.3,25.1,0.628,1.001,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,9.4,8.61,0.322,0.343,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,9.4,8.61,0.322,0.343,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,POTA,potato,exact,physical_area,ALL,16.4,65.1,0.562,2.596,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,1.6,0.0,0.064,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,RICE,rice,exact,physical_area,ALL,48.0,66.04,1.646,2.634,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,6.9,10.51,0.237,0.419,False,False,False,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,21.43,0.0,0.855,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1370.4,1082.89,46.996,43.19,True,True,False,True
+fergana_valley_uz,Fergana Valley,40.45,71.6,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.1,0.09,0.002,0.002,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,5.8,5.76,0.137,0.159,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.9,2.47,0.021,0.068,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.1,0.08,0.002,0.002,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,167.0,182.74,3.942,5.034,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.6,0.51,0.014,0.014,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,2006.8,1617.26,47.368,44.556,True,True,False,True
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,OCER,tef,grouped,physical_area,ALL,44.4,48.39,1.048,1.333,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,7.9,8.16,0.186,0.225,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,7.9,8.16,0.186,0.225,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,POTA,potato,exact,physical_area,ALL,71.8,79.16,1.695,2.181,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,8.9,9.24,0.21,0.254,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,2.3,2.54,0.054,0.07,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,373.5,355.95,8.816,9.807,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,22.2,22.51,0.524,0.62,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,23.2,24.88,0.548,0.685,False,False,False,False
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1501.1,1270.0,35.432,34.989,True,True,False,True
+shijiazhuang_cn,Shijiazhuang (North China Plain),37.95,114.65,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,369.0,0.0,10.242,False,True,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,RICE,rice,exact,physical_area,ALL,5103.9,3021.59,100.0,83.868,True,True,False,True
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,212.2,0.0,5.89,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+khon_kaen_th,Khon Kaen,16.35,102.95,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,18.9,18.3,0.281,0.28,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,8.5,0.0,0.13,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.4,0.37,0.006,0.006,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,179.4,177.1,2.667,2.714,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,36.6,44.11,0.544,0.676,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,RICE,rice,exact,physical_area,ALL,6308.4,6016.34,93.78,92.202,True,True,False,True
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,48.5,48.66,0.721,0.746,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,134.6,132.32,2.001,2.028,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,79.51,0.0,1.219,False,False,False,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+can_tho_vn,Can Tho (Mekong Delta),10.1,105.65,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,2087.85,2004.58,55.9,55.564,True,True,False,True
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,OCER,tef,grouped,physical_area,ALL,14.07,13.69,0.377,0.38,False,False,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.12,0.11,0.003,0.003,False,False,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.04,0.04,0.001,0.001,False,False,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,1631.26,1587.66,43.675,44.007,True,True,False,True
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.01,0.01,0.0,0.0,False,False,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1.65,1.61,0.044,0.045,False,False,False,False
+ames_ia_us,"Ames, Iowa",42.05,-93.55,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.92,0.83,0.021,0.023,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,1.41,1.18,0.032,0.032,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,COTT,cotton,exact,physical_area,ALL,12.42,10.78,0.283,0.295,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,189.55,197.29,4.318,5.39,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,OCER,tef,grouped,physical_area,ALL,3.96,3.63,0.09,0.099,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,1.79,1.62,0.041,0.044,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.65,0.57,0.015,0.016,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,1.74,1.55,0.04,0.042,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,602.36,558.97,13.721,15.272,True,True,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,1488.17,1237.01,33.898,33.798,True,True,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,7.92,7.13,0.181,0.195,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,2079.25,1639.45,47.362,44.793,True,True,False,True
+salina_ks_us,"Salina, Kansas",38.9,-97.5,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,76.8,61.09,1.695,1.526,False,False,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,87.4,65.89,1.929,1.646,False,False,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,10.0,0.0,0.25,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,1399.4,1066.21,30.893,26.642,True,True,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,4.3,0.0,0.107,False,False,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,POTA,potato,exact,physical_area,ALL,125.5,108.07,2.771,2.7,False,False,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.94,0.0,0.023,False,False,False,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,2840.7,2685.5,62.711,67.104,True,True,False,True
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",27.35,-109.85,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,164.0,69.9,67.213,9.397,True,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.5,0.69,0.205,0.093,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,COTT,cotton,exact,physical_area,ALL,24.1,30.08,9.877,4.043,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,4.0,589.52,1.639,79.255,False,True,False,True
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,RICE,rice,exact,physical_area,ALL,20.0,20.73,8.197,2.787,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.31,0.0,0.042,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,26.7,23.28,10.943,3.129,True,False,False,True
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,2.6,5.56,1.066,0.747,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,2.1,3.7,0.861,0.497,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.06,0.0,0.008,False,False,False,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+sorriso_mt_br,"Sorriso, Mato Grosso",-12.65,-55.6,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,BARL,barley,exact,physical_area,ALL,20.8,52.11,0.294,0.632,False,False,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,6.7,0.0,0.081,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,8.1,0.0,0.098,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,247.8,0.0,3.005,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,81.3,586.78,1.15,7.115,False,False,False,True
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,OCER,tef,grouped,physical_area,ALL,118.7,61.06,1.679,0.74,False,False,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,0.0,818.5,0.0,9.925,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,0.0,818.5,0.0,9.925,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,POTA,potato,exact,physical_area,ALL,2.6,26.44,0.037,0.321,False,False,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,14.4,10.83,0.204,0.131,False,False,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,494.3,0.0,5.994,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,5705.1,4869.04,80.698,59.043,True,True,False,True
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,74.9,0.0,0.908,False,False,True,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,1.4,1.19,0.02,0.014,False,False,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1125.4,988.81,15.919,11.991,True,True,False,False
+pergamino_ar,"Pergamino, Buenos Aires",-33.95,-60.7,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,BARL,barley,exact,physical_area,ALL,660.5,394.74,47.703,28.776,True,True,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,0.0,539.52,0.0,39.329,False,True,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,OCER,tef,grouped,physical_area,ALL,230.3,140.76,16.633,10.261,True,True,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,101.8,55.67,7.352,4.058,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,101.8,55.67,7.352,4.058,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,POTA,potato,exact,physical_area,ALL,6.3,28.37,0.455,2.068,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,19.1,7.86,1.379,0.573,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,0.0,0.2,0.0,0.015,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.1,0.09,0.007,0.006,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,0.0,33.76,0.0,2.461,False,False,False,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,366.5,170.84,26.47,12.454,True,True,False,True
+valladolid_es,Valladolid,41.75,-4.6,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,BARL,barley,exact,physical_area,ALL,307.8,273.76,9.624,9.648,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,4.8,4.22,0.15,0.149,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,LENT,lentil,exact,physical_area,ALL,0.6,0.58,0.019,0.02,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,651.3,582.91,20.365,20.544,True,True,False,True
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,OCER,tef,grouped,physical_area,ALL,52.7,47.09,1.648,1.66,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,33.2,30.28,1.038,1.067,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,33.2,30.28,1.038,1.067,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,POTA,potato,exact,physical_area,ALL,142.6,118.49,4.459,4.176,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,170.2,141.69,5.322,4.994,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.2,0.19,0.006,0.007,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,6.0,5.17,0.188,0.182,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,171.4,147.68,5.359,5.205,False,False,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,836.1,755.8,26.143,26.638,True,True,False,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,821.3,729.48,25.68,25.71,True,True,False,True
+poltava_ua,Poltava,49.5,34.7,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,BARL,barley,exact,physical_area,ALL,655.5,656.43,21.766,20.58,True,True,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,14.1,15.45,0.468,0.484,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,4.1,4.38,0.136,0.137,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,COTT,cotton,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.1,0.1,0.003,0.003,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,LENT,lentil,exact,physical_area,ALL,5.7,6.15,0.189,0.193,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,0.0,5.05,0.0,0.158,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,OCER,tef,grouped,physical_area,ALL,193.7,218.0,6.432,6.834,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,168.5,181.98,5.595,5.705,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,168.5,181.98,5.595,5.705,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,POTA,potato,exact,physical_area,ALL,0.0,7.75,0.0,0.243,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,654.3,712.96,21.726,22.352,True,True,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,RICE,rice,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,1.9,11.59,0.063,0.363,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,3.6,2.99,0.12,0.094,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,4.2,4.12,0.139,0.129,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.1,0.1,0.003,0.003,False,False,False,False
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,1305.8,1362.68,43.359,42.721,True,True,False,True
+wagga_wagga_au,"Wagga Wagga, NSW",-35.0,147.2,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,BARL,barley,exact,physical_area,ALL,0.1,1.43,0.002,0.023,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,BEAN,common_bean,exact,physical_area,ALL,3.8,21.37,0.062,0.344,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,CASS,cassava,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,CHIC,chickpea,exact,physical_area,ALL,54.4,36.7,0.891,0.59,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,COTT,cotton,exact,physical_area,ALL,2479.1,2336.14,40.61,37.588,True,True,False,True
+multan_pk,Multan,30.05,71.65,rq1_chosen,COWP,cowpea,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,GROU,groundnut,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,LENT,lentil,exact,physical_area,ALL,4.2,4.23,0.069,0.068,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,MAIZ,maize,exact,physical_area,ALL,167.2,206.74,2.739,3.326,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,OCER,tef,grouped,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,OPUL,mungbean,grouped,physical_area,ALL,2.0,2.32,0.033,0.037,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,OPUL,faba_bean,grouped,physical_area,ALL,2.0,2.32,0.033,0.037,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,PMIL,pearl_millet,exact,physical_area,ALL,9.2,16.8,0.151,0.27,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,POTA,potato,exact,physical_area,ALL,42.5,59.38,0.696,0.955,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,RAPE,mustard,exact,physical_area,ALL,6.4,11.09,0.105,0.178,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,RICE,rice,exact,physical_area,ALL,767.8,745.47,12.577,11.994,True,True,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,SORG,sorghum,exact,physical_area,ALL,45.1,36.28,0.739,0.584,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,SOYB,soybean,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,SUGC,sugarcane,exact,physical_area,ALL,83.7,86.52,1.371,1.392,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,SUNF,sunflower,exact,physical_area,ALL,32.7,22.73,0.536,0.366,False,False,False,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,SWPO,sweet_potato,exact,physical_area,ALL,0.0,0.0,0.0,0.0,False,False,True,False
+multan_pk,Multan,30.05,71.65,rq1_chosen,WHEA,wheat,exact,physical_area,ALL,2406.4,2627.93,39.419,42.283,True,True,False,True
+multan_pk,Multan,30.05,71.65,rq1_chosen,,berseem_clover,unmapped_no_spam_equivalent,physical_area,ALL,,,,,,,False,False

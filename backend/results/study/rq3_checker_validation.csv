@@ -1,0 +1,7 @@
+category,true_positives,false_positives,false_negatives,true_negatives,n_expected_positive,n_cases,precision,recall,f1
+unsupported_numbers,6,0,0,24,6,30,1.0,1.0,1.0
+wrong_crops,6,0,0,24,6,30,1.0,1.0,1.0
+invented_facts,4,0,0,26,4,30,1.0,1.0,1.0
+wrong_language_script,2,0,0,28,2,30,1.0,1.0,1.0
+english_fragments,4,1,0,25,4,30,0.8,1.0,0.889
+ALL_CATEGORIES_MICRO_AVERAGE,22,1,0,127,22,150,0.957,1.0,0.978

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./.venv/Scripts/python.exe -V)",
+      "Bash(./.venv/Scripts/python.exe -m pip list)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet langgraph reportlab)",
+      "Bash(./.venv/Scripts/python.exe -m pip install --quiet reportlab -v)",
+      "Bash(./.venv/Scripts/python.exe -m pip config list)",
+      "Read(//c/Users/Dell/.pip/**)",
+      "Read(//etc/**)",
+      "Bash(env)"
+    ]
+  }
+}
