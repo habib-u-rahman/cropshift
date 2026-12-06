@@ -1,0 +1,481 @@
+site_id,site_name,water_regime,delta_temp_c,rainfall_change_pct,resilience_rank,Y1_kharif,Y1_rabi,Y2_kharif,Y2_rabi,baseline_score_0_100,stressed_score_0_100,score_drop,resilience_score_0_100
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,1,cotton,wheat,mungbean,wheat,68.6,66.9,1.7,98.3
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,2,cotton,wheat,,wheat,64.9,62.9,2.0,98.0
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,3,,wheat,cotton,wheat,64.9,62.9,2.0,98.0
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,4,cotton,wheat,cotton,potato,70.0,67.1,2.9,97.1
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,5,cotton,potato,cotton,wheat,70.0,67.1,2.9,97.1
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,6,cotton,wheat,cotton,wheat,67.5,64.5,3.0,97.0
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,7,cotton,wheat,cotton,chickpea,71.4,68.4,3.0,97.0
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,8,cotton,wheat,cotton,lentil,71.8,68.8,3.0,97.0
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,9,cotton,chickpea,cotton,wheat,71.4,68.4,3.0,97.0
+faisalabad_pk,Faisalabad,irrigated,1.5,-15.0,10,cotton,lentil,cotton,wheat,71.8,68.8,3.0,97.0
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,1,cotton,wheat,mungbean,wheat,68.6,66.7,1.9,98.1
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,2,cotton,wheat,,wheat,64.9,62.7,2.2,97.8
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,3,,wheat,cotton,wheat,64.9,62.7,2.2,97.8
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,4,cotton,wheat,cotton,wheat,67.5,64.4,3.1,96.9
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,5,cotton,wheat,cotton,potato,70.0,66.9,3.1,96.9
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,6,cotton,potato,cotton,wheat,70.0,66.9,3.1,96.9
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,7,cotton,wheat,cotton,chickpea,71.4,68.2,3.2,96.8
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,8,cotton,wheat,cotton,lentil,71.8,68.6,3.2,96.8
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,9,cotton,chickpea,cotton,wheat,71.4,68.2,3.2,96.8
+faisalabad_pk,Faisalabad,irrigated,3.0,-25.0,10,cotton,lentil,cotton,wheat,71.8,68.6,3.2,96.8
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,1,cotton,potato,cotton,potato,58.4,58.3,0.1,99.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,2,cotton,potato,pearl_millet,potato,57.5,57.4,0.1,99.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,3,pearl_millet,potato,cotton,potato,57.5,57.4,0.1,99.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,4,cotton,potato,,potato,55.9,55.8,0.1,99.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,5,,potato,cotton,potato,55.9,55.8,0.1,99.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,6,cotton,potato,sorghum,potato,58.1,57.9,0.2,99.8
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,7,sorghum,potato,cotton,potato,58.1,57.9,0.2,99.8
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,8,cotton,lentil,cotton,potato,57.9,56.9,1.0,99.0
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,9,cotton,potato,cotton,lentil,57.9,56.9,1.0,99.0
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,1.5,-15.0,10,cotton,lentil,sorghum,potato,57.5,56.4,1.1,98.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,1,cotton,lentil,cotton,potato,57.9,51.8,6.1,93.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,2,cotton,potato,cotton,lentil,57.9,51.8,6.1,93.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,3,cotton,lentil,sorghum,potato,57.5,51.3,6.2,93.8
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,4,cotton,potato,cotton,potato,58.4,48.3,10.1,89.9
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,5,cotton,potato,pearl_millet,potato,57.5,47.3,10.2,89.8
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,6,pearl_millet,potato,cotton,potato,57.5,47.3,10.2,89.8
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,7,cotton,potato,sorghum,potato,58.1,47.8,10.3,89.7
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,8,sorghum,potato,cotton,potato,58.1,47.8,10.3,89.7
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,9,cotton,potato,,potato,55.9,42.4,13.5,86.5
+hyderabad_sindh_pk,Hyderabad (Sindh),irrigated,3.0,-25.0,10,,potato,cotton,potato,55.9,42.4,13.5,86.5
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,1,cotton,wheat,cowpea,wheat,69.6,66.5,3.1,96.9
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,2,cowpea,wheat,cotton,wheat,69.6,66.5,3.1,96.9
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,3,cowpea,wheat,sunflower,wheat,70.6,67.2,3.4,96.6
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,4,sunflower,wheat,cowpea,wheat,70.6,67.2,3.4,96.6
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,5,cowpea,wheat,sunflower,chickpea,71.9,68.4,3.5,96.5
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,6,cowpea,wheat,sunflower,potato,70.9,67.4,3.5,96.5
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,7,cowpea,potato,sunflower,wheat,70.9,67.4,3.5,96.5
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,8,cowpea,wheat,,wheat,64.1,60.2,3.9,96.1
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,9,,wheat,cowpea,wheat,64.1,60.2,3.9,96.1
+chakwal_pk,Chakwal (rainfed),rainfed,1.5,-15.0,10,cowpea,wheat,cowpea,wheat,67.5,62.4,5.1,94.9
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,1,cotton,wheat,cowpea,wheat,69.6,60.8,8.8,91.2
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,2,cowpea,wheat,cotton,wheat,69.6,60.8,8.8,91.2
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,3,cowpea,wheat,,wheat,64.1,54.9,9.2,90.8
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,4,,wheat,cowpea,wheat,64.1,54.9,9.2,90.8
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,5,cowpea,wheat,sunflower,wheat,70.6,58.4,12.2,87.8
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,6,sunflower,wheat,cowpea,wheat,70.6,58.4,12.2,87.8
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,7,cowpea,wheat,cowpea,wheat,67.5,55.2,12.3,87.7
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,8,cowpea,wheat,sunflower,chickpea,71.9,59.6,12.3,87.7
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,9,cowpea,wheat,sunflower,potato,70.9,58.6,12.3,87.7
+chakwal_pk,Chakwal (rainfed),rainfed,3.0,-25.0,10,cowpea,potato,sunflower,wheat,70.9,58.6,12.3,87.7
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,1,rice,wheat,sunflower,wheat,76.3,74.2,2.1,97.9
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,2,rice,chickpea,sunflower,wheat,79.5,77.4,2.1,97.9
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,3,rice,sunflower,rice,wheat,76.3,72.6,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,4,rice,wheat,groundnut,wheat,74.5,70.8,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,5,rice,chickpea,rice,wheat,74.5,70.8,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,6,rice,chickpea,rice,sunflower,79.5,75.8,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,7,rice,sunflower,rice,chickpea,79.5,75.8,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,8,rice,sunflower,groundnut,wheat,79.5,75.8,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,9,rice,lentil,rice,wheat,75.7,72.0,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,1.5,-15.0,10,rice,lentil,rice,sunflower,80.7,77.0,3.7,96.3
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,1,rice,wheat,sunflower,wheat,76.3,70.6,5.7,94.3
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,2,rice,chickpea,sunflower,wheat,79.5,73.8,5.7,94.3
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,3,rice,sunflower,rice,wheat,76.3,65.7,10.6,89.4
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,4,rice,chickpea,rice,sunflower,79.5,68.9,10.6,89.4
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,5,rice,sunflower,rice,chickpea,79.5,68.9,10.6,89.4
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,6,rice,sunflower,groundnut,wheat,79.5,68.9,10.6,89.4
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,7,rice,lentil,rice,sunflower,80.7,70.1,10.6,89.4
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,8,rice,wheat,groundnut,wheat,74.5,63.8,10.7,89.3
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,9,rice,chickpea,rice,wheat,74.5,63.8,10.7,89.3
+ludhiana_in,Ludhiana,irrigated,3.0,-25.0,10,rice,lentil,rice,wheat,75.7,65.0,10.7,89.3
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,1,rice,sunflower,rice,,70.6,69.5,1.1,98.9
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,2,rice,sunflower,rice,sunflower,74.9,73.7,1.2,98.8
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,3,rice,sunflower,groundnut,sunflower,77.6,76.3,1.3,98.7
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,4,groundnut,sunflower,rice,sunflower,77.6,76.3,1.3,98.7
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,5,rice,sunflower,mungbean,sunflower,77.2,75.9,1.3,98.7
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,6,mungbean,sunflower,rice,sunflower,77.2,75.9,1.3,98.7
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,7,rice,sunflower,cowpea,sunflower,76.9,75.6,1.3,98.7
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,8,cowpea,sunflower,rice,sunflower,76.9,75.6,1.3,98.7
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,9,rice,chickpea,rice,sunflower,74.6,72.2,2.4,97.6
+bogura_bd,Bogura (Bogra),supplementary,1.5,-15.0,10,rice,sunflower,rice,chickpea,74.6,72.2,2.4,97.6
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,1,rice,sunflower,mungbean,sunflower,77.2,73.5,3.7,96.3
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,2,mungbean,sunflower,rice,sunflower,77.2,73.5,3.7,96.3
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,3,rice,sunflower,cowpea,sunflower,76.9,73.2,3.7,96.3
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,4,cowpea,sunflower,rice,sunflower,76.9,73.2,3.7,96.3
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,5,rice,sunflower,rice,sunflower,74.9,70.1,4.8,95.2
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,6,rice,sunflower,groundnut,sunflower,77.6,72.5,5.1,94.9
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,7,groundnut,sunflower,rice,sunflower,77.6,72.5,5.1,94.9
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,8,rice,sunflower,rice,,70.6,65.0,5.6,94.4
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,9,rice,chickpea,rice,sunflower,74.6,66.3,8.3,91.7
+bogura_bd,Bogura (Bogra),supplementary,3.0,-25.0,10,rice,sunflower,rice,chickpea,74.6,66.3,8.3,91.7
+kano_ng,Kano,rainfed,1.5,-15.0,1,sorghum,sunflower,pearl_millet,sunflower,67.4,66.6,0.8,99.2
+kano_ng,Kano,rainfed,1.5,-15.0,2,pearl_millet,sunflower,sorghum,sunflower,67.4,66.6,0.8,99.2
+kano_ng,Kano,rainfed,1.5,-15.0,3,pearl_millet,sunflower,pearl_millet,sunflower,67.5,66.6,0.9,99.1
+kano_ng,Kano,rainfed,1.5,-15.0,4,pearl_millet,sunflower,pearl_millet,,63.5,62.6,0.9,99.1
+kano_ng,Kano,rainfed,1.5,-15.0,5,pearl_millet,,pearl_millet,sunflower,63.5,62.6,0.9,99.1
+kano_ng,Kano,rainfed,1.5,-15.0,6,sorghum,sunflower,pearl_millet,,63.3,62.4,0.9,99.1
+kano_ng,Kano,rainfed,1.5,-15.0,7,mungbean,sunflower,sorghum,sunflower,72.5,71.1,1.4,98.6
+kano_ng,Kano,rainfed,1.5,-15.0,8,sorghum,sunflower,mungbean,sunflower,72.5,71.1,1.4,98.6
+kano_ng,Kano,rainfed,1.5,-15.0,9,mungbean,sunflower,pearl_millet,sunflower,72.6,71.1,1.5,98.5
+kano_ng,Kano,rainfed,1.5,-15.0,10,pearl_millet,sunflower,mungbean,sunflower,72.6,71.1,1.5,98.5
+kano_ng,Kano,rainfed,3.0,-25.0,1,sorghum,sunflower,pearl_millet,sunflower,67.4,65.9,1.5,98.5
+kano_ng,Kano,rainfed,3.0,-25.0,2,pearl_millet,sunflower,sorghum,sunflower,67.4,65.9,1.5,98.5
+kano_ng,Kano,rainfed,3.0,-25.0,3,sorghum,sunflower,pearl_millet,,63.3,61.8,1.5,98.5
+kano_ng,Kano,rainfed,3.0,-25.0,4,pearl_millet,sunflower,pearl_millet,sunflower,67.5,65.9,1.6,98.4
+kano_ng,Kano,rainfed,3.0,-25.0,5,pearl_millet,sunflower,pearl_millet,,63.5,61.9,1.6,98.4
+kano_ng,Kano,rainfed,3.0,-25.0,6,pearl_millet,,pearl_millet,sunflower,63.5,61.9,1.6,98.4
+kano_ng,Kano,rainfed,3.0,-25.0,7,mungbean,sunflower,sorghum,sunflower,72.5,66.0,6.5,93.5
+kano_ng,Kano,rainfed,3.0,-25.0,8,sorghum,sunflower,mungbean,sunflower,72.5,66.0,6.5,93.5
+kano_ng,Kano,rainfed,3.0,-25.0,9,mungbean,sunflower,pearl_millet,sunflower,72.6,66.0,6.6,93.4
+kano_ng,Kano,rainfed,3.0,-25.0,10,pearl_millet,sunflower,mungbean,sunflower,72.6,66.0,6.6,93.4
+kitale_ke,Kitale,rainfed,1.5,-15.0,1,maize,lentil,maize,sunflower,71.6,69.9,1.7,98.3
+kitale_ke,Kitale,rainfed,1.5,-15.0,2,maize,sunflower,maize,lentil,71.6,69.9,1.7,98.3
+kitale_ke,Kitale,rainfed,1.5,-15.0,3,maize,potato,maize,sunflower,71.2,69.5,1.7,98.3
+kitale_ke,Kitale,rainfed,1.5,-15.0,4,maize,sunflower,maize,potato,71.2,69.5,1.7,98.3
+kitale_ke,Kitale,rainfed,1.5,-15.0,5,maize,sunflower,maize,faba_bean,70.6,68.9,1.7,98.3
+kitale_ke,Kitale,rainfed,1.5,-15.0,6,maize,faba_bean,maize,sunflower,70.6,68.9,1.7,98.3
+kitale_ke,Kitale,rainfed,1.5,-15.0,7,maize,chickpea,maize,sunflower,71.6,69.8,1.8,98.2
+kitale_ke,Kitale,rainfed,1.5,-15.0,8,maize,sunflower,maize,chickpea,71.6,69.8,1.8,98.2
+kitale_ke,Kitale,rainfed,1.5,-15.0,9,maize,sunflower,common_bean,sunflower,75.8,73.9,1.9,98.1
+kitale_ke,Kitale,rainfed,1.5,-15.0,10,common_bean,sunflower,maize,sunflower,75.8,73.9,1.9,98.1
+kitale_ke,Kitale,rainfed,3.0,-25.0,1,maize,sunflower,maize,faba_bean,70.6,67.7,2.9,97.1
+kitale_ke,Kitale,rainfed,3.0,-25.0,2,maize,faba_bean,maize,sunflower,70.6,67.7,2.9,97.1
+kitale_ke,Kitale,rainfed,3.0,-25.0,3,maize,lentil,maize,sunflower,71.6,68.6,3.0,97.0
+kitale_ke,Kitale,rainfed,3.0,-25.0,4,maize,sunflower,maize,lentil,71.6,68.6,3.0,97.0
+kitale_ke,Kitale,rainfed,3.0,-25.0,5,maize,potato,maize,sunflower,71.2,68.2,3.0,97.0
+kitale_ke,Kitale,rainfed,3.0,-25.0,6,maize,sunflower,maize,potato,71.2,68.2,3.0,97.0
+kitale_ke,Kitale,rainfed,3.0,-25.0,7,maize,chickpea,maize,sunflower,71.6,68.5,3.1,96.9
+kitale_ke,Kitale,rainfed,3.0,-25.0,8,maize,sunflower,maize,chickpea,71.6,68.5,3.1,96.9
+kitale_ke,Kitale,rainfed,3.0,-25.0,9,maize,sunflower,common_bean,sunflower,75.8,72.4,3.4,96.6
+kitale_ke,Kitale,rainfed,3.0,-25.0,10,common_bean,sunflower,maize,sunflower,75.8,72.4,3.4,96.6
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,1,maize,chickpea,maize,sunflower,71.7,70.5,1.2,98.8
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,2,maize,lentil,maize,sunflower,73.2,72.0,1.2,98.8
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,3,maize,sunflower,maize,chickpea,71.7,70.5,1.2,98.8
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,4,maize,sunflower,maize,lentil,73.2,72.0,1.2,98.8
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,5,maize,sunflower,common_bean,sunflower,77.4,75.7,1.7,98.3
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,6,common_bean,sunflower,maize,sunflower,77.4,75.7,1.7,98.3
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,7,maize,sunflower,mungbean,sunflower,77.5,75.7,1.8,98.2
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,8,mungbean,sunflower,maize,sunflower,77.5,75.7,1.8,98.2
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,9,maize,sunflower,cowpea,sunflower,76.8,75.0,1.8,98.2
+lilongwe_mw,Lilongwe,rainfed,1.5,-15.0,10,cowpea,sunflower,maize,sunflower,76.8,75.0,1.8,98.2
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,1,maize,chickpea,maize,sunflower,71.7,69.6,2.1,97.9
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,2,maize,sunflower,maize,chickpea,71.7,69.6,2.1,97.9
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,3,maize,sunflower,mungbean,sunflower,77.5,74.5,3.0,97.0
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,4,mungbean,sunflower,maize,sunflower,77.5,74.5,3.0,97.0
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,5,maize,sunflower,common_bean,sunflower,77.4,74.4,3.0,97.0
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,6,common_bean,sunflower,maize,sunflower,77.4,74.4,3.0,97.0
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,7,maize,sunflower,cowpea,sunflower,76.8,73.8,3.0,97.0
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,8,cowpea,sunflower,maize,sunflower,76.8,73.8,3.0,97.0
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,9,maize,lentil,maize,sunflower,73.2,69.5,3.7,96.3
+lilongwe_mw,Lilongwe,rainfed,3.0,-25.0,10,maize,sunflower,maize,lentil,73.2,69.5,3.7,96.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,1,common_bean,wheat,sunflower,wheat,65.7,65.1,0.6,99.4
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,2,sunflower,wheat,common_bean,wheat,65.7,65.1,0.6,99.4
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,3,soybean,wheat,common_bean,wheat,64.0,63.4,0.6,99.4
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,4,common_bean,wheat,common_bean,wheat,64.8,64.1,0.7,99.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,5,common_bean,wheat,common_bean,sunflower,70.6,69.6,1.0,99.0
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,6,common_bean,sunflower,common_bean,wheat,70.6,69.6,1.0,99.0
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,7,soybean,wheat,common_bean,sunflower,69.6,68.6,1.0,99.0
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,8,soybean,sunflower,common_bean,wheat,69.6,68.6,1.0,99.0
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,9,common_bean,wheat,soybean,sunflower,69.6,68.6,1.0,99.0
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,1.5,-15.0,10,common_bean,sunflower,soybean,wheat,69.6,68.6,1.0,99.0
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,1,common_bean,wheat,sunflower,wheat,65.7,64.6,1.1,98.9
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,2,sunflower,wheat,common_bean,wheat,65.7,64.6,1.1,98.9
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,3,soybean,wheat,common_bean,wheat,64.0,62.9,1.1,98.9
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,4,common_bean,wheat,common_bean,wheat,64.8,63.6,1.2,98.8
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,5,common_bean,wheat,common_bean,sunflower,70.6,68.9,1.7,98.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,6,common_bean,sunflower,common_bean,wheat,70.6,68.9,1.7,98.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,7,soybean,wheat,common_bean,sunflower,69.6,67.9,1.7,98.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,8,soybean,sunflower,common_bean,wheat,69.6,67.9,1.7,98.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,9,common_bean,wheat,soybean,sunflower,69.6,67.9,1.7,98.3
+debre_zeit_et,Debre Zeit (Bishoftu),rainfed,3.0,-25.0,10,common_bean,sunflower,soybean,wheat,69.6,67.9,1.7,98.3
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,1,common_bean,wheat,,wheat,66.9,66.6,0.3,99.7
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,2,common_bean,wheat,sunflower,wheat,73.8,73.4,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,3,sunflower,wheat,common_bean,wheat,73.8,73.4,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,4,common_bean,wheat,common_bean,wheat,72.7,72.3,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,5,common_bean,wheat,common_bean,sunflower,76.2,75.8,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,6,common_bean,sunflower,common_bean,wheat,76.2,75.8,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,7,common_bean,wheat,sunflower,chickpea,76.1,75.7,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,8,common_bean,wheat,sunflower,potato,75.6,75.2,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,9,common_bean,potato,sunflower,wheat,75.6,75.2,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,1.5,-15.0,10,sunflower,wheat,common_bean,potato,75.6,75.2,0.4,99.6
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,1,common_bean,wheat,sunflower,wheat,73.8,73.2,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,2,sunflower,wheat,common_bean,wheat,73.8,73.2,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,3,common_bean,wheat,sunflower,chickpea,76.1,75.5,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,4,common_bean,wheat,sunflower,potato,75.6,75.0,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,5,common_bean,wheat,,wheat,66.9,66.3,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,6,common_bean,potato,sunflower,wheat,75.6,75.0,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,7,sunflower,wheat,common_bean,potato,75.6,75.0,0.6,99.4
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,8,common_bean,wheat,common_bean,wheat,72.7,72.0,0.7,99.3
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,9,common_bean,wheat,common_bean,sunflower,76.2,75.5,0.7,99.3
+nile_delta_tanta_eg,Nile Delta near Tanta,irrigated,3.0,-25.0,10,common_bean,sunflower,common_bean,wheat,76.2,75.5,0.7,99.3
+settat_ma,Settat,rainfed,1.5,-15.0,1,tef,chickpea,,wheat,66.7,64.7,2.0,98.0
+settat_ma,Settat,rainfed,1.5,-15.0,2,tef,wheat,tef,wheat,65.7,63.5,2.2,97.8
+settat_ma,Settat,rainfed,1.5,-15.0,3,tef,berseem_clover,tef,wheat,70.5,68.3,2.2,97.8
+settat_ma,Settat,rainfed,1.5,-15.0,4,tef,chickpea,tef,wheat,70.6,68.3,2.3,97.7
+settat_ma,Settat,rainfed,1.5,-15.0,5,tef,wheat,tef,chickpea,69.3,67.0,2.3,97.7
+settat_ma,Settat,rainfed,1.5,-15.0,6,tef,chickpea,tef,chickpea,72.7,70.3,2.4,97.6
+settat_ma,Settat,rainfed,1.5,-15.0,7,tef,lentil,tef,wheat,71.3,67.5,3.8,96.2
+settat_ma,Settat,rainfed,1.5,-15.0,8,tef,wheat,tef,lentil,70.0,66.2,3.8,96.2
+settat_ma,Settat,rainfed,1.5,-15.0,9,tef,chickpea,tef,lentil,73.4,69.5,3.9,96.1
+settat_ma,Settat,rainfed,1.5,-15.0,10,tef,faba_bean,tef,wheat,70.8,66.7,4.1,95.9
+settat_ma,Settat,rainfed,3.0,-25.0,1,tef,chickpea,tef,chickpea,72.7,68.5,4.2,95.8
+settat_ma,Settat,rainfed,3.0,-25.0,2,tef,berseem_clover,tef,wheat,70.5,65.6,4.9,95.1
+settat_ma,Settat,rainfed,3.0,-25.0,3,tef,chickpea,,wheat,66.7,61.7,5.0,95.0
+settat_ma,Settat,rainfed,3.0,-25.0,4,tef,chickpea,tef,wheat,70.6,65.5,5.1,94.9
+settat_ma,Settat,rainfed,3.0,-25.0,5,tef,wheat,tef,chickpea,69.3,64.2,5.1,94.9
+settat_ma,Settat,rainfed,3.0,-25.0,6,tef,wheat,tef,wheat,65.7,59.7,6.0,94.0
+settat_ma,Settat,rainfed,3.0,-25.0,7,tef,faba_bean,tef,wheat,70.8,62.9,7.9,92.1
+settat_ma,Settat,rainfed,3.0,-25.0,8,tef,chickpea,tef,lentil,73.4,65.2,8.2,91.8
+settat_ma,Settat,rainfed,3.0,-25.0,9,tef,lentil,tef,wheat,71.3,62.2,9.1,90.9
+settat_ma,Settat,rainfed,3.0,-25.0,10,tef,wheat,tef,lentil,70.0,60.9,9.1,90.9
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,1,cotton,wheat,cotton,wheat,76.3,75.8,0.5,99.5
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,2,cotton,wheat,cotton,faba_bean,80.0,79.5,0.5,99.5
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,3,cotton,faba_bean,cotton,wheat,80.0,79.5,0.5,99.5
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,4,cotton,wheat,cotton,potato,77.5,77.0,0.5,99.5
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,5,cotton,potato,cotton,wheat,77.5,77.0,0.5,99.5
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,6,cotton,wheat,cotton,berseem_clover,79.6,79.1,0.5,99.5
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,7,cotton,wheat,cotton,chickpea,78.9,78.3,0.6,99.4
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,8,cotton,wheat,cotton,lentil,80.6,80.0,0.6,99.4
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,9,cotton,chickpea,cotton,wheat,78.9,78.3,0.6,99.4
+fergana_valley_uz,Fergana Valley,irrigated,1.5,-15.0,10,cotton,lentil,cotton,wheat,80.6,80.0,0.6,99.4
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,1,cotton,wheat,cotton,wheat,76.3,71.8,4.5,95.5
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,2,cotton,wheat,cotton,faba_bean,80.0,75.5,4.5,95.5
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,3,cotton,faba_bean,cotton,wheat,80.0,75.5,4.5,95.5
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,4,cotton,wheat,cotton,potato,77.5,73.0,4.5,95.5
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,5,cotton,potato,cotton,wheat,77.5,73.0,4.5,95.5
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,6,cotton,wheat,cotton,berseem_clover,79.6,75.1,4.5,95.5
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,7,cotton,wheat,cotton,chickpea,78.9,74.3,4.6,95.4
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,8,cotton,wheat,cotton,lentil,80.6,76.0,4.6,95.4
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,9,cotton,chickpea,cotton,wheat,78.9,74.3,4.6,95.4
+fergana_valley_uz,Fergana Valley,irrigated,3.0,-25.0,10,cotton,lentil,cotton,wheat,80.6,76.0,4.6,95.4
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,1,mungbean,wheat,sunflower,wheat,68.2,67.5,0.7,99.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,2,sunflower,wheat,mungbean,wheat,68.2,67.5,0.7,99.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,3,cowpea,wheat,sunflower,wheat,67.7,67.0,0.7,99.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,4,sunflower,wheat,cowpea,wheat,67.7,67.0,0.7,99.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,5,cotton,wheat,mungbean,wheat,67.9,67.2,0.7,99.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,6,mungbean,wheat,cotton,wheat,67.9,67.2,0.7,99.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,7,maize,sunflower,cowpea,wheat,67.2,64.5,2.7,97.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,8,maize,sunflower,mungbean,wheat,67.8,65.0,2.8,97.2
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,9,maize,wheat,cowpea,wheat,62.2,59.4,2.8,97.2
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,1.5,-15.0,10,maize,wheat,mungbean,wheat,62.8,59.9,2.9,97.1
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,1,cowpea,wheat,sunflower,wheat,67.7,65.4,2.3,97.7
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,2,sunflower,wheat,cowpea,wheat,67.7,65.4,2.3,97.7
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,3,cotton,wheat,mungbean,wheat,67.9,64.2,3.7,96.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,4,mungbean,wheat,cotton,wheat,67.9,64.2,3.7,96.3
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,5,mungbean,wheat,sunflower,wheat,68.2,63.4,4.8,95.2
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,6,sunflower,wheat,mungbean,wheat,68.2,63.4,4.8,95.2
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,7,maize,wheat,cowpea,wheat,62.2,57.0,5.2,94.8
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,8,maize,sunflower,cowpea,wheat,67.2,61.0,6.2,93.8
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,9,maize,wheat,mungbean,wheat,62.8,55.0,7.8,92.2
+shijiazhuang_cn,Shijiazhuang (North China Plain),supplementary,3.0,-25.0,10,maize,sunflower,mungbean,wheat,67.8,59.0,8.8,91.2
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,1,rice,sunflower,rice,sunflower,73.2,72.0,1.2,98.8
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,2,rice,sunflower,rice,,68.0,66.8,1.2,98.8
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,3,rice,sunflower,groundnut,sunflower,76.0,74.7,1.3,98.7
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,4,groundnut,sunflower,rice,sunflower,76.0,74.7,1.3,98.7
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,5,rice,sunflower,soybean,sunflower,76.6,75.3,1.3,98.7
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,6,soybean,sunflower,rice,sunflower,76.6,75.3,1.3,98.7
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,7,rice,sunflower,mungbean,sunflower,75.8,74.4,1.4,98.6
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,8,mungbean,sunflower,rice,sunflower,75.8,74.4,1.4,98.6
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,9,rice,sunflower,cowpea,sunflower,75.8,74.4,1.4,98.6
+khon_kaen_th,Khon Kaen,rainfed,1.5,-15.0,10,cowpea,sunflower,rice,sunflower,75.8,74.4,1.4,98.6
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,1,rice,sunflower,rice,,68.0,66.0,2.0,98.0
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,2,rice,sunflower,rice,sunflower,73.2,71.1,2.1,97.9
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,3,rice,sunflower,mungbean,sunflower,75.8,73.5,2.3,97.7
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,4,mungbean,sunflower,rice,sunflower,75.8,73.5,2.3,97.7
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,5,rice,sunflower,groundnut,sunflower,76.0,73.7,2.3,97.7
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,6,groundnut,sunflower,rice,sunflower,76.0,73.7,2.3,97.7
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,7,rice,sunflower,soybean,sunflower,76.6,74.3,2.3,97.7
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,8,soybean,sunflower,rice,sunflower,76.6,74.3,2.3,97.7
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,9,rice,sunflower,cowpea,sunflower,75.8,73.4,2.4,97.6
+khon_kaen_th,Khon Kaen,rainfed,3.0,-25.0,10,cowpea,sunflower,rice,sunflower,75.8,73.4,2.4,97.6
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,1,rice,sunflower,rice,sunflower,82.5,82.0,0.5,99.5
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,2,rice,sunflower,rice,,77.9,77.4,0.5,99.5
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,3,rice,,rice,sunflower,77.9,77.4,0.5,99.5
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,4,rice,chickpea,rice,sunflower,83.0,82.2,0.8,99.2
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,5,rice,sunflower,rice,chickpea,83.0,82.2,0.8,99.2
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,6,groundnut,sunflower,rice,chickpea,84.0,83.2,0.8,99.2
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,7,mungbean,sunflower,rice,chickpea,83.1,82.3,0.8,99.2
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,8,rice,chickpea,rice,chickpea,79.3,78.4,0.9,99.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,9,rice,berseem_clover,rice,sunflower,81.5,77.9,3.6,96.4
+can_tho_vn,Can Tho (Mekong Delta),irrigated,1.5,-15.0,10,rice,sunflower,rice,berseem_clover,81.5,77.9,3.6,96.4
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,1,rice,sunflower,rice,sunflower,82.5,81.6,0.9,99.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,2,rice,sunflower,rice,,77.9,77.0,0.9,99.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,3,rice,,rice,sunflower,77.9,77.0,0.9,99.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,4,rice,berseem_clover,rice,sunflower,81.5,76.6,4.9,95.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,5,rice,sunflower,rice,berseem_clover,81.5,76.6,4.9,95.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,6,rice,chickpea,rice,sunflower,83.0,77.2,5.8,94.2
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,7,rice,sunflower,rice,chickpea,83.0,77.2,5.8,94.2
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,8,groundnut,sunflower,rice,chickpea,84.0,78.1,5.9,94.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,9,mungbean,sunflower,rice,chickpea,83.1,77.2,5.9,94.1
+can_tho_vn,Can Tho (Mekong Delta),irrigated,3.0,-25.0,10,rice,chickpea,rice,chickpea,79.3,68.6,10.7,89.3
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,1,soybean,potato,maize,chickpea,76.7,74.8,1.9,98.1
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,2,soybean,potato,maize,faba_bean,77.4,75.5,1.9,98.1
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,3,soybean,potato,maize,lentil,77.2,75.2,2.0,98.0
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,4,maize,mustard,soybean,potato,76.9,74.9,2.0,98.0
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,5,maize,potato,soybean,mustard,76.9,74.9,2.0,98.0
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,6,soybean,mustard,maize,potato,76.9,74.9,2.0,98.0
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,7,soybean,potato,maize,mustard,76.9,74.9,2.0,98.0
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,8,soybean,mustard,soybean,potato,77.7,75.6,2.1,97.9
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,9,soybean,potato,soybean,mustard,77.7,75.6,2.1,97.9
+ames_ia_us,"Ames, Iowa",rainfed,1.5,-15.0,10,soybean,potato,soybean,potato,75.7,73.6,2.1,97.9
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,1,soybean,potato,maize,faba_bean,77.4,74.0,3.4,96.6
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,2,soybean,potato,maize,chickpea,76.7,73.2,3.5,96.5
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,3,soybean,potato,maize,lentil,77.2,73.7,3.5,96.5
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,4,maize,mustard,soybean,potato,76.9,73.3,3.6,96.4
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,5,maize,potato,soybean,mustard,76.9,73.3,3.6,96.4
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,6,soybean,mustard,maize,potato,76.9,73.3,3.6,96.4
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,7,soybean,potato,maize,mustard,76.9,73.3,3.6,96.4
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,8,soybean,mustard,soybean,potato,77.7,74.0,3.7,96.3
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,9,soybean,potato,soybean,mustard,77.7,74.0,3.7,96.3
+ames_ia_us,"Ames, Iowa",rainfed,3.0,-25.0,10,soybean,potato,soybean,potato,75.7,72.0,3.7,96.3
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,1,cowpea,wheat,sunflower,wheat,67.4,65.4,2.0,98.0
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,2,sunflower,wheat,cowpea,wheat,67.4,65.4,2.0,98.0
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,3,cotton,wheat,mungbean,wheat,67.3,65.3,2.0,98.0
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,4,mungbean,wheat,sunflower,wheat,68.4,66.3,2.1,97.9
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,5,sunflower,wheat,mungbean,wheat,68.4,66.3,2.1,97.9
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,6,mungbean,wheat,cowpea,wheat,67.1,65.0,2.1,97.9
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,7,cowpea,wheat,mungbean,wheat,67.1,65.0,2.1,97.9
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,8,mungbean,wheat,mungbean,wheat,67.6,65.4,2.2,97.8
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,9,mungbean,wheat,,wheat,63.2,60.7,2.5,97.5
+salina_ks_us,"Salina, Kansas",rainfed,1.5,-15.0,10,,wheat,mungbean,wheat,63.2,60.7,2.5,97.5
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,1,mungbean,wheat,cowpea,wheat,67.1,63.3,3.8,96.2
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,2,cowpea,wheat,mungbean,wheat,67.1,63.3,3.8,96.2
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,3,mungbean,wheat,mungbean,wheat,67.6,63.7,3.9,96.1
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,4,cotton,wheat,mungbean,wheat,67.3,63.0,4.3,95.7
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,5,mungbean,wheat,,wheat,63.2,58.8,4.4,95.6
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,6,,wheat,mungbean,wheat,63.2,58.8,4.4,95.6
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,7,cowpea,wheat,sunflower,wheat,67.4,61.4,6.0,94.0
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,8,sunflower,wheat,cowpea,wheat,67.4,61.4,6.0,94.0
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,9,mungbean,wheat,sunflower,wheat,68.4,62.3,6.1,93.9
+salina_ks_us,"Salina, Kansas",rainfed,3.0,-25.0,10,sunflower,wheat,mungbean,wheat,68.4,62.3,6.1,93.9
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,1,cotton,wheat,cowpea,wheat,71.7,70.5,1.2,98.8
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,2,cowpea,wheat,cotton,wheat,71.7,70.5,1.2,98.8
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,3,cowpea,wheat,sunflower,wheat,72.3,71.0,1.3,98.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,4,sunflower,wheat,cowpea,wheat,72.3,71.0,1.3,98.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,5,mungbean,wheat,cowpea,wheat,70.8,65.5,5.3,94.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,6,cotton,wheat,mungbean,wheat,72.4,66.3,6.1,93.9
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,7,mungbean,wheat,cotton,wheat,72.4,66.3,6.1,93.9
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,8,mungbean,wheat,sunflower,wheat,73.0,66.7,6.3,93.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,9,sunflower,wheat,mungbean,wheat,73.0,66.7,6.3,93.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,1.5,-15.0,10,mungbean,wheat,mungbean,wheat,71.0,60.7,10.3,89.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,1,cowpea,wheat,sunflower,wheat,72.3,65.1,7.2,92.8
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,2,sunflower,wheat,cowpea,wheat,72.3,65.1,7.2,92.8
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,3,cotton,wheat,cowpea,wheat,71.7,64.5,7.2,92.8
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,4,cowpea,wheat,cotton,wheat,71.7,64.5,7.2,92.8
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,5,mungbean,wheat,cowpea,wheat,70.8,63.5,7.3,92.7
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,6,mungbean,wheat,sunflower,wheat,73.0,62.1,10.9,89.1
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,7,sunflower,wheat,mungbean,wheat,73.0,62.1,10.9,89.1
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,8,cotton,wheat,mungbean,wheat,72.4,61.5,10.9,89.1
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,9,mungbean,wheat,cotton,wheat,72.4,61.5,10.9,89.1
+ciudad_obregon_mx,"Ciudad Obregón, Sonora",irrigated,3.0,-25.0,10,mungbean,wheat,mungbean,wheat,71.0,60.0,11.0,89.0
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,1,soybean,sunflower,soybean,sunflower,71.2,70.0,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,2,soybean,sunflower,soybean,,66.6,65.4,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,3,soybean,,soybean,sunflower,66.6,65.4,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,4,maize,sunflower,soybean,sunflower,70.2,69.0,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,5,soybean,sunflower,maize,sunflower,70.2,69.0,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,6,maize,sunflower,soybean,,65.6,64.4,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,7,maize,,soybean,sunflower,65.6,64.4,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,8,soybean,sunflower,maize,,65.6,64.4,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,9,soybean,,maize,sunflower,65.6,64.4,1.2,98.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,1.5,-15.0,10,mungbean,sunflower,soybean,sunflower,72.3,71.0,1.3,98.7
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,1,soybean,sunflower,soybean,sunflower,71.2,69.1,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,2,soybean,sunflower,soybean,,66.6,64.5,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,3,soybean,,soybean,sunflower,66.6,64.5,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,4,maize,sunflower,soybean,,65.6,63.5,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,5,maize,,soybean,sunflower,65.6,63.5,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,6,soybean,sunflower,maize,,65.6,63.5,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,7,soybean,,maize,sunflower,65.6,63.5,2.1,97.9
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,8,maize,sunflower,soybean,sunflower,70.2,68.0,2.2,97.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,9,soybean,sunflower,maize,sunflower,70.2,68.0,2.2,97.8
+sorriso_mt_br,"Sorriso, Mato Grosso",rainfed,3.0,-25.0,10,mungbean,sunflower,soybean,sunflower,72.3,70.1,2.2,97.8
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,1,soybean,sunflower,soybean,,67.1,66.4,0.7,99.3
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,2,soybean,,soybean,sunflower,67.1,66.4,0.7,99.3
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,3,maize,sunflower,soybean,sunflower,70.5,69.8,0.7,99.3
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,4,soybean,sunflower,maize,sunflower,70.5,69.8,0.7,99.3
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,5,soybean,sunflower,soybean,sunflower,71.7,70.9,0.8,99.2
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,6,soybean,potato,soybean,sunflower,70.1,66.5,3.6,96.4
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,7,soybean,sunflower,soybean,potato,70.1,66.5,3.6,96.4
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,8,maize,potato,soybean,sunflower,69.0,65.4,3.6,96.4
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,9,maize,sunflower,soybean,potato,69.0,65.4,3.6,96.4
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,1.5,-15.0,10,soybean,potato,maize,sunflower,69.0,65.4,3.6,96.4
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,1,soybean,sunflower,soybean,,67.1,65.8,1.3,98.7
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,2,soybean,,soybean,sunflower,67.1,65.8,1.3,98.7
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,3,maize,sunflower,soybean,sunflower,70.5,69.2,1.3,98.7
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,4,soybean,sunflower,maize,sunflower,70.5,69.2,1.3,98.7
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,5,soybean,sunflower,soybean,sunflower,71.7,70.3,1.4,98.6
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,6,soybean,potato,soybean,sunflower,70.1,65.9,4.2,95.8
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,7,soybean,sunflower,soybean,potato,70.1,65.9,4.2,95.8
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,8,maize,potato,soybean,sunflower,69.0,64.8,4.2,95.8
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,9,maize,sunflower,soybean,potato,69.0,64.8,4.2,95.8
+pergamino_ar,"Pergamino, Buenos Aires",rainfed,3.0,-25.0,10,soybean,potato,maize,sunflower,69.0,64.8,4.2,95.8
+valladolid_es,Valladolid,rainfed,1.5,-15.0,1,tef,berseem_clover,tef,wheat,69.9,69.6,0.3,99.7
+valladolid_es,Valladolid,rainfed,1.5,-15.0,2,tef,faba_bean,tef,wheat,70.9,70.4,0.5,99.5
+valladolid_es,Valladolid,rainfed,1.5,-15.0,3,tef,wheat,tef,faba_bean,69.6,69.1,0.5,99.5
+valladolid_es,Valladolid,rainfed,1.5,-15.0,4,tef,chickpea,tef,wheat,70.2,69.6,0.6,99.4
+valladolid_es,Valladolid,rainfed,1.5,-15.0,5,tef,wheat,tef,wheat,65.5,64.9,0.6,99.4
+valladolid_es,Valladolid,rainfed,1.5,-15.0,6,tef,wheat,tef,lentil,70.1,69.5,0.6,99.4
+valladolid_es,Valladolid,rainfed,1.5,-15.0,7,tef,lentil,tef,wheat,71.5,70.8,0.7,99.3
+valladolid_es,Valladolid,rainfed,1.5,-15.0,8,tef,wheat,tef,chickpea,68.9,68.2,0.7,99.3
+valladolid_es,Valladolid,rainfed,1.5,-15.0,9,tef,chickpea,tef,chickpea,72.1,71.4,0.7,99.3
+valladolid_es,Valladolid,rainfed,1.5,-15.0,10,tef,potato,tef,wheat,67.8,67.1,0.7,99.3
+valladolid_es,Valladolid,rainfed,3.0,-25.0,1,tef,berseem_clover,tef,wheat,69.9,69.3,0.6,99.4
+valladolid_es,Valladolid,rainfed,3.0,-25.0,2,tef,chickpea,tef,wheat,70.2,69.1,1.1,98.9
+valladolid_es,Valladolid,rainfed,3.0,-25.0,3,tef,wheat,tef,wheat,65.5,64.4,1.1,98.9
+valladolid_es,Valladolid,rainfed,3.0,-25.0,4,tef,wheat,tef,chickpea,68.9,67.8,1.1,98.9
+valladolid_es,Valladolid,rainfed,3.0,-25.0,5,tef,potato,tef,wheat,67.8,66.7,1.1,98.9
+valladolid_es,Valladolid,rainfed,3.0,-25.0,6,tef,wheat,tef,lentil,70.1,69.0,1.1,98.9
+valladolid_es,Valladolid,rainfed,3.0,-25.0,7,tef,lentil,tef,wheat,71.5,70.3,1.2,98.8
+valladolid_es,Valladolid,rainfed,3.0,-25.0,8,tef,chickpea,tef,chickpea,72.1,70.9,1.2,98.8
+valladolid_es,Valladolid,rainfed,3.0,-25.0,9,tef,faba_bean,tef,wheat,70.9,69.3,1.6,98.4
+valladolid_es,Valladolid,rainfed,3.0,-25.0,10,tef,wheat,tef,faba_bean,69.6,68.0,1.6,98.4
+poltava_ua,Poltava,rainfed,1.5,-15.0,1,common_bean,wheat,,wheat,72.8,72.3,0.5,99.5
+poltava_ua,Poltava,rainfed,1.5,-15.0,2,,wheat,common_bean,wheat,72.8,72.3,0.5,99.5
+poltava_ua,Poltava,rainfed,1.5,-15.0,3,maize,wheat,soybean,wheat,72.2,71.7,0.5,99.5
+poltava_ua,Poltava,rainfed,1.5,-15.0,4,maize,wheat,common_bean,wheat,72.9,72.3,0.6,99.4
+poltava_ua,Poltava,rainfed,1.5,-15.0,5,common_bean,wheat,maize,wheat,71.6,71.0,0.6,99.4
+poltava_ua,Poltava,rainfed,1.5,-15.0,6,soybean,wheat,common_bean,wheat,75.8,75.2,0.6,99.4
+poltava_ua,Poltava,rainfed,1.5,-15.0,7,common_bean,wheat,soybean,wheat,75.8,75.2,0.6,99.4
+poltava_ua,Poltava,rainfed,1.5,-15.0,8,common_bean,wheat,sunflower,wheat,77.4,76.7,0.7,99.3
+poltava_ua,Poltava,rainfed,1.5,-15.0,9,sunflower,wheat,common_bean,wheat,77.4,76.7,0.7,99.3
+poltava_ua,Poltava,rainfed,1.5,-15.0,10,common_bean,wheat,common_bean,wheat,74.9,74.2,0.7,99.3
+poltava_ua,Poltava,rainfed,3.0,-25.0,1,common_bean,wheat,,wheat,72.8,71.9,0.9,99.1
+poltava_ua,Poltava,rainfed,3.0,-25.0,2,,wheat,common_bean,wheat,72.8,71.9,0.9,99.1
+poltava_ua,Poltava,rainfed,3.0,-25.0,3,maize,wheat,soybean,wheat,72.2,71.3,0.9,99.1
+poltava_ua,Poltava,rainfed,3.0,-25.0,4,maize,wheat,common_bean,wheat,72.9,71.8,1.1,98.9
+poltava_ua,Poltava,rainfed,3.0,-25.0,5,common_bean,wheat,maize,wheat,71.6,70.5,1.1,98.9
+poltava_ua,Poltava,rainfed,3.0,-25.0,6,soybean,wheat,common_bean,wheat,75.8,74.7,1.1,98.9
+poltava_ua,Poltava,rainfed,3.0,-25.0,7,common_bean,wheat,soybean,wheat,75.8,74.7,1.1,98.9
+poltava_ua,Poltava,rainfed,3.0,-25.0,8,common_bean,wheat,sunflower,wheat,77.4,76.1,1.3,98.7
+poltava_ua,Poltava,rainfed,3.0,-25.0,9,sunflower,wheat,common_bean,wheat,77.4,76.1,1.3,98.7
+poltava_ua,Poltava,rainfed,3.0,-25.0,10,common_bean,wheat,common_bean,wheat,74.9,73.6,1.3,98.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,1,sunflower,wheat,sweet_potato,wheat,65.4,64.0,1.4,98.6
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,2,sweet_potato,wheat,sunflower,wheat,65.4,64.0,1.4,98.6
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,3,soybean,wheat,sweet_potato,wheat,65.1,63.1,2.0,98.0
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,4,sweet_potato,wheat,soybean,wheat,65.1,63.1,2.0,98.0
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,5,soybean,wheat,sunflower,wheat,67.1,64.9,2.2,97.8
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,6,sunflower,wheat,soybean,wheat,67.1,64.9,2.2,97.8
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,7,cotton,wheat,common_bean,wheat,65.4,60.2,5.2,94.8
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,8,common_bean,wheat,cotton,wheat,65.4,60.2,5.2,94.8
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,9,common_bean,wheat,sunflower,wheat,66.1,60.8,5.3,94.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,1.5,-15.0,10,sunflower,wheat,common_bean,wheat,66.1,60.8,5.3,94.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,1,sunflower,wheat,sweet_potato,wheat,65.4,60.9,4.5,95.5
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,2,sweet_potato,wheat,sunflower,wheat,65.4,60.9,4.5,95.5
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,3,soybean,wheat,sweet_potato,wheat,65.1,58.8,6.3,93.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,4,sweet_potato,wheat,soybean,wheat,65.1,58.8,6.3,93.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,5,soybean,wheat,sunflower,wheat,67.1,60.4,6.7,93.3
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,6,sunflower,wheat,soybean,wheat,67.1,60.4,6.7,93.3
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,7,cotton,wheat,common_bean,wheat,65.4,57.1,8.3,91.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,8,common_bean,wheat,cotton,wheat,65.4,57.1,8.3,91.7
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,9,common_bean,wheat,sunflower,wheat,66.1,57.5,8.6,91.4
+wagga_wagga_au,"Wagga Wagga, NSW",rainfed,3.0,-25.0,10,sunflower,wheat,common_bean,wheat,66.1,57.5,8.6,91.4
+multan_pk,Multan,irrigated,1.5,-15.0,1,cotton,wheat,cotton,wheat,65.4,65.2,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,2,cotton,wheat,,wheat,64.1,63.9,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,3,,wheat,cotton,wheat,64.1,63.9,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,4,cotton,wheat,cotton,chickpea,67.8,67.6,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,5,cotton,chickpea,cotton,wheat,67.8,67.6,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,6,cotton,wheat,cotton,potato,66.6,66.4,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,7,cotton,potato,cotton,wheat,66.6,66.4,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,8,cotton,wheat,,chickpea,66.0,65.8,0.2,99.8
+multan_pk,Multan,irrigated,1.5,-15.0,9,cotton,wheat,cotton,lentil,69.2,68.7,0.5,99.5
+multan_pk,Multan,irrigated,1.5,-15.0,10,cotton,lentil,cotton,wheat,69.2,68.7,0.5,99.5
+multan_pk,Multan,irrigated,3.0,-25.0,1,cotton,wheat,cotton,wheat,65.4,65.1,0.3,99.7
+multan_pk,Multan,irrigated,3.0,-25.0,2,cotton,wheat,,wheat,64.1,63.7,0.4,99.6
+multan_pk,Multan,irrigated,3.0,-25.0,3,,wheat,cotton,wheat,64.1,63.7,0.4,99.6
+multan_pk,Multan,irrigated,3.0,-25.0,4,cotton,wheat,cotton,potato,66.6,66.2,0.4,99.6
+multan_pk,Multan,irrigated,3.0,-25.0,5,cotton,potato,cotton,wheat,66.6,66.2,0.4,99.6
+multan_pk,Multan,irrigated,3.0,-25.0,6,cotton,wheat,cotton,chickpea,67.8,67.1,0.7,99.3
+multan_pk,Multan,irrigated,3.0,-25.0,7,cotton,chickpea,cotton,wheat,67.8,67.1,0.7,99.3
+multan_pk,Multan,irrigated,3.0,-25.0,8,cotton,wheat,,chickpea,66.0,65.2,0.8,99.2
+multan_pk,Multan,irrigated,3.0,-25.0,9,cotton,wheat,cotton,lentil,69.2,66.0,3.2,96.8
+multan_pk,Multan,irrigated,3.0,-25.0,10,cotton,lentil,cotton,wheat,69.2,66.0,3.2,96.8
